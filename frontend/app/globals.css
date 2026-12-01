@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #faf6f0;
-  --foreground: #162032;
+  --background: #ffffff;
+  --foreground: #0f172a;
 }
 
 @theme inline {
@@ -17,32 +17,8 @@ body {
   color: var(--foreground);
 }
 
-.hero-bg {
-  background-image: url("/av-hostel-hero-background-4k.png");
-  background-size: cover;
-  background-position: center right;
-  background-repeat: no-repeat;
-}
-
-.hero-cream-overlay {
-  background: linear-gradient(
-    90deg,
-    rgba(250, 246, 240, 0) 0%,
-    rgba(250, 246, 240, 0) 8%,
-    rgba(250, 246, 240, 0.52) 22%,
-    rgba(250, 246, 240, 0.62) 38%,
-    rgba(250, 246, 240, 0.12) 60%,
-    rgba(250, 246, 240, 0) 76%
-  );
-}
-
-@media (max-width: 1023px) {
-  .hero-cream-overlay {
-    background: linear-gradient(
-      180deg,
-      rgba(250, 246, 240, 0.96) 0%,
-      rgba(250, 246, 240, 0.92) 55%,
-      rgba(250, 246, 240, 0.72) 100%
-    );
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }

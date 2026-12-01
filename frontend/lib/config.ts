@@ -1,0 +1,23 @@
+export const SITE_CONFIG = {
+  name: "AskEase",
+  legalName: "AskEase",
+  tagline: "Finding your next home in Indore just got easier.",
+  altTagline: "Search. Explore. Stay.",
+  city: "Indore",
+  state: "Madhya Pradesh",
+  country: "India",
+  launchDate: "12 December 2026",
+  isLaunched: process.env.NEXT_PUBLIC_IS_LAUNCHED === "true",
+  isStaging: process.env.NEXT_PUBLIC_IS_STAGING === "true",
+  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "https://askease.in").replace(/\/$/, ""),
+  apiBaseUrl: process.env.NEXT_PUBLIC_API_BASE_URL || "",
+  gaId: process.env.NEXT_PUBLIC_GA_ID || "",
+  gtmId: process.env.NEXT_PUBLIC_GTM_ID || "",
+  gscVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
+  bingVerification: process.env.NEXT_PUBLIC_BING_VERIFICATION || "",
+  contact: {
+    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@askease.in",
+    phone: process.env.NEXT_PUBLIC_CONTACT_PHONE || "+91 00000 00000",
+    whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "910000000000",
+  },
+} as const;
