@@ -1,251 +1,249 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import {
-  MapPin,
   ArrowRight,
-  Search,
-  SlidersHorizontal,
-  MessageSquare,
-  CheckCircle2,
+  Bell,
+  Building2,
+  Check,
+  FileText,
+  History,
+  Lock,
+  PieChart,
+  Receipt,
+  Users,
+  X,
 } from "lucide-react";
 import HeroSection from "@/components/HeroSection";
-import { HostelCard } from "@/components/HostelCard";
-import { LocationCard } from "@/components/LocationCard";
+import { PlatformWalkthrough } from "@/components/PlatformWalkthrough";
 import { FaqAccordion } from "@/components/FaqAccordion";
-import { WaitlistCta } from "@/components/WaitlistCta";
-import {
-  INDORE_LOCALITIES,
-  DEMO_HOSTELS,
-  ACCOMMODATION_CATEGORIES,
-  HOME_FAQS,
-} from "@/data/indore";
 import { SITE_CONFIG } from "@/lib/config";
 
 export const metadata: Metadata = {
-  title: "Find Hostels & PGs in Indore | AskEase",
+  title: "AskEase — Everything You Need to Manage Smarter Living",
   description:
-    "Find your ideal hostel or PG in Indore with AskEase. Explore accommodation in Vijay Nagar, Bhawarkuan, Palasia and other popular locations.",
+    "Bring your accommodation operations, residents, property information and everyday management into one connected experience.",
   alternates: {
     canonical: "/",
   },
 };
 
-const HOW_IT_WORKS = [
+const SAAS_FAQS = [
   {
-    step: "01",
-    icon: Search,
-    title: "Search your preferred location",
-    description:
-      "Select your preferred Indore neighborhood, monthly budget, gender preference, and room type.",
+    question: "What is AskEase?",
+    answer:
+      "AskEase is a digital platform designed to simplify hostel, PG, accommodation and property-related operations—bringing resident records, room occupancy, payments, maintenance workflows and reporting into one connected workspace.",
   },
   {
-    step: "02",
-    icon: SlidersHorizontal,
-    title: "Explore and compare suitable accommodations",
-    description:
-      "Filter by amenities like food, Wi-Fi, AC, and security, and shortlist stays to compare.",
+    question: "Who can use AskEase?",
+    answer:
+      "AskEase is built for accommodation owners, property managers, operations teams and residents who want a more organized, transparent experience.",
   },
   {
-    step: "03",
-    icon: MessageSquare,
-    title: "Connect with your preferred hostel",
-    description:
-      "Review property details and submit a direct enquiry for your chosen hostel or PG.",
+    question: "Can multiple properties be managed?",
+    answer:
+      "Yes. AskEase supports multi-property operations so you can monitor occupancy, tasks and resident records across locations from one overview.",
   },
-];
-
-const WHY_ASKEASE = [
-  "Simplified hostel discovery",
-  "Location-based searching across Indore",
-  "Budget-based filtering",
-  "Easy accommodation comparison",
-  "Student-friendly experience",
-  "Indore-focused platform",
-  "Direct accommodation enquiries",
-  "Convenient user experience",
+  {
+    question: "How is resident information organized?",
+    answer:
+      "Resident profiles, room assignments and essential documents are stored in a structured directory so records are easy to locate and update.",
+  },
+  {
+    question: "Can staff have different access permissions?",
+    answer:
+      "Yes. Role-based access permissions allow property owners and managers to define what each team member can view or manage.",
+  },
+  {
+    question: "Can payments and expenses be tracked?",
+    answer:
+      "Yes. You can track payment records, pending dues, utility expenses and financial summaries in an organized ledger.",
+  },
+  {
+    question: "How does resident communication work?",
+    answer:
+      "Announcements, notifications and maintenance updates keep residents, staff and management aligned without scattered messages.",
+  },
+  {
+    question: "How can I get a product demonstration?",
+    answer:
+      "Click 'Book a Demo' anywhere on the page to request a walkthrough with our team.",
+  },
 ];
 
 export default function HomePage() {
-  const organizationJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: SITE_CONFIG.name,
-    url: SITE_CONFIG.siteUrl,
-    logo: `${SITE_CONFIG.siteUrl}/askease-logo.png`,
-    description: SITE_CONFIG.tagline,
-    areaServed: {
-      "@type": "City",
-      name: "Indore",
-      containedInPlace: {
-        "@type": "State",
-        name: "Madhya Pradesh",
-      },
-    },
-  };
-
   const websiteJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: SITE_CONFIG.name,
+    name: "AskEase",
     url: SITE_CONFIG.siteUrl,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: `${SITE_CONFIG.siteUrl}/hostels-in-indore?q={search_term_string}`,
-      "query-input": "required name=search_term_string",
-    },
-  };
-
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: HOME_FAQS.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.answer,
-      },
-    })),
+    description:
+      "Modern digital platform that simplifies hostel, PG, accommodation and property-related operations.",
   };
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
 
-      {/* B. Hero Section */}
+      {/* SECTION 02 – HERO */}
       <HeroSection />
 
-      {/* C. Explore Popular Locations */}
-      <section className="border-b border-slate-200/80 bg-slate-50/50 py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <div>
-              <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-                Explore Popular Locations in Indore
-              </h2>
-              <p className="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
-                Browse student hubs, coaching corridors, and residential neighborhoods
-                across Indore.
-              </p>
-            </div>
-            <Link
-              href="/hostel-locations-indore"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1D4ED8] hover:underline"
-            >
-              View Locality Guide
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-
-          <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {INDORE_LOCALITIES.map((loc) => (
-              <LocationCard key={loc.slug} locality={loc} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* D. Featured Hostels (Demonstration Listings) */}
-      <section className="border-b border-slate-200/80 bg-white py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <div>
-              <span className="inline-block rounded-md bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-900">
-                Demonstration Listings — Pre-Launch Preview
-              </span>
-              <h2 className="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-                Featured Hostels &amp; PGs in Indore
-              </h2>
-              <p className="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
-                Preview how verified hostel and PG listings appear on AskEase. Live
-                property inventory launches on {SITE_CONFIG.launchDate}.
-              </p>
-            </div>
-            <Link
-              href="/hostels-in-indore"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1D4ED8] hover:underline"
-            >
-              Explore All Listings
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-
-          <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {DEMO_HOSTELS.slice(0, 3).map((hostel) => (
-              <HostelCard key={hostel.id} hostel={hostel} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* E. Explore by Category */}
-      <section className="border-b border-slate-200/80 bg-slate-50/50 py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Explore by Category
-          </h2>
-          <p className="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
-            Jump directly to the accommodation type that fits your routine and budget.
+      {/* SECTION 03 – TRUST STRIP */}
+      <section className="border-b border-[#E5E7EB] bg-[#F6F7F9] py-12 sm:py-14">
+        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+          <p className="text-center text-xs font-semibold tracking-widest text-[#64748B] uppercase">
+            Designed for Better Accommodation Management.
           </p>
-
-          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {ACCOMMODATION_CATEGORIES.map((cat) => (
-              <Link
-                key={cat.slug}
-                href={`/hostels-in-indore?${cat.filterParams}`}
-                className="group rounded-xl border border-slate-200/80 bg-white p-5 shadow-[0_4px_20px_rgb(0,0,0,0.02)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#1D4ED8] hover:shadow-[0_10px_28px_rgb(0,0,0,0.06)]"
+          <div className="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-4">
+            {[
+              { label: "Properties Managed", value: "Configurable" },
+              { label: "Residents Connected", value: "Configurable" },
+              { label: "Operations Simplified", value: "Unified Workflow" },
+              { label: "Customer Satisfaction", value: "Built for Trust" },
+            ].map((metric) => (
+              <div
+                key={metric.label}
+                className="rounded-xl border border-[#E5E7EB] bg-white px-5 py-4 text-center"
               >
-                <h3 className="text-sm font-semibold text-slate-900 group-hover:text-[#1D4ED8]">
-                  {cat.title}
-                </h3>
-                <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {cat.description}
+                <p className="text-base font-bold text-[#10264A] sm:text-lg">
+                  {metric.value}
                 </p>
-              </Link>
+                <p className="mt-1 text-xs font-medium text-[#64748B]">
+                  {metric.label}
+                </p>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* F. How AskEase Works */}
-      <section className="border-b border-slate-200/80 bg-white py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            How AskEase Works
-          </h2>
-          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
-            {HOW_IT_WORKS.map((item) => {
-              const Icon = item.icon;
+      {/* SECTION 04 – PROBLEM STATEMENT */}
+      <section className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+              Your Business Has Grown. Your Management Should Too.
+            </h2>
+            <p className="mt-3 text-base leading-relaxed text-[#64748B]">
+              Managing accommodation through registers, spreadsheets, phone calls
+              and scattered messages becomes increasingly difficult as
+              operations grow.
+            </p>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+            {[
+              {
+                num: "01",
+                title: "Scattered Information",
+                desc: "Property, resident and operational information exists in multiple places.",
+                miniUi: (
+                  <div className="mt-5 flex items-center gap-2 text-[11px] text-[#64748B]">
+                    <span className="rounded border border-[#E5E7EB] bg-white px-2.5 py-1">Register.xlsx</span>
+                    <span className="rounded border border-[#E5E7EB] bg-white px-2.5 py-1">Notes</span>
+                    <span className="rounded border border-[#E5E7EB] bg-white px-2.5 py-1">Chat Threads</span>
+                  </div>
+                ),
+              },
+              {
+                num: "02",
+                title: "Manual Follow-ups",
+                desc: "Routine reminders and administrative tasks consume valuable time.",
+                miniUi: (
+                  <div className="mt-5 flex items-center justify-between rounded-lg border border-[#E5E7EB] bg-white px-3 py-2 text-[11px]">
+                    <span className="text-[#172033] font-medium">Pending Rent Reminders</span>
+                    <span className="rounded bg-[#F7F3EA] px-2 py-0.5 font-semibold text-[#172033]">Manual Call</span>
+                  </div>
+                ),
+              },
+              {
+                num: "03",
+                title: "Limited Visibility",
+                desc: "Understanding occupancy, pending payments and unresolved issues requires manual checking.",
+                miniUi: (
+                  <div className="mt-5 flex items-center justify-between rounded-lg border border-[#E5E7EB] bg-white px-3 py-2 text-[11px]">
+                    <span className="text-[#172033] font-medium">Occupancy &amp; Dues Status</span>
+                    <span className="text-[#64748B]">Requires manual audit</span>
+                  </div>
+                ),
+              },
+              {
+                num: "04",
+                title: "Disconnected Communication",
+                desc: "Residents, staff and management struggle to stay updated.",
+                miniUi: (
+                  <div className="mt-5 flex items-center gap-2 text-[11px]">
+                    <span className="rounded-lg border border-[#E5E7EB] bg-white px-2.5 py-1 text-[#64748B]">Resident</span>
+                    <span className="h-px w-4 bg-[#E5E7EB]" />
+                    <span className="rounded-lg border border-[#E5E7EB] bg-white px-2.5 py-1 text-[#64748B]">Staff</span>
+                    <span className="h-px w-4 bg-[#E5E7EB]" />
+                    <span className="rounded-lg border border-[#E5E7EB] bg-white px-2.5 py-1 text-[#64748B]">Owner</span>
+                  </div>
+                ),
+              },
+            ].map((item) => (
+              <div
+                key={item.num}
+                className="rounded-2xl border border-[#E5E7EB] bg-[#F6F7F9]/70 p-6 sm:p-8"
+              >
+                <span className="text-xs font-bold tracking-widest text-[#2457A7]">
+                  {item.num}
+                </span>
+                <h3 className="mt-2 text-lg font-bold text-[#10264A]">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
+                  {item.desc}
+                </p>
+                {item.miniUi}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 05 – PLATFORM FEATURE WALKTHROUGH */}
+      <PlatformWalkthrough />
+
+      {/* SECTION 06 – ADDITIONAL CAPABILITIES */}
+      <section id="solutions" className="border-b border-[#E5E7EB] bg-[#F6F7F9] py-16 sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+              More Control. Less Complexity.
+            </h2>
+            <p className="mt-3 text-base text-[#64748B]">
+              Essential operational capabilities built into one cohesive system.
+            </p>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { icon: Users, title: "Staff and role management", desc: "Organize team responsibilities clearly." },
+              { icon: Lock, title: "Access permissions", desc: "Control who can view or update records." },
+              { icon: FileText, title: "Document management", desc: "Keep resident and property files structured." },
+              { icon: Bell, title: "Notifications and announcements", desc: "Share timely updates across properties." },
+              { icon: Receipt, title: "Utility and expense tracking", desc: "Log operational costs alongside collections." },
+              { icon: History, title: "Activity history", desc: "Maintain a clear log of operational changes." },
+              { icon: Building2, title: "Multiple property support", desc: "Manage several buildings from one workspace." },
+              { icon: PieChart, title: "Operational reports", desc: "Review occupancy and financial summaries." },
+            ].map((cap) => {
+              const Icon = cap.icon;
               return (
                 <div
-                  key={item.step}
-                  className="rounded-xl border border-slate-200/80 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.03)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_32px_rgb(0,0,0,0.06)]"
+                  key={cap.title}
+                  className="rounded-xl border border-[#E5E7EB] bg-white p-5"
                 >
-                  <div className="flex items-center justify-between">
-                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-blue-50 text-[#1D4ED8]">
-                      <Icon className="h-5 w-5" aria-hidden="true" />
-                    </span>
-                    <span className="text-xs font-bold text-slate-400">
-                      STEP {item.step}
-                    </span>
-                  </div>
-                  <h3 className="mt-4 text-base font-semibold text-slate-900">
-                    {item.title}
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#EAF1FC] text-[#2457A7]">
+                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <h3 className="mt-3.5 text-sm font-bold text-[#10264A]">
+                    {cap.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                    {item.description}
+                  <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
+                    {cap.desc}
                   </p>
                 </div>
               );
@@ -254,85 +252,271 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* G. Why AskEase? */}
-      <section className="border-b border-slate-200/80 bg-slate-50/50 py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Why AskEase?
-          </h2>
-          <p className="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
-            Built specifically for students, working professionals, and families
-            searching for accommodation in Indore.
-          </p>
-          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {WHY_ASKEASE.map((benefit) => (
-              <div
-                key={benefit}
-                className="flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white p-4 shadow-[0_4px_16px_rgb(0,0,0,0.02)] transition-all duration-200 hover:border-slate-300 hover:shadow-[0_8px_24px_rgb(0,0,0,0.05)]"
-              >
-                <CheckCircle2
-                  className="h-5 w-5 shrink-0 text-[#1D4ED8]"
-                  aria-hidden="true"
-                />
-                <span className="text-sm font-medium text-slate-800">
-                  {benefit}
+      {/* SECTION 07 – HOW IT WORKS */}
+      <section className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div className="max-w-2xl">
+              <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+                From Setup to Smarter Management in Four Steps.
+              </h2>
+            </div>
+            <Link
+              href="/contact?intent=demo"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#2457A7] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#10264A]"
+            >
+              Book a Demo
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-4">
+            {[
+              { step: "Step 01", title: "Set Up Your Property", desc: "Organize your property, rooms and operational information." },
+              { step: "Step 02", title: "Connect Your Residents", desc: "Create resident profiles and organize essential information." },
+              { step: "Step 03", title: "Manage Everyday Activities", desc: "Coordinate payments, complaints, maintenance and routine operations." },
+              { step: "Step 04", title: "Monitor and Improve", desc: "Review reports, track activity and make better operational decisions." },
+            ].map((item) => (
+              <div key={item.step} className="border-l-2 border-[#EAF1FC] pl-5 md:border-t-2 md:border-l-0 md:pt-5 md:pl-0">
+                <span className="text-xs font-bold tracking-wider text-[#2457A7] uppercase">
+                  {item.step}
                 </span>
+                <h3 className="mt-2 text-base font-bold text-[#10264A]">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
+                  {item.desc}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* H. Indore Accommodation Guide */}
-      <section className="border-b border-slate-200/80 bg-white py-14 sm:py-20">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Indore Accommodation Guide
-          </h2>
-          <div className="mt-6 space-y-5 text-sm leading-relaxed text-slate-600 sm:text-base">
-            <p>
-              <strong>Finding accommodation in Indore:</strong> Indore attracts
-              thousands of college students, competitive exam aspirants, and working
-              professionals every year. Choosing the right neighborhood makes daily
-              commuting, studying, and settling into the city far easier.
-            </p>
-            <p>
-              <strong>Popular student residential areas:</strong> Bhawarkuan (Bhawar
-              Kuan) and Navlakha are preferred by students attending DAVV, Holkar
-              Science College, and coaching institutes. Geeta Bhawan and Palasia offer
-              central access to SGSITS, while Rau serves university campuses along AB
-              Road. Vijay Nagar, Nipania, and Super Corridor are popular with
-              management students and IT professionals.
-            </p>
-            <p>
-              <strong>Hostel selection considerations &amp; monthly rent:</strong>{" "}
-              Monthly rent in Indore varies based on locality, room sharing (single,
-              double, or triple occupancy), air conditioning, and whether daily mess
-              meals are included. Before finalizing a stay, check Wi-Fi reliability,
-              security arrangements, water supply, and proximity to BRTS bus stops or
-              daily-needs markets.
-            </p>
+      {/* SECTION 08 – WHO IT'S BUILT FOR */}
+      <section className="border-b border-[#E5E7EB] bg-[#F7F3EA]/55 py-16 sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+              Built Around the People Who Make Accommodation Work.
+            </h2>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+            {[
+              {
+                role: "Property Owners",
+                desc: "Maintain better visibility, understand performance and manage operations with greater confidence.",
+              },
+              {
+                role: "Property Managers",
+                desc: "Coordinate daily activities, organize teams and keep operational tasks moving.",
+              },
+              {
+                role: "Residents",
+                desc: "Experience a more organized way to access information, communicate and stay updated.",
+              },
+            ].map((aud) => (
+              <div
+                key={aud.role}
+                className="rounded-2xl border border-[#E5E7EB] bg-white p-7"
+              >
+                <h3 className="text-lg font-bold text-[#10264A]">{aud.role}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+                  {aud.desc}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* I. FAQ Section */}
-      <section className="bg-slate-50/50 py-14 sm:py-20">
+      {/* SECTION 09 – CUSTOMER SUCCESS */}
+      <section className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+              Better Systems. Better Everyday Experiences.
+            </h2>
+            <p className="mt-3 text-base text-[#64748B]">
+              Discover how organized workflows and connected management can
+              improve accommodation operations.
+            </p>
+          </div>
+
+          <div className="mt-10 rounded-2xl border border-[#E5E7EB] bg-[#F6F7F9] p-6 sm:p-10">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E5E7EB] pb-4">
+              <div>
+                <p className="text-xs font-semibold tracking-wider text-[#2457A7] uppercase">
+                  Customer Story Placeholder
+                </p>
+                <h3 className="mt-1 text-xl font-bold text-[#10264A]">
+                  [Approved Partner Organization Name]
+                </h3>
+              </div>
+              <span className="rounded-md border border-[#E5E7EB] bg-white px-3 py-1 text-xs font-medium text-[#64748B]">
+                Pending Approved Case Study
+              </span>
+            </div>
+
+            <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+              <div>
+                <p className="text-xs font-semibold text-[#10264A] uppercase">
+                  Challenge
+                </p>
+                <p className="mt-1.5 text-sm text-[#64748B]">
+                  Replace fragmented spreadsheets and manual follow-ups with a
+                  single operational record.
+                </p>
+              </div>
+              <div>
+                <p className="text-xs font-semibold text-[#10264A] uppercase">
+                  Implemented Workflow
+                </p>
+                <p className="mt-1.5 text-sm text-[#64748B]">
+                  Centralized resident directory, room matrix and structured
+                  maintenance tracking.
+                </p>
+              </div>
+              <div>
+                <p className="text-xs font-semibold text-[#10264A] uppercase">
+                  Outcome
+                </p>
+                <p className="mt-1.5 text-sm text-[#64748B]">
+                  Clearer visibility across properties and faster resolution of
+                  daily requests.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 10 – TESTIMONIALS */}
+      <section className="border-b border-[#E5E7EB] bg-[#F6F7F9] py-16 sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+              Trusted by People Who Manage Every Day.
+            </h2>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+            {[1, 2].map((slot) => (
+              <div
+                key={slot}
+                className="rounded-2xl border border-[#E5E7EB] bg-white p-7"
+              >
+                <p className="text-sm leading-relaxed text-[#64748B]">
+                  &ldquo;[Approved customer quotation placeholder — reserved for
+                  verified operator feedback.]&rdquo;
+                </p>
+                <div className="mt-5 border-t border-[#E5E7EB] pt-4">
+                  <p className="text-sm font-bold text-[#10264A]">
+                    [Customer Name]
+                  </p>
+                  <p className="text-xs text-[#64748B]">
+                    [Role] • [Organization]
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 11 – TRADITIONAL VS SMART MANAGEMENT */}
+      <section className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+              Move Beyond Manual Management.
+            </h2>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="rounded-2xl border border-[#E5E7EB] bg-[#F6F7F9] p-7">
+              <h3 className="text-lg font-bold text-[#10264A]">
+                Traditional Management
+              </h3>
+              <ul className="mt-5 space-y-3 text-sm text-[#64748B]">
+                {[
+                  "Scattered spreadsheets",
+                  "Manual payment follow-ups",
+                  "Paper-based resident records",
+                  "Unorganized maintenance requests",
+                  "Limited operational visibility",
+                  "Separate records for each property",
+                ].map((item) => (
+                  <li key={item} className="flex items-center gap-2.5">
+                    <X className="h-4 w-4 shrink-0 text-[#64748B]" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="rounded-2xl border border-[#2457A7]/30 bg-[#EAF1FC]/50 p-7">
+              <h3 className="text-lg font-bold text-[#10264A]">AskEase</h3>
+              <ul className="mt-5 space-y-3 text-sm font-medium text-[#172033]">
+                {[
+                  "Centralized information",
+                  "Organized payment tracking",
+                  "Digital resident records",
+                  "Structured maintenance workflows",
+                  "Clear operational visibility",
+                  "Connected property management",
+                ].map((item) => (
+                  <li key={item} className="flex items-center gap-2.5">
+                    <Check className="h-4 w-4 shrink-0 text-[#2457A7]" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 12 – FAQ */}
+      <section id="faq" className="border-b border-[#E5E7EB] bg-[#F6F7F9] py-16 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Frequently Asked Questions
+          <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+            Questions? We&apos;ve Got Answers.
           </h2>
-          <p className="mt-2 text-sm text-slate-600 sm:text-base">
-            Common questions about finding hostels and PG accommodations in Indore.
-          </p>
           <div className="mt-8">
-            <FaqAccordion items={HOME_FAQS} />
+            <FaqAccordion items={SAAS_FAQS} />
           </div>
         </div>
       </section>
 
-      {/* J. Launch and Call-to-Action Section */}
-      <WaitlistCta />
+      {/* SECTION 13 – FINAL CTA */}
+      <section className="bg-[#10264A] py-16 text-white sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
+          <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">
+            Make Accommodation Management Feel Effortless.
+          </h2>
+          <p className="mx-auto mt-4 max-w-xl text-base text-white/80">
+            Bring your everyday operations together with a smarter, more
+            organized management experience.
+          </p>
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+            <Link
+              href="/contact?intent=demo"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-semibold text-[#10264A] transition-colors hover:bg-[#EAF1FC] sm:w-auto"
+            >
+              Book Your Demo
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+            <Link
+              href="/contact"
+              className="inline-flex w-full items-center justify-center rounded-lg border border-white/25 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10 sm:w-auto"
+            >
+              Contact Our Team
+            </Link>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
