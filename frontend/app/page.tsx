@@ -16,6 +16,7 @@ import {
 import HeroSection from "@/components/HeroSection";
 import { PlatformWalkthrough } from "@/components/PlatformWalkthrough";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { RiseIn, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
 import { SITE_CONFIG } from "@/lib/config";
 
 export const metadata: Metadata = {
@@ -91,39 +92,40 @@ export default function HomePage() {
       <HeroSection />
 
       {/* SECTION 03 – TRUST STRIP */}
-      <section className="border-b border-[#E5E7EB] bg-[#F6F7F9] py-12 sm:py-14">
+      <section className="border-b border-[#E5E7EB] bg-white py-12 sm:py-14">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
-          <p className="text-center text-xs font-semibold tracking-widest text-[#64748B] uppercase">
-            Designed for Better Accommodation Management.
-          </p>
-          <div className="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-4">
+          <RiseIn>
+            <p className="text-center text-xs font-semibold tracking-widest text-[#64748B] uppercase">
+              Designed for Better Accommodation Management.
+            </p>
+          </RiseIn>
+          <StaggerGroup staggerDelay={0.1} className="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-4">
             {[
               { label: "Properties Managed", value: "Configurable" },
               { label: "Residents Connected", value: "Configurable" },
               { label: "Operations Simplified", value: "Unified Workflow" },
               { label: "Customer Satisfaction", value: "Built for Trust" },
             ].map((metric) => (
-              <div
-                key={metric.label}
-                className="rounded-xl border border-[#E5E7EB] bg-white px-5 py-4 text-center"
-              >
-                <p className="text-base font-bold text-[#10264A] sm:text-lg">
-                  {metric.value}
-                </p>
-                <p className="mt-1 text-xs font-medium text-[#64748B]">
-                  {metric.label}
-                </p>
-              </div>
+              <StaggerItem key={metric.label}>
+                <div className="rounded-xl border border-[#E5E7EB] bg-white px-5 py-4 text-center transition-all duration-200 hover:-translate-y-0.5 hover:border-[#CBD5E1] hover:shadow-xs">
+                  <p className="text-base font-bold text-[#0A192F] sm:text-lg">
+                    {metric.value}
+                  </p>
+                  <p className="mt-1 text-xs font-medium text-[#64748B]">
+                    {metric.label}
+                  </p>
+                </div>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
       {/* SECTION 04 – PROBLEM STATEMENT */}
-      <section className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
+      <section className="border-b border-[#E5E7EB] bg-[#F6FAFD]/65 py-16 sm:py-24">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
               Your Business Has Grown. Your Management Should Too.
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#64748B]">
@@ -153,8 +155,8 @@ export default function HomePage() {
                 desc: "Routine reminders and administrative tasks consume valuable time.",
                 miniUi: (
                   <div className="mt-5 flex items-center justify-between rounded-lg border border-[#E5E7EB] bg-white px-3 py-2 text-[11px]">
-                    <span className="text-[#172033] font-medium">Pending Rent Reminders</span>
-                    <span className="rounded bg-[#F7F3EA] px-2 py-0.5 font-semibold text-[#172033]">Manual Call</span>
+                    <span className="text-[#1E293B] font-medium">Pending Rent Reminders</span>
+                    <span className="rounded bg-[#F6FAFD] px-2 py-0.5 font-semibold text-[#1E293B]">Manual Call</span>
                   </div>
                 ),
               },
@@ -164,7 +166,7 @@ export default function HomePage() {
                 desc: "Understanding occupancy, pending payments and unresolved issues requires manual checking.",
                 miniUi: (
                   <div className="mt-5 flex items-center justify-between rounded-lg border border-[#E5E7EB] bg-white px-3 py-2 text-[11px]">
-                    <span className="text-[#172033] font-medium">Occupancy &amp; Dues Status</span>
+                    <span className="text-[#1E293B] font-medium">Occupancy &amp; Dues Status</span>
                     <span className="text-[#64748B]">Requires manual audit</span>
                   </div>
                 ),
@@ -186,12 +188,12 @@ export default function HomePage() {
             ].map((item) => (
               <div
                 key={item.num}
-                className="rounded-2xl border border-[#E5E7EB] bg-[#F6F7F9]/70 p-6 sm:p-8"
+                className="rounded-2xl border border-[#E5E7EB] bg-[#F6FAFD]/70 p-6 sm:p-8"
               >
-                <span className="text-xs font-bold tracking-widest text-[#2457A7]">
+                <span className="text-xs font-bold tracking-widest text-[#2563EB]">
                   {item.num}
                 </span>
-                <h3 className="mt-2 text-lg font-bold text-[#10264A]">
+                <h3 className="mt-2 text-lg font-bold text-[#0A192F]">
                   {item.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
@@ -208,18 +210,18 @@ export default function HomePage() {
       <PlatformWalkthrough />
 
       {/* SECTION 06 – ADDITIONAL CAPABILITIES */}
-      <section id="solutions" className="border-b border-[#E5E7EB] bg-[#F6F7F9] py-16 sm:py-24">
+      <section id="solutions" className="border-b border-[#E5E7EB] bg-[#F6FAFD] py-16 sm:py-24">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+          <RiseIn className="max-w-2xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
               More Control. Less Complexity.
             </h2>
             <p className="mt-3 text-base text-[#64748B]">
               Essential operational capabilities built into one cohesive system.
             </p>
-          </div>
+          </RiseIn>
 
-          <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <StaggerGroup staggerDelay={0.08} className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
               { icon: Users, title: "Staff and role management", desc: "Organize team responsibilities clearly." },
               { icon: Lock, title: "Access permissions", desc: "Control who can view or update records." },
@@ -232,77 +234,76 @@ export default function HomePage() {
             ].map((cap) => {
               const Icon = cap.icon;
               return (
-                <div
-                  key={cap.title}
-                  className="rounded-xl border border-[#E5E7EB] bg-white p-5"
-                >
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#EAF1FC] text-[#2457A7]">
-                    <Icon className="h-4 w-4" aria-hidden="true" />
-                  </span>
-                  <h3 className="mt-3.5 text-sm font-bold text-[#10264A]">
-                    {cap.title}
-                  </h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
-                    {cap.desc}
-                  </p>
-                </div>
+                <StaggerItem key={cap.title}>
+                  <div className="h-full rounded-xl border border-[#E5E7EB] bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#CBD5E1] hover:shadow-[0_10px_25px_-10px_rgba(16,38,74,0.08)]">
+                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#E0F2FE] text-[#2563EB] transition-colors duration-200">
+                      <Icon className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    <h3 className="mt-3.5 text-sm font-bold text-[#0A192F]">
+                      {cap.title}
+                    </h3>
+                    <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
+                      {cap.desc}
+                    </p>
+                  </div>
+                </StaggerItem>
               );
             })}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
       {/* SECTION 07 – HOW IT WORKS */}
       <section className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <RiseIn className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div className="max-w-2xl">
-              <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
                 From Setup to Smarter Management in Four Steps.
               </h2>
             </div>
             <Link
               href="/contact?intent=demo"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#2457A7] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#10264A]"
+              className="group inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#0A192F] active:scale-[0.98]"
             >
               Book a Demo
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
             </Link>
-          </div>
+          </RiseIn>
 
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-4">
+          <StaggerGroup staggerDelay={0.12} className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-4">
             {[
               { step: "Step 01", title: "Set Up Your Property", desc: "Organize your property, rooms and operational information." },
               { step: "Step 02", title: "Connect Your Residents", desc: "Create resident profiles and organize essential information." },
               { step: "Step 03", title: "Manage Everyday Activities", desc: "Coordinate payments, complaints, maintenance and routine operations." },
               { step: "Step 04", title: "Monitor and Improve", desc: "Review reports, track activity and make better operational decisions." },
             ].map((item) => (
-              <div key={item.step} className="border-l-2 border-[#EAF1FC] pl-5 md:border-t-2 md:border-l-0 md:pt-5 md:pl-0">
-                <span className="text-xs font-bold tracking-wider text-[#2457A7] uppercase">
+              <StaggerItem key={item.step} className="border-l-2 border-[#E0F2FE] pl-5 md:border-t-2 md:border-l-0 md:pt-5 md:pl-0">
+                <span className="text-xs font-bold tracking-wider text-[#2563EB] uppercase">
                   {item.step}
                 </span>
-                <h3 className="mt-2 text-base font-bold text-[#10264A]">
+                <h3 className="mt-2 text-base font-bold text-[#0A192F]">
                   {item.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
                   {item.desc}
                 </p>
-              </div>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
       {/* SECTION 08 – WHO IT'S BUILT FOR */}
-      <section className="border-b border-[#E5E7EB] bg-[#F7F3EA]/55 py-16 sm:py-24">
+      <section className="border-b border-[#E5E7EB] bg-[#F6FAFD]/55 py-16 sm:py-24">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+          <RiseIn className="max-w-2xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
               Built Around the People Who Make Accommodation Work.
             </h2>
-          </div>
+          </RiseIn>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <StaggerGroup staggerDelay={0.12} className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
             {[
               {
                 role: "Property Owners",
@@ -317,17 +318,16 @@ export default function HomePage() {
                 desc: "Experience a more organized way to access information, communicate and stay updated.",
               },
             ].map((aud) => (
-              <div
-                key={aud.role}
-                className="rounded-2xl border border-[#E5E7EB] bg-white p-7"
-              >
-                <h3 className="text-lg font-bold text-[#10264A]">{aud.role}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
-                  {aud.desc}
-                </p>
-              </div>
+              <StaggerItem key={aud.role}>
+                <div className="h-full rounded-2xl border border-[#E5E7EB] bg-white p-7 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#CBD5E1] hover:shadow-[0_10px_25px_-10px_rgba(16,38,74,0.08)]">
+                  <h3 className="text-lg font-bold text-[#0A192F]">{aud.role}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+                    {aud.desc}
+                  </p>
+                </div>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
@@ -335,7 +335,7 @@ export default function HomePage() {
       <section className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
               Better Systems. Better Everyday Experiences.
             </h2>
             <p className="mt-3 text-base text-[#64748B]">
@@ -344,13 +344,13 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="mt-10 rounded-2xl border border-[#E5E7EB] bg-[#F6F7F9] p-6 sm:p-10">
+          <div className="mt-10 rounded-2xl border border-[#E5E7EB] bg-[#F6FAFD] p-6 sm:p-10">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E5E7EB] pb-4">
               <div>
-                <p className="text-xs font-semibold tracking-wider text-[#2457A7] uppercase">
+                <p className="text-xs font-semibold tracking-wider text-[#2563EB] uppercase">
                   Customer Story Placeholder
                 </p>
-                <h3 className="mt-1 text-xl font-bold text-[#10264A]">
+                <h3 className="mt-1 text-xl font-bold text-[#0A192F]">
                   [Approved Partner Organization Name]
                 </h3>
               </div>
@@ -361,7 +361,7 @@ export default function HomePage() {
 
             <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
               <div>
-                <p className="text-xs font-semibold text-[#10264A] uppercase">
+                <p className="text-xs font-semibold text-[#0A192F] uppercase">
                   Challenge
                 </p>
                 <p className="mt-1.5 text-sm text-[#64748B]">
@@ -370,7 +370,7 @@ export default function HomePage() {
                 </p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#10264A] uppercase">
+                <p className="text-xs font-semibold text-[#0A192F] uppercase">
                   Implemented Workflow
                 </p>
                 <p className="mt-1.5 text-sm text-[#64748B]">
@@ -379,7 +379,7 @@ export default function HomePage() {
                 </p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#10264A] uppercase">
+                <p className="text-xs font-semibold text-[#0A192F] uppercase">
                   Outcome
                 </p>
                 <p className="mt-1.5 text-sm text-[#64748B]">
@@ -393,10 +393,10 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 10 – TESTIMONIALS */}
-      <section className="border-b border-[#E5E7EB] bg-[#F6F7F9] py-16 sm:py-24">
+      <section className="border-b border-[#E5E7EB] bg-[#E0F2FE]/55 py-16 sm:py-24">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
               Trusted by People Who Manage Every Day.
             </h2>
           </div>
@@ -412,7 +412,7 @@ export default function HomePage() {
                   verified operator feedback.]&rdquo;
                 </p>
                 <div className="mt-5 border-t border-[#E5E7EB] pt-4">
-                  <p className="text-sm font-bold text-[#10264A]">
+                  <p className="text-sm font-bold text-[#0A192F]">
                     [Customer Name]
                   </p>
                   <p className="text-xs text-[#64748B]">
@@ -429,14 +429,14 @@ export default function HomePage() {
       <section className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
               Move Beyond Manual Management.
             </h2>
           </div>
 
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
-            <div className="rounded-2xl border border-[#E5E7EB] bg-[#F6F7F9] p-7">
-              <h3 className="text-lg font-bold text-[#10264A]">
+            <div className="rounded-2xl border border-[#E5E7EB] bg-[#F6FAFD] p-7">
+              <h3 className="text-lg font-bold text-[#0A192F]">
                 Traditional Management
               </h3>
               <ul className="mt-5 space-y-3 text-sm text-[#64748B]">
@@ -456,9 +456,9 @@ export default function HomePage() {
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-[#2457A7]/30 bg-[#EAF1FC]/50 p-7">
-              <h3 className="text-lg font-bold text-[#10264A]">AskEase</h3>
-              <ul className="mt-5 space-y-3 text-sm font-medium text-[#172033]">
+            <div className="rounded-2xl border border-[#2563EB]/30 bg-[#E0F2FE]/50 p-7">
+              <h3 className="text-lg font-bold text-[#0A192F]">AskEase</h3>
+              <ul className="mt-5 space-y-3 text-sm font-medium text-[#1E293B]">
                 {[
                   "Centralized information",
                   "Organized payment tracking",
@@ -468,7 +468,7 @@ export default function HomePage() {
                   "Connected property management",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2.5">
-                    <Check className="h-4 w-4 shrink-0 text-[#2457A7]" aria-hidden="true" />
+                    <Check className="h-4 w-4 shrink-0 text-[#2563EB]" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -479,43 +479,51 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 12 – FAQ */}
-      <section id="faq" className="border-b border-[#E5E7EB] bg-[#F6F7F9] py-16 sm:py-24">
+      <section id="faq" className="border-b border-[#E5E7EB] bg-[#F6FAFD]/45 py-16 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-[#10264A] sm:text-4xl">
-            Questions? We&apos;ve Got Answers.
-          </h2>
-          <div className="mt-8">
+          <RiseIn>
+            <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
+              Questions? We&apos;ve Got Answers.
+            </h2>
+          </RiseIn>
+          <RiseIn delay={0.08} className="mt-8">
             <FaqAccordion items={SAAS_FAQS} />
-          </div>
+          </RiseIn>
         </div>
       </section>
 
       {/* SECTION 13 – FINAL CTA */}
-      <section className="bg-[#10264A] py-16 text-white sm:py-24">
-        <div className="mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
-          <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">
-            Make Accommodation Management Feel Effortless.
-          </h2>
-          <p className="mx-auto mt-4 max-w-xl text-base text-white/80">
-            Bring your everyday operations together with a smarter, more
-            organized management experience.
-          </p>
-          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
-            <Link
-              href="/contact?intent=demo"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-semibold text-[#10264A] transition-colors hover:bg-[#EAF1FC] sm:w-auto"
-            >
-              Book Your Demo
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex w-full items-center justify-center rounded-lg border border-white/25 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10 sm:w-auto"
-            >
-              Contact Our Team
-            </Link>
-          </div>
-        </div>
+      <section className="bg-[#0A192F] py-16 text-white sm:py-24">
+        <StaggerGroup staggerDelay={0.12} className="mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
+          <StaggerItem>
+            <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">
+              Make Accommodation Management Feel Effortless.
+            </h2>
+          </StaggerItem>
+          <StaggerItem>
+            <p className="mx-auto mt-4 max-w-xl text-base text-white/80">
+              Bring your everyday operations together with a smarter, more
+              organized management experience.
+            </p>
+          </StaggerItem>
+          <StaggerItem>
+            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+              <Link
+                href="/contact?intent=demo"
+                className="group inline-flex w-full items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-semibold text-[#0A192F] transition-all duration-200 hover:bg-[#E0F2FE] active:scale-[0.98] sm:w-auto"
+              >
+                Book Your Demo
+                <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex w-full items-center justify-center rounded-lg border border-white/25 px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-white/10 active:scale-[0.98] sm:w-auto"
+              >
+                Contact Our Team
+              </Link>
+            </div>
+          </StaggerItem>
+        </StaggerGroup>
       </section>
     </>
   );

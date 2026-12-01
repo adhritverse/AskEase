@@ -2,7 +2,19 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #0f172a;
+  --foreground: #1e293b;
+
+  /* Brand Palette */
+  --color-primary: #0ea5e9;
+  --color-secondary: #2563eb;
+  --color-accent: #14b8a6;
+  --color-hospital-bg: #f6fafd;
+  --color-navy-dark: #0a192f;
+  --color-navy-light: #1e293b;
+
+  /* Borders */
+  --border-neutral: #e2e8f0;
+  --border-blue: #bae6fd;
 }
 
 @theme inline {
@@ -15,6 +27,23 @@
 body {
   background: var(--background);
   color: var(--foreground);
+}
+
+/* Architectural fine grid background motif */
+.bg-grid-subtle {
+  background-image:
+    linear-gradient(to right, rgba(14, 165, 233, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 165, 233, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Restrained radial blue lighting */
+.bg-radial-blue {
+  background: radial-gradient(
+    ellipse 70% 55% at 50% 0%,
+    rgba(246, 250, 253, 0.95) 0%,
+    rgba(255, 255, 255, 0) 75%
+  );
 }
 
 @media (prefers-reduced-motion: reduce) {

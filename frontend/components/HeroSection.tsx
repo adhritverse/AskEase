@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { motion } from "framer-motion";
 import {
   ArrowRight,
   Building2,
@@ -10,84 +13,138 @@ import {
   BarChart3,
   BedDouble,
 } from "lucide-react";
+import {
+  EASE_PREMIUM,
+  dashboardReveal,
+  staggerContainer,
+  staggerItem,
+} from "@/lib/motion";
+import {
+  DashboardMetricCard,
+  MiniBarChart,
+  StatusBadge,
+} from "@/components/DashboardSystem";
 
 export default function HeroSection() {
   return (
-    <section className="border-b border-[#E5E7EB] bg-white">
-      <div className="mx-auto max-w-[1240px] px-4 pt-12 pb-16 sm:px-6 sm:pt-16 sm:pb-20 lg:px-8">
+    <section className="relative overflow-hidden border-b border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#F6FAFD]">
+      {/* Subtle architectural grid & radial blue lighting */}
+      <div className="bg-grid-subtle pointer-events-none absolute inset-0 opacity-55" />
+      <div className="bg-radial-blue pointer-events-none absolute inset-0" />
+
+      <div className="relative mx-auto max-w-[1240px] px-4 pt-14 pb-16 sm:px-6 sm:pt-20 sm:pb-24 lg:px-8">
         {/* Centered SaaS Hero Copy */}
-        <div className="mx-auto max-w-3xl text-center">
-          <p className="inline-flex items-center rounded-md border border-[#E5E7EB] bg-[#EAF1FC] px-3 py-1 text-[11px] font-semibold tracking-widest text-[#2457A7] uppercase">
-            The Smarter Way to Manage Accommodation
-          </p>
+        <motion.div
+          variants={staggerContainer(0.11, 0.05)}
+          initial="hidden"
+          animate="visible"
+          className="mx-auto max-w-3xl text-center"
+        >
+          <motion.div variants={staggerItem}>
+            <p className="inline-flex items-center rounded-md border border-[#E5E7EB] bg-[#E0F2FE] px-3 py-1 text-[11px] font-semibold tracking-widest text-[#2563EB] uppercase">
+              The Smarter Way to Manage Accommodation
+            </p>
+          </motion.div>
 
-          <h1 className="mt-5 text-3xl font-bold tracking-tight text-[#10264A] sm:text-5xl lg:text-[54px] lg:leading-[1.08]">
+          <motion.h1
+            variants={staggerItem}
+            className="mt-6 text-[clamp(2.125rem,4.4vw,3.75rem)] leading-[1.08] font-bold tracking-tight text-[#0A192F]"
+          >
             Run Your Accommodation Business.{" "}
-            <span className="text-[#2457A7]">Not Your Paperwork.</span>
-          </h1>
+            <span className="text-[#2563EB]">Not Your Paperwork.</span>
+          </motion.h1>
 
-          <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-[#64748B] sm:text-lg">
+          <motion.p
+            variants={staggerItem}
+            className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#64748B] sm:text-lg"
+          >
             From resident onboarding to everyday operations, bring everything
             together in one intelligent platform designed to make accommodation
             management simpler.
-          </p>
+          </motion.p>
 
-          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+          <motion.div
+            variants={staggerItem}
+            className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4"
+          >
             <Link
               href="/contact?intent=demo"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#2457A7] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#10264A] sm:w-auto"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#2563EB] px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#0A192F] active:scale-[0.98] sm:w-auto"
             >
               Book a Free Demo
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight
+                className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
             </Link>
             <Link
               href="#platform"
-              className="inline-flex w-full items-center justify-center rounded-lg border border-[#E5E7EB] bg-white px-6 py-3 text-sm font-semibold text-[#172033] transition-colors hover:bg-[#F6F7F9] sm:w-auto"
+              className="inline-flex w-full items-center justify-center rounded-lg border border-[#E5E7EB] bg-white px-6 py-3 text-sm font-semibold text-[#1E293B] transition-all duration-200 hover:border-[#CBD5E1] hover:bg-[#F6FAFD] active:scale-[0.98] sm:w-auto"
             >
               Explore the Platform
             </Link>
-          </div>
+          </motion.div>
 
-          <div className="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#64748B]">
-            <span className="inline-flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-[#2457A7]" aria-hidden="true" />
-              Simplified Operations
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-[#2457A7]" aria-hidden="true" />
-              Connected Management
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-[#2457A7]" aria-hidden="true" />
-              Better Visibility
-            </span>
-          </div>
-        </div>
+          <motion.div
+            variants={staggerContainer(0.08, 0.05)}
+            className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#64748B]"
+          >
+            {[
+              "Simplified Operations",
+              "Connected Management",
+              "Better Visibility",
+            ].map((item) => (
+              <motion.span
+                key={item}
+                variants={staggerItem}
+                className="inline-flex items-center gap-1.5"
+              >
+                <CheckCircle2
+                  className="h-4 w-4 text-[#2563EB]"
+                  aria-hidden="true"
+                />
+                {item}
+              </motion.span>
+            ))}
+          </motion.div>
+        </motion.div>
 
         {/* Large-Scale Product Dashboard Preview (Illustrative Demo Data) */}
-        <div className="mt-12 rounded-2xl border border-[#E5E7EB] bg-white shadow-[0_20px_50px_-12px_rgba(16,38,74,0.1)] overflow-hidden">
+        <motion.div
+          variants={dashboardReveal.container}
+          initial="hidden"
+          animate="visible"
+          transition={{ delay: 0.25, duration: 0.7, ease: EASE_PREMIUM }}
+          className="mt-14 overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white shadow-[0_20px_50px_-12px_rgba(16,38,74,0.1)] transition-shadow duration-300 hover:shadow-[0_24px_60px_-14px_rgba(16,38,74,0.14)]"
+        >
           {/* Top Application Bar */}
-          <div className="flex items-center justify-between border-b border-[#E5E7EB] bg-[#F6F7F9] px-4 py-2.5 sm:px-6">
+          <div className="flex items-center justify-between border-b border-[#E5E7EB] bg-[#F6FAFD] px-4 py-2.5 sm:px-6">
             <div className="flex items-center gap-2">
               <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
               <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
               <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
-              <span className="ml-2 text-xs font-semibold text-[#10264A]">
+              <span className="ml-2 text-xs font-semibold text-[#0A192F]">
                 AskEase Operations Workspace
               </span>
             </div>
-            <span className="rounded bg-white px-2 py-0.5 text-[11px] font-medium text-[#64748B] border border-[#E5E7EB]">
+            <span className="rounded border border-[#E5E7EB] bg-white px-2 py-0.5 text-[11px] font-medium text-[#64748B]">
               Illustrative Demo Preview
             </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12">
             {/* Compact Sidebar */}
-            <aside className="border-b border-[#E5E7EB] bg-white p-4 lg:col-span-3 lg:border-r lg:border-b-0">
+            <motion.aside
+              variants={dashboardReveal.sidebar}
+              className="border-b border-[#E5E7EB] bg-white p-4 lg:col-span-3 lg:border-r lg:border-b-0"
+            >
               <p className="px-2.5 text-[11px] font-semibold tracking-wider text-[#64748B] uppercase">
                 Management
               </p>
-              <nav aria-label="Demo workspace navigation" className="mt-2.5 flex gap-1 overflow-x-auto lg:flex-col">
+              <nav
+                aria-label="Demo workspace navigation"
+                className="mt-2.5 flex gap-1 overflow-x-auto lg:flex-col"
+              >
                 {[
                   { label: "Overview", icon: LayoutDashboard, active: true },
                   { label: "Properties", icon: Building2, active: false },
@@ -101,10 +158,10 @@ export default function HeroSection() {
                   return (
                     <div
                       key={item.label}
-                      className={`flex items-center gap-2.5 rounded-lg px-3 py-2 text-xs whitespace-nowrap ${
+                      className={`flex items-center gap-2.5 rounded-lg px-3 py-2 text-xs whitespace-nowrap transition-colors duration-150 ${
                         item.active
-                          ? "bg-[#EAF1FC] font-semibold text-[#2457A7]"
-                          : "font-medium text-[#64748B]"
+                          ? "bg-[#E0F2FE] font-semibold text-[#2563EB]"
+                          : "font-medium text-[#64748B] hover:bg-[#F6FAFD] hover:text-[#1E293B]"
                       }`}
                     >
                       <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -113,116 +170,123 @@ export default function HeroSection() {
                   );
                 })}
               </nav>
-            </aside>
+            </motion.aside>
 
             {/* Main Dashboard Canvas */}
-            <div className="bg-[#F6F7F9]/50 p-4 sm:p-6 lg:col-span-9">
-              <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="bg-[#F6FAFD]/50 p-4 sm:p-6 lg:col-span-9">
+              <motion.div
+                variants={dashboardReveal.header}
+                className="flex flex-wrap items-center justify-between gap-2"
+              >
                 <div>
-                  <h2 className="text-sm font-bold text-[#10264A] sm:text-base">
+                  <h2 className="text-sm font-bold text-[#0A192F] sm:text-base">
                     Operational Overview
                   </h2>
                   <p className="text-xs text-[#64748B]">
                     Sample multi-property summary (illustrative data)
                   </p>
                 </div>
-                <span className="rounded-lg border border-[#E5E7EB] bg-white px-3 py-1.5 text-xs font-medium text-[#172033]">
+                <span className="rounded-lg border border-[#E5E7EB] bg-white px-3 py-1.5 text-xs font-medium text-[#1E293B]">
                   All Properties
                 </span>
-              </div>
+              </motion.div>
 
               {/* Summary Metric Cards */}
-              <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <motion.div
+                variants={dashboardReveal.metrics}
+                className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4"
+              >
                 {[
                   { label: "Occupancy Rate", value: "92%", note: "Demo metric" },
-                  { label: "Active Residents", value: "184", note: "Across 3 blocks" },
-                  { label: "Payments Collected", value: "88%", note: "Current cycle" },
+                  {
+                    label: "Active Residents",
+                    value: "184",
+                    note: "Across 3 blocks",
+                  },
+                  {
+                    label: "Payments Collected",
+                    value: "88%",
+                    note: "Current cycle",
+                  },
                   { label: "Open Requests", value: "4", note: "2 in progress" },
                 ].map((stat) => (
-                  <div
+                  <DashboardMetricCard
                     key={stat.label}
-                    className="rounded-xl border border-[#E5E7EB] bg-white p-3.5"
-                  >
-                    <p className="text-[11px] font-medium text-[#64748B]">
-                      {stat.label}
-                    </p>
-                    <p className="mt-1 text-lg font-bold text-[#10264A] sm:text-xl">
-                      {stat.value}
-                    </p>
-                    <p className="mt-0.5 text-[11px] text-[#3976C9]">
-                      {stat.note}
-                    </p>
-                  </div>
+                    label={stat.label}
+                    value={stat.value}
+                    note={stat.note}
+                  />
                 ))}
-              </div>
+              </motion.div>
 
-              {/* Lower Panels: Payment Status & Maintenance Requests */}
-              <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
-                <div className="rounded-xl border border-[#E5E7EB] bg-white p-4">
+              {/* Lower Panels: Occupancy Trend & Activity */}
+              <motion.div
+                variants={dashboardReveal.content}
+                className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2"
+              >
+                <div className="rounded-xl border border-[#E5E7EB] bg-white p-4 transition-colors duration-200 hover:border-[#BAE6FD]">
                   <div className="flex items-center justify-between">
-                    <h3 className="text-xs font-semibold text-[#10264A]">
+                    <h3 className="text-xs font-semibold text-[#0A192F]">
                       Recent Payment Activity
                     </h3>
-                    <span className="text-[11px] font-medium text-[#2457A7]">
-                      Sample Records
-                    </span>
+                    <StatusBadge tone="blue">Sample Records</StatusBadge>
                   </div>
                   <div className="mt-3 space-y-2.5 text-xs">
                     {[
-                      { name: "Resident A • Room 204", status: "Paid", badge: "bg-[#EAF1FC] text-[#2457A7]" },
-                      { name: "Resident B • Room 108", status: "Pending", badge: "bg-[#F7F3EA] text-[#172033]" },
-                      { name: "Resident C • Room 312", status: "Paid", badge: "bg-[#EAF1FC] text-[#2457A7]" },
+                      {
+                        name: "Resident A • Room 204",
+                        status: "Paid",
+                        tone: "blue" as const,
+                      },
+                      {
+                        name: "Resident B • Room 108",
+                        status: "Pending",
+                        tone: "cream" as const,
+                      },
+                      {
+                        name: "Resident C • Room 312",
+                        status: "Paid",
+                        tone: "blue" as const,
+                      },
                     ].map((row) => (
                       <div
                         key={row.name}
                         className="flex items-center justify-between border-b border-[#E5E7EB]/70 pb-2 last:border-0 last:pb-0"
                       >
-                        <span className="font-medium text-[#172033]">
+                        <span className="font-medium text-[#1E293B]">
                           {row.name}
                         </span>
-                        <span
-                          className={`rounded-md px-2 py-0.5 text-[11px] font-semibold ${row.badge}`}
-                        >
-                          {row.status}
-                        </span>
+                        <StatusBadge tone={row.tone}>{row.status}</StatusBadge>
                       </div>
                     ))}
                   </div>
                 </div>
 
-                <div className="rounded-xl border border-[#E5E7EB] bg-white p-4">
+                <div className="rounded-xl border border-[#E5E7EB] bg-white p-4 transition-colors duration-200 hover:border-[#BAE6FD]">
                   <div className="flex items-center justify-between">
-                    <h3 className="text-xs font-semibold text-[#10264A]">
-                      Maintenance &amp; Support
+                    <h3 className="text-xs font-semibold text-[#0A192F]">
+                      Monthly Occupancy Overview
                     </h3>
-                    <span className="text-[11px] font-medium text-[#64748B]">
-                      Workflow Preview
-                    </span>
+                    <StatusBadge tone="neutral">6-Month Trend</StatusBadge>
                   </div>
-                  <div className="mt-3 space-y-2.5 text-xs">
-                    {[
-                      { title: "Wi-Fi Router Check • Floor 2", status: "In Progress" },
-                      { title: "Plumbing Inspection • Room 105", status: "Assigned" },
-                      { title: "AC Filter Service • Block B", status: "Resolved" },
-                    ].map((ticket) => (
-                      <div
-                        key={ticket.title}
-                        className="flex items-center justify-between border-b border-[#E5E7EB]/70 pb-2 last:border-0 last:pb-0"
-                      >
-                        <span className="font-medium text-[#172033]">
-                          {ticket.title}
-                        </span>
-                        <span className="rounded-md border border-[#E5E7EB] bg-[#F6F7F9] px-2 py-0.5 text-[11px] font-medium text-[#64748B]">
-                          {ticket.status}
-                        </span>
-                      </div>
-                    ))}
+                  <div className="mt-4">
+                    <MiniBarChart
+                      heightClass="h-24"
+                      data={[
+                        { label: "Jul", value: 78 },
+                        { label: "Aug", value: 82 },
+                        { label: "Sep", value: 85 },
+                        { label: "Oct", value: 88 },
+                        { label: "Nov", value: 90 },
+                        { label: "Dec", value: 92, active: true },
+                      ]}
+                    />
                   </div>
                 </div>
-              </div>
+              </motion.div>
             </div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

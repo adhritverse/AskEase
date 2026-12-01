@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Plus_Jakarta_Sans, Playfair_Display } from "next/font/google";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { MotionProvider } from "@/components/MotionPrimitives";
 import { SITE_CONFIG } from "@/lib/config";
 import "./globals.css";
 
@@ -61,9 +62,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${plusJakarta.variable} ${playfair.variable} h-full antialiased scroll-smooth`}
     >
       <body className="flex min-h-full flex-col bg-white text-slate-900 font-sans">
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <Footer />
+        <MotionProvider>
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </MotionProvider>
 
         {SITE_CONFIG.gaId && (
           <>
