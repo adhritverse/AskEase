@@ -9,8 +9,7 @@ import {
   MessageSquare,
   CheckCircle2,
 } from "lucide-react";
-import { HeroCardStack } from "@/components/HeroCardStack";
-import { SearchBar } from "@/components/SearchBar";
+import HeroSection from "@/components/HeroSection";
 import { HostelCard } from "@/components/HostelCard";
 import { LocationCard } from "@/components/LocationCard";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -126,37 +125,7 @@ export default function HomePage() {
       />
 
       {/* B. Hero Section */}
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-6">
-              <p className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#1D4ED8]">
-                <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-                Indore, Madhya Pradesh
-              </p>
-              <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl lg:leading-[1.12]">
-                Find Your Perfect Hostel in Indore
-              </h1>
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-                Discover hostels and PG accommodations across Indore based on your
-                preferred location, budget and lifestyle. Your next home is just a
-                search away.
-              </p>
-              <p className="mt-2 text-sm font-medium text-slate-500">
-                {SITE_CONFIG.tagline} — {SITE_CONFIG.altTagline}
-              </p>
-            </div>
-
-            <div className="flex items-center justify-center lg:col-span-6">
-              <HeroCardStack />
-            </div>
-          </div>
-
-          <div className="mt-8 lg:mt-10">
-            <SearchBar />
-          </div>
-        </div>
-      </section>
+      <HeroSection />
 
       {/* C. Explore Popular Locations */}
       <section className="border-b border-slate-200/80 bg-slate-50/50 py-14 sm:py-20">
