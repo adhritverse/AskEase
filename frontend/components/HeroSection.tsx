@@ -1,5 +1,6 @@
 import { ShieldCheck, BedDouble, Zap, Headset } from "lucide-react";
 import { Navbar } from "./Navbar";
+import { HeroCardStack } from "./HeroCardStack";
 
 const FEATURES = [
   {
@@ -70,8 +71,8 @@ export function HeroSection() {
       <Navbar />
 
       {/* Main Hero Content */}
-      <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-78px)] max-w-[1380px] flex-col justify-center px-5 pb-12 pt-6 sm:min-h-[calc(100dvh-88px)] sm:px-10 sm:pb-16 sm:pt-8 lg:px-16 lg:pb-24 lg:pt-12">
-        <div className="max-w-[660px]">
+      <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-78px)] max-w-[1380px] flex-col justify-center gap-10 px-5 pb-12 pt-6 sm:min-h-[calc(100dvh-88px)] sm:px-10 sm:pb-16 sm:pt-8 lg:flex-row lg:items-center lg:justify-between lg:gap-12 lg:px-16 lg:pb-24 lg:pt-12">
+        <div className="max-w-[660px] shrink-0">
           {/* Eyebrow */}
           <div className="flex items-center gap-4">
             <span className="text-[11px] font-medium uppercase tracking-[0.22em] text-[#55514D] sm:text-[12px]">
@@ -124,6 +125,11 @@ export function HeroSection() {
               );
             })}
           </div>
+        </div>
+
+        {/* Interactive Card Stack Animation */}
+        <div className="flex w-full items-center justify-center lg:justify-end">
+          <HeroCardStack />
         </div>
       </div>
     </section>

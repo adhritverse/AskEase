@@ -9,6 +9,7 @@ import {
   MessageSquare,
   CheckCircle2,
 } from "lucide-react";
+import { HeroCardStack } from "@/components/HeroCardStack";
 import { SearchBar } from "@/components/SearchBar";
 import { HostelCard } from "@/components/HostelCard";
 import { LocationCard } from "@/components/LocationCard";
@@ -128,7 +129,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden border-b border-slate-200/80 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-6">
               <p className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#1D4ED8]">
                 <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                 Indore, Madhya Pradesh
@@ -146,17 +147,8 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="lg:col-span-5">
-              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.05)]">
-                <Image
-                  src="/av-hostel-hero-background-4k.png"
-                  alt="Modern student hostel and PG room in Indore"
-                  fill
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 42vw"
-                  className="object-cover"
-                />
-              </div>
+            <div className="flex items-center justify-center lg:col-span-6">
+              <HeroCardStack />
             </div>
           </div>
 
