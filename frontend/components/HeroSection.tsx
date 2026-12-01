@@ -28,7 +28,7 @@ export function HeroSection() {
   return (
     <section
       aria-label="AskEase Hero"
-      className="hero-bg relative min-h-screen w-full overflow-hidden bg-[#faf6f0]"
+      className="hero-bg relative min-h-[100dvh] w-full overflow-hidden bg-[#faf6f0]"
     >
       {/* Cream gradient overlay for text readability */}
       <div
@@ -70,7 +70,7 @@ export function HeroSection() {
       <Navbar />
 
       {/* Main Hero Content */}
-      <div className="relative z-10 mx-auto flex min-h-[calc(100vh-88px)] max-w-[1380px] flex-col justify-center px-6 pb-16 pt-8 sm:px-10 lg:px-16 lg:pb-24 lg:pt-12">
+      <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-78px)] max-w-[1380px] flex-col justify-center px-5 pb-12 pt-6 sm:min-h-[calc(100dvh-88px)] sm:px-10 sm:pb-16 sm:pt-8 lg:px-16 lg:pb-24 lg:pt-12">
         <div className="max-w-[660px]">
           {/* Eyebrow */}
           <div className="flex items-center gap-4">
@@ -84,31 +84,31 @@ export function HeroSection() {
           </div>
 
           {/* Headline — strictly 2 lines on desktop */}
-          <h1 className="mt-5 font-serif text-[38px] font-normal leading-[1.1] tracking-[-0.015em] text-[#17243A] sm:text-[50px] lg:text-[58px]">
+          <h1 className="mt-4 font-serif text-[32px] font-normal leading-[1.12] tracking-[-0.015em] text-[#17243A] sm:mt-5 sm:text-[46px] md:text-[52px] lg:text-[58px] lg:leading-[1.1]">
             <span className="lg:whitespace-nowrap">Premium Hostels &amp; PGs</span>
             <br />
             for <span className="italic">Students</span>
           </h1>
 
           {/* Supporting Description */}
-          <p className="mt-6 max-w-[460px] font-sans text-[15px] font-normal leading-[1.7] text-[#55514D] sm:text-[16px]">
+          <p className="mt-5 max-w-[460px] font-sans text-[14.5px] font-normal leading-[1.7] text-[#55514D] sm:mt-6 sm:text-[16px]">
             Discover verified stays, managed by trusted owners, with a
             comfortable and secure living experience.
           </p>
 
           {/* Feature Highlights */}
-          <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-5 sm:mt-14 sm:flex sm:flex-wrap sm:items-center sm:gap-0">
+          <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-5 sm:mt-12 sm:gap-x-8 md:mt-14 md:flex md:flex-wrap md:items-center md:gap-x-0 md:gap-y-4">
             {FEATURES.map((feature, index) => {
               const Icon = feature.icon;
               return (
                 <div key={feature.line1} className="flex items-center">
-                  <div className="flex items-center gap-3 sm:pr-7">
+                  <div className="flex items-center gap-2.5 sm:gap-3 md:pr-7">
                     <Icon
                       className="h-[18px] w-[18px] shrink-0 text-[#17243A]"
                       strokeWidth={1.5}
                       aria-hidden="true"
                     />
-                    <span className="font-sans text-[12.5px] font-normal leading-[1.35] text-[#17243A]">
+                    <span className="font-sans text-[12px] font-normal leading-[1.35] text-[#17243A] sm:text-[12.5px]">
                       {feature.line1}
                       <br />
                       {feature.line2}
@@ -116,7 +116,7 @@ export function HeroSection() {
                   </div>
                   {index < FEATURES.length - 1 && (
                     <span
-                      className="mr-7 hidden h-8 w-px bg-[#D8D0C5] sm:inline-block"
+                      className="mr-7 hidden h-8 w-px bg-[#D8D0C5] md:inline-block"
                       aria-hidden="true"
                     />
                   )}

@@ -147,7 +147,7 @@ export function Navbar() {
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="border-b border-[#D8D0C5] bg-[#F8F4ED]/95 px-6 pb-6 pt-2 backdrop-blur-sm md:hidden">
+        <div className="absolute left-0 right-0 top-full border-b border-[#D8D0C5] bg-[#F8F4ED]/95 px-6 pb-6 pt-2 backdrop-blur-sm md:hidden">
           <ul className="flex flex-col gap-3">
             {NAV_LINKS.map((item) => (
               <li key={item.label}>
