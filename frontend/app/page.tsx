@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -17,6 +18,11 @@ import HeroSection from "@/components/HeroSection";
 import { PlatformWalkthrough } from "@/components/PlatformWalkthrough";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { RiseIn, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
+import {
+  ProblemChaosVisual,
+  HowItWorksJourneyVisual,
+  ComparisonBeforeAfterVisual,
+} from "@/components/SectionVisuals";
 import { SITE_CONFIG } from "@/lib/config";
 
 export const metadata: Metadata = {
@@ -134,6 +140,8 @@ export default function HomePage() {
               operations grow.
             </p>
           </div>
+
+          <ProblemChaosVisual />
 
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
             {[
@@ -271,6 +279,8 @@ export default function HomePage() {
             </Link>
           </RiseIn>
 
+          <HowItWorksJourneyVisual />
+
           <StaggerGroup staggerDelay={0.12} className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-4">
             {[
               { step: "Step 01", title: "Set Up Your Property", desc: "Organize your property, rooms and operational information." },
@@ -308,22 +318,39 @@ export default function HomePage() {
               {
                 role: "Property Owners",
                 desc: "Maintain better visibility, understand performance and manage operations with greater confidence.",
+                image: "/images/lifestyle/shared-living-lounge.jpg",
+                alt: "Modern sunlit shared living lounge with warm oak furniture and residents",
               },
               {
                 role: "Property Managers",
                 desc: "Coordinate daily activities, organize teams and keep operational tasks moving.",
+                image: "/images/lifestyle/property-manager-workspace.jpg",
+                alt: "Property manager working on a laptop at a bright contemporary reception desk",
               },
               {
                 role: "Residents",
                 desc: "Experience a more organized way to access information, communicate and stay updated.",
+                image: "/images/lifestyle/coliving-community-space.jpg",
+                alt: "Residents collaborating and talking in a bright modern co-living community space",
               },
             ].map((aud) => (
               <StaggerItem key={aud.role}>
-                <div className="h-full rounded-2xl border border-[#E5E7EB] bg-white p-7 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#CBD5E1] hover:shadow-[0_10px_25px_-10px_rgba(16,38,74,0.08)]">
-                  <h3 className="text-lg font-bold text-[#0A192F]">{aud.role}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
-                    {aud.desc}
-                  </p>
+                <div className="h-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white transition-all duration-200 hover:-translate-y-0.5 hover:border-[#CBD5E1] hover:shadow-[0_10px_25px_-10px_rgba(16,38,74,0.08)]">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#F1F5F9]">
+                    <Image
+                      src={aud.image}
+                      alt={aud.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover transition-transform duration-500 hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="p-6">
+                    <h3 className="text-lg font-bold text-[#0A192F]">{aud.role}</h3>
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#64748B]">
+                      {aud.desc}
+                    </p>
+                  </div>
                 </div>
               </StaggerItem>
             ))}
@@ -434,7 +461,9 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <ComparisonBeforeAfterVisual />
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
             <div className="rounded-2xl border border-[#E5E7EB] bg-[#F6FAFD] p-7">
               <h3 className="text-lg font-bold text-[#0A192F]">
                 Traditional Management
@@ -493,37 +522,51 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 13 – FINAL CTA */}
-      <section className="bg-[#0A192F] py-16 text-white sm:py-24">
-        <StaggerGroup staggerDelay={0.12} className="mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
-          <StaggerItem>
-            <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">
-              Make Accommodation Management Feel Effortless.
-            </h2>
-          </StaggerItem>
-          <StaggerItem>
-            <p className="mx-auto mt-4 max-w-xl text-base text-white/80">
-              Bring your everyday operations together with a smarter, more
-              organized management experience.
-            </p>
-          </StaggerItem>
-          <StaggerItem>
-            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
-              <Link
-                href="/contact?intent=demo"
-                className="group inline-flex w-full items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-semibold text-[#0A192F] transition-all duration-200 hover:bg-[#E0F2FE] active:scale-[0.98] sm:w-auto"
-              >
-                Book Your Demo
-                <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex w-full items-center justify-center rounded-lg border border-white/25 px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-white/10 active:scale-[0.98] sm:w-auto"
-              >
-                Contact Our Team
-              </Link>
+      <section className="relative overflow-hidden bg-[#0A192F] py-16 text-white sm:py-24">
+        <div className="mx-auto grid max-w-[1240px] grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <StaggerGroup staggerDelay={0.12} className="text-center lg:col-span-7 lg:text-left">
+            <StaggerItem>
+              <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl lg:mx-0">
+                Make Accommodation Management Feel Effortless.
+              </h2>
+            </StaggerItem>
+            <StaggerItem>
+              <p className="mx-auto mt-4 max-w-xl text-base text-white/80 lg:mx-0">
+                Bring your everyday operations together with a smarter, more
+                organized management experience.
+              </p>
+            </StaggerItem>
+            <StaggerItem>
+              <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4 lg:justify-start">
+                <Link
+                  href="/contact?intent=demo"
+                  className="group inline-flex w-full items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-semibold text-[#0A192F] transition-all duration-200 hover:bg-[#E0F2FE] active:scale-[0.98] sm:w-auto"
+                >
+                  Book Your Demo
+                  <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
+                </Link>
+                <Link
+                  href="/contact"
+                  className="inline-flex w-full items-center justify-center rounded-lg border border-white/25 px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-white/10 active:scale-[0.98] sm:w-auto"
+                >
+                  Contact Our Team
+                </Link>
+              </div>
+            </StaggerItem>
+          </StaggerGroup>
+
+          <RiseIn direction="right" className="lg:col-span-5">
+            <div className="relative mx-auto aspect-[4/3] max-w-md overflow-hidden rounded-2xl border border-white/15 bg-[#10264A] shadow-[0_24px_50px_-12px_rgba(0,0,0,0.45)]">
+              <Image
+                src="/images/illustrations/cta-architectural-3d.jpg"
+                alt="3D abstract architectural illustration in AskEase navy, royal blue, and cream"
+                fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-cover"
+              />
             </div>
-          </StaggerItem>
-        </StaggerGroup>
+          </RiseIn>
+        </div>
       </section>
     </>
   );

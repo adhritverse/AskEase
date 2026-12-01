@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -26,8 +27,10 @@ import {
 } from "@/components/DashboardSystem";
 
 export default function HeroSection() {
+  const [activeNav, setActiveNav] = useState("Overview");
+
   return (
-    <section className="relative overflow-hidden border-b border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#F6FAFD]">
+    <section className="relative overflow-hidden border-b border-[#E5E7EB] bg-white">
       {/* Subtle architectural grid & radial blue lighting */}
       <div className="bg-grid-subtle pointer-events-none absolute inset-0 opacity-55" />
       <div className="bg-radial-blue pointer-events-none absolute inset-0" />
@@ -38,10 +41,10 @@ export default function HeroSection() {
           variants={staggerContainer(0.11, 0.05)}
           initial="hidden"
           animate="visible"
-          className="mx-auto max-w-3xl text-center"
+          className="mx-auto max-w-4xl text-center"
         >
           <motion.div variants={staggerItem}>
-            <p className="inline-flex items-center rounded-md border border-[#E5E7EB] bg-[#E0F2FE] px-3 py-1 text-[11px] font-semibold tracking-widest text-[#2563EB] uppercase">
+            <p className="inline-flex items-center rounded-lg border border-slate-200/80 bg-[#EAF1FC] px-3.5 py-1 text-[11px] font-semibold tracking-widest text-[#2457A7] uppercase">
               The Smarter Way to Manage Accommodation
             </p>
           </motion.div>
@@ -51,12 +54,13 @@ export default function HeroSection() {
             className="mt-6 text-[clamp(2.125rem,4.4vw,3.75rem)] leading-[1.08] font-bold tracking-tight text-[#0A192F]"
           >
             Run Your Accommodation Business.{" "}
+            <br className="hidden sm:inline" />
             <span className="text-[#2563EB]">Not Your Paperwork.</span>
           </motion.h1>
 
           <motion.p
             variants={staggerItem}
-            className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#64748B] sm:text-lg"
+            className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#64748B] [text-wrap:balance] sm:text-lg"
           >
             From resident onboarding to everyday operations, bring everything
             together in one intelligent platform designed to make accommodation
@@ -118,16 +122,16 @@ export default function HeroSection() {
           className="mt-14 overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white shadow-[0_20px_50px_-12px_rgba(16,38,74,0.1)] transition-shadow duration-300 hover:shadow-[0_24px_60px_-14px_rgba(16,38,74,0.14)]"
         >
           {/* Top Application Bar */}
-          <div className="flex items-center justify-between border-b border-[#E5E7EB] bg-[#F6FAFD] px-4 py-2.5 sm:px-6">
+          <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-4 py-3 sm:px-6">
             <div className="flex items-center gap-2">
-              <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
+              <span className="h-3 w-3 rounded-full bg-[#FF5F56]" />
+              <span className="h-3 w-3 rounded-full bg-[#FFBD2E]" />
+              <span className="h-3 w-3 rounded-full bg-[#27C93F]" />
               <span className="ml-2 text-xs font-semibold text-[#0A192F]">
-                AskEase Operations Workspace
+                AskEase Operations Workspace · {activeNav}
               </span>
             </div>
-            <span className="rounded border border-[#E5E7EB] bg-white px-2 py-0.5 text-[11px] font-medium text-[#64748B]">
+            <span className="rounded-lg border border-slate-200/80 bg-slate-50 px-2.5 py-0.5 text-[11px] font-medium text-[#64748B]">
               Illustrative Demo Preview
             </span>
           </div>
@@ -155,18 +159,21 @@ export default function HeroSection() {
                   { label: "Analytics", icon: BarChart3, active: false },
                 ].map((item) => {
                   const Icon = item.icon;
+                  const isActive = activeNav === item.label;
                   return (
-                    <div
+                    <button
                       key={item.label}
-                      className={`flex items-center gap-2.5 rounded-lg px-3 py-2 text-xs whitespace-nowrap transition-colors duration-150 ${
-                        item.active
+                      type="button"
+                      onClick={() => setActiveNav(item.label)}
+                      className={`flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left text-xs whitespace-nowrap transition-colors duration-150 ${
+                        isActive
                           ? "bg-[#E0F2FE] font-semibold text-[#2563EB]"
                           : "font-medium text-[#64748B] hover:bg-[#F6FAFD] hover:text-[#1E293B]"
                       }`}
                     >
                       <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
                       <span>{item.label}</span>
-                    </div>
+                    </button>
                   );
                 })}
               </nav>
