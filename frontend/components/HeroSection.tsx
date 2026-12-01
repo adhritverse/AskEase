@@ -119,7 +119,7 @@ export default function HeroSection() {
           initial="hidden"
           animate="visible"
           transition={{ delay: 0.25, duration: 0.7, ease: EASE_PREMIUM }}
-          className="mt-14 overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white shadow-[0_20px_50px_-12px_rgba(16,38,74,0.1)] transition-shadow duration-300 hover:shadow-[0_24px_60px_-14px_rgba(16,38,74,0.14)]"
+          className="mt-14 overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-shadow duration-300 hover:shadow-[0_14px_40px_rgb(16,38,74,0.08)]"
         >
           {/* Top Application Bar */}
           <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-4 py-3 sm:px-6">

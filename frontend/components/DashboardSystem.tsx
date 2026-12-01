@@ -40,13 +40,13 @@ export function DashboardShell({
 }) {
   return (
     <div
-      className={`overflow-hidden rounded-2xl border border-[#BAE6FD] bg-white shadow-[0_16px_40px_-12px_rgba(16,38,74,0.1)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#0EA5E9]/50 hover:shadow-[0_22px_50px_-12px_rgba(16,38,74,0.14)] ${className}`}
+      className={`overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-300/80 hover:shadow-[0_14px_40px_rgb(16,38,74,0.08)] ${className}`}
     >
-      <div className="flex items-center justify-between border-b border-[#E5E7EB] bg-[#F6FAFD] px-4 py-2.5">
+      <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-4 py-3">
         <div className="flex items-center gap-2">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
-          <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
-          <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F56]" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#FFBD2E]" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#27C93F]" />
           <span className="ml-1.5 text-xs font-semibold text-[#0A192F]">
             {title}
           </span>
