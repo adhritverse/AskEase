@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
+import { ParallaxBackground } from "@/components/ParallaxBackground";
 import {
   Bell,
   CheckCircle2,
@@ -272,11 +272,9 @@ export default function FeaturesPage() {
 
       {/* CTA */}
       <section className="relative overflow-hidden py-20 text-white sm:py-24">
-        <Image
+        <ParallaxBackground
           src="/images/student-living-room.jpg"
           alt="A simpler student living experience"
-          fill
-          className="object-cover object-center"
         />
         <div className="relative z-10 mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
           <RiseIn className="mx-auto max-w-2xl">
