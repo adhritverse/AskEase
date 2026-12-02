@@ -29,7 +29,7 @@ export function SearchBar() {
     });
 
     const query = params.toString();
-    router.push(query ? `/hostels-in-indore?${query}` : "/hostels-in-indore");
+    router.push(query ? `/contact-us` : "/contact-us");
   }
 
   return (

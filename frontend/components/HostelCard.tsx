@@ -90,7 +90,7 @@ export function HostelCard({
         </button>
       ) : (
         <Link
-          href={`/hostels-in-indore?location=${hostel.localitySlug}`}
+          href={`/contact-us`}
           aria-label={`View details for ${hostel.name} in ${hostel.locality}`}
           className="block w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18181B] rounded-xl"
         >

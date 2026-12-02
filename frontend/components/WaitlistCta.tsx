@@ -48,7 +48,7 @@ export function WaitlistCta() {
         {SITE_CONFIG.isLaunched ? (
           <div className="mt-8">
             <Link
-              href="/hostels-in-indore"
+              href="/contact-us"
               onClick={() =>
                 trackEvent("explore_hostels_cta_clicked", { source: "launch_cta" })
               }

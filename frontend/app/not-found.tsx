@@ -23,7 +23,7 @@ export default function NotFound() {
           Back to Home
         </Link>
         <Link
-          href="/hostels-in-indore"
+          href="/contact-us"
           className="inline-flex items-center gap-2 rounded-lg bg-[#18181B] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
         >
           <Search className="h-4 w-4" aria-hidden="true" />

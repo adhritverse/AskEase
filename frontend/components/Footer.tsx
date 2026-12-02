@@ -4,18 +4,18 @@ import { RiseIn } from "@/components/MotionPrimitives";
 
 const NAVIGATION_LINKS = [
   { label: "Home", href: "/" },
-  { label: "Explore Hostels", href: "/hostels-in-indore" },
+  { label: "Explore Hostels", href: "/contact-us" },
   { label: "Features", href: "/features" },
   { label: "About Us", href: "/about-us" },
   { label: "Contact & Support", href: "/contact-us" },
 ];
 
 const INDORE_AREA_LINKS = [
-  { label: "Bhawarkua", href: "/hostels-in-indore?locality=bhawarkuan" },
-  { label: "Vijay Nagar", href: "/hostels-in-indore?locality=vijay-nagar" },
-  { label: "Rau", href: "/hostels-in-indore?locality=rau" },
-  { label: "Palasia", href: "/hostels-in-indore?locality=palasia" },
-  { label: "Geeta Bhawan", href: "/hostels-in-indore?locality=geeta-bhawan" },
+  { label: "Bhawarkua", href: "/contact-us" },
+  { label: "Vijay Nagar", href: "/contact-us" },
+  { label: "Rau", href: "/contact-us" },
+  { label: "Palasia", href: "/contact-us" },
+  { label: "Geeta Bhawan", href: "/contact-us" },
 ];
 
 const SUPPORT_LINKS = [
@@ -62,7 +62,7 @@ export function Footer() {
             <h2 className="text-sm font-semibold text-white">Navigation</h2>
             <ul className="mt-4 space-y-2.5 text-sm">
               {NAVIGATION_LINKS.map((item) => (
-                <li key={item.href}>
+                <li key={`${item.href}-${item.label}`}>
                   <Link
                     href={item.href}
                     className="text-slate-300 transition-colors hover:text-white"
@@ -79,7 +79,7 @@ export function Footer() {
             <h2 className="text-sm font-semibold text-white">Indore Localities</h2>
             <ul className="mt-4 space-y-2.5 text-sm">
               {INDORE_AREA_LINKS.map((item) => (
-                <li key={item.href}>
+                <li key={`${item.href}-${item.label}`}>
                   <Link
                     href={item.href}
                     className="text-slate-300 transition-colors hover:text-white"

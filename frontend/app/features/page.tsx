@@ -240,7 +240,7 @@ export default function FeaturesPage() {
             </p>
             <div className="mt-8">
               <Link
-                href="/hostels-in-indore"
+                href="/contact-us"
                 className="inline-flex items-center rounded-lg bg-[#27272A] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-600"
               >
                 Explore Hostels

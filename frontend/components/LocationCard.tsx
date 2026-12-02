@@ -102,7 +102,7 @@ export function LocationCard({ locality }: { locality: LocalityInfo }) {
                   Read Locality Guide
                 </Link>
                 <Link
-                  href={`/hostels-in-indore?location=${locality.slug}`}
+                  href={`/contact-us`}
                   onClick={() => setOpen(false)}
                   className="inline-flex items-center gap-1.5 rounded-lg bg-[#18181B] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
                 >

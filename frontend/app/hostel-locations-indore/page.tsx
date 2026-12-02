@@ -91,7 +91,7 @@ export default function HostelLocationsIndorePage() {
                   <p className="mt-1.5 text-sm text-slate-600">{loc.overview}</p>
                 </div>
                 <Link
-                  href={`/hostels-in-indore?location=${loc.slug}`}
+                  href={`/contact-us`}
                   className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#18181B] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF]"
                 >
                   Explore Hostels
@@ -169,7 +169,7 @@ export default function HostelLocationsIndorePage() {
             {otherLocalities.map((loc) => (
               <Link
                 key={loc.slug}
-                href={`/hostels-in-indore?location=${loc.slug}`}
+                href={`/contact-us`}
                 className="rounded-xl border border-slate-200/80 bg-white p-4 transition-colors hover:border-[#18181B]"
               >
                 <h3 className="text-sm font-semibold text-slate-900">{loc.name}</h3>

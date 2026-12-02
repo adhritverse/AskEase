@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ComingSoonCountdown } from "@/components/ComingSoonCountdown";
 import { ExploreHostelsClient } from "@/components/ExploreHostelsClient";
 import { SITE_CONFIG } from "@/lib/config";
 
@@ -69,6 +70,10 @@ function ListingsSkeleton() {
 }
 
 export default function HostelsInIndorePage() {
+  return <ComingSoonCountdown />;
+}
+
+export function _ArchivedHostelsInIndorePage() {
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
