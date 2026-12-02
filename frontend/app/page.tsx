@@ -198,7 +198,7 @@ export default function HomePage() {
           {/* Row 1: 5 / 7 Asymmetric Split */}
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
             <RiseIn className="flex flex-col justify-center rounded-2xl border border-stone-200/70 bg-[#FAF8F5] p-8 sm:p-10 lg:col-span-5">
-              <h2 className="text-3xl font-bold tracking-tight text-[#3F3F46] sm:text-4xl sm:leading-[1.15]">
+              <h2 className="text-3xl font-extrabold tracking-tight text-[#3F3F46] sm:text-4xl sm:leading-[1.15]">
                 Why pay more for the{" "}
                 <span className="rounded-md bg-[#DBEAFE] px-2 py-0.5 text-[#1E3A8A]">
                   same room?
@@ -221,7 +221,7 @@ export default function HomePage() {
                       <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#52525B]/10 text-[#52525B]">
                         <FeaturedIcon className="h-5 w-5" strokeWidth={1.75} />
                       </div>
-                      <h3 className="text-xl font-bold text-[#1E3A8A] sm:text-2xl">
+                      <h3 className="text-xl font-extrabold text-[#1E3A8A] sm:text-2xl">
                         {USPS[0].title}
                       </h3>
                     </div>
@@ -268,7 +268,7 @@ export default function HomePage() {
                       <Icon className="h-5 w-5" strokeWidth={1.75} />
                     </div>
                     <h3
-                      className={`text-base font-semibold ${
+                      className={`text-base font-bold ${
                         idx === 1 ? "text-[#1E3A8A]" : "text-[#3F3F46]"
                       }`}
                     >
@@ -301,7 +301,7 @@ export default function HomePage() {
                       <Icon className="h-5 w-5" strokeWidth={1.75} />
                     </div>
                     <h3
-                      className={`text-base font-semibold ${
+                      className={`text-base font-bold ${
                         idx === 1 ? "text-[#1E3A8A]" : "text-[#3F3F46]"
                       }`}
                     >
