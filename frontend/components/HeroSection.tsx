@@ -64,11 +64,11 @@ export default function HeroSection() {
               alt="AskEase Stay Discovery"
               fill
               priority
-              className="w-full object-cover object-center opacity-90"
+              className="w-full object-cover object-center"
             />
           </motion.div>
-          {/* Directional Readability Scrim (stronger vertical wash on mobile) */}
-          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/80 to-white/45 sm:bg-gradient-to-r sm:from-white/90 sm:via-white/50 sm:to-transparent" />
+          {/* Directional Readability Scrim (left-only on sm+, clean right side) */}
+          <div className="absolute inset-0 bg-gradient-to-b from-white/85 via-white/55 to-transparent sm:bg-gradient-to-r sm:from-white/85 sm:via-white/25 sm:via-45% sm:to-transparent" />
           {/* Top Fade Blend */}
           <div className="absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-white/50 to-transparent" />
           {/* Bottom Fade Blend */}
@@ -107,16 +107,26 @@ export default function HeroSection() {
               <span className="relative inline-block rounded-lg bg-[#DBEAFE] px-2 py-0.5 text-[#1E3A8A] sm:px-2.5">
                 Hostels &amp; PGs
               </span>{" "}
-              <span className="block sm:inline">in Indore.</span>
+              <span className="block sm:inline">
+                in{" "}
+                <span className="relative inline-block rounded-lg bg-[#FEF3C7] px-2 py-0.5 text-[#92400E] sm:px-2.5">
+                  Indore.
+                </span>
+              </span>
             </motion.h1>
 
             {/* Subheadline */}
             <motion.p
               variants={itemVariants}
-              className="mt-4 max-w-lg text-[15px] font-medium leading-relaxed text-zinc-500 sm:mt-5 sm:text-lg"
+              className="mt-4 max-w-lg text-[15px] font-medium leading-relaxed text-zinc-700 sm:mt-5 sm:text-lg"
             >
-              Compare rent, check room availability, and read genuine student
-              reviews—without paying brokerage.
+              <span className="rounded-md bg-white/90 px-1.5 py-0.5 text-[#3F3F46] shadow-[0_1px_4px_rgb(0,0,0,0.04)] box-decoration-clone">
+                Compare rent, check room availability, and read genuine student
+                reviews—
+              </span>{" "}
+              <span className="rounded-md bg-[#DCFCE7] px-1.5 py-0.5 font-semibold text-[#166534]">
+                without paying brokerage.
+              </span>
             </motion.p>
 
             {/* Compact Highlights */}
@@ -161,7 +171,7 @@ export default function HeroSection() {
               <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.97 }}>
                 <Link
                   href="/features"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-200/90 bg-white/95 px-5 py-3 text-sm font-semibold text-zinc-700 shadow-[0_2px_10px_rgb(0,0,0,0.03)] backdrop-blur-md transition-colors duration-200 hover:border-slate-300 hover:bg-white sm:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[#BFDBFE] bg-[#EFF6FF]/95 px-5 py-3 text-sm font-semibold text-[#1E3A8A] shadow-[0_2px_10px_rgb(30,58,138,0.08)] backdrop-blur-md transition-colors duration-200 hover:border-[#93C5FD] hover:bg-[#DBEAFE] sm:w-auto"
                 >
                   How It Works
                 </Link>
@@ -175,7 +185,7 @@ export default function HeroSection() {
               aria-label="Social links"
             >
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/askease.in?knvt=djdtOW1wdGNzYjM1"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Instagram"
@@ -243,7 +253,7 @@ export default function HeroSection() {
           className="absolute top-1/2 left-0 z-20 hidden -translate-y-1/2 flex-col items-center gap-7 rounded-r-xl border border-l-0 border-slate-200/80 bg-white/95 px-4 py-7 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-md sm:flex"
         >
           <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/askease.in?knvt=djdtOW1wdGNzYjM1"
             target="_blank"
             rel="noreferrer"
             aria-label="Instagram"
