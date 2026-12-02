@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import {
   BadgeCheck,
   Building2,
@@ -192,11 +193,11 @@ export default function HomePage() {
       <HeroSection />
 
       {/* Why pay more for the same room? */}
-      <section className="border-b border-[#DCE8FA] bg-white py-16 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-white py-16 sm:py-20">
         <div className="mx-auto w-[90%] max-w-[1440px] px-2 sm:px-4">
           {/* Row 1: 5 / 7 Asymmetric Split */}
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
-            <RiseIn className="flex flex-col justify-center rounded-2xl border border-[#DCE8FA] bg-[#F5F9FF] p-8 sm:p-10 lg:col-span-5">
+            <RiseIn className="flex flex-col justify-center rounded-2xl border border-stone-200/70 bg-[#FAF8F5] p-8 sm:p-10 lg:col-span-5">
               <h2 className="text-3xl font-bold tracking-tight text-[#3F3F46] sm:text-4xl sm:leading-[1.15]">
                 Why pay more for the{" "}
                 <span className="rounded-md bg-[#DBEAFE] px-2 py-0.5 text-[#1E3A8A]">
@@ -214,7 +215,7 @@ export default function HomePage() {
             {(() => {
               const FeaturedIcon = USPS[0].icon;
               return (
-                <div className="flex flex-col justify-between rounded-2xl border border-[#DCE8FA] bg-[#EFF6FF] p-8 transition-transform duration-200 hover:-translate-y-0.5 sm:p-10 lg:col-span-7">
+                <div className="flex flex-col justify-between rounded-2xl border border-stone-200/70 bg-[#FCFBF9] p-8 transition-transform duration-200 hover:-translate-y-0.5 sm:p-10 lg:col-span-7">
                   <div>
                     <div className="flex items-center gap-3.5">
                       <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#52525B]/10 text-[#52525B]">
@@ -230,7 +231,7 @@ export default function HomePage() {
                   </div>
 
                   {/* Clean Cost Comparison Visual */}
-                  <div className="mt-8 space-y-3 rounded-xl border border-[#DCE8FA] bg-white/80 p-4">
+                  <div className="mt-8 space-y-3 rounded-xl border border-stone-200/70 bg-white/80 p-4">
                     <div className="flex items-center gap-3 text-xs font-medium text-zinc-500">
                       <span className="w-28 shrink-0">AskEase Direct</span>
                       <div className="h-2.5 w-16 rounded-full bg-[#52525B]" />
@@ -256,10 +257,10 @@ export default function HomePage() {
                   key={item.title}
                   className={`flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
                     idx === 1
-                      ? "border-[#93C5FD]/80 bg-[#DBEAFE]/65"
+                      ? "border-stone-200/80 bg-[#FAF8F5]"
                       : idx % 2 === 0
-                        ? "border-[#DCE8FA] bg-[#F5F9FF]"
-                        : "border-[#DCE8FA] bg-[#EFF6FF]"
+                        ? "border-stone-200/70 bg-[#FAF8F5]"
+                        : "border-stone-200/70 bg-[#FCFBF9]"
                   }`}
                 >
                   <div className="flex items-center gap-3">
@@ -291,8 +292,8 @@ export default function HomePage() {
                   key={item.title}
                   className={`flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
                     idx === 1
-                      ? "border-[#93C5FD]/80 bg-[#DBEAFE]/65"
-                      : "border-[#DCE8FA] bg-[#EFF6FF]"
+                      ? "border-stone-200/80 bg-[#FAF8F5]"
+                      : "border-stone-200/70 bg-[#FCFBF9]"
                   }`}
                 >
                   <div className="flex items-center gap-3">
@@ -318,7 +319,7 @@ export default function HomePage() {
       </section>
 
       {/* Explore popular student areas in Indore */}
-      <section className="border-b border-[#DCE8FA] bg-white py-16 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-white py-16 sm:py-20">
         <div className="mx-auto w-[90%] max-w-[1440px] px-2 sm:px-4">
           <RiseIn className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
@@ -347,19 +348,26 @@ export default function HomePage() {
             {/* Tall Left Featured Card: Bhawarkua */}
             <Link
               href={POPULAR_AREAS[0].href}
-              className="group flex min-h-[260px] flex-col justify-between rounded-2xl bg-[#EFF6FF] p-8 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-5 lg:row-span-2"
+              className="group relative flex min-h-[260px] flex-col justify-between overflow-hidden rounded-2xl border border-stone-200/70 bg-[#FCFBF9] p-8 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-5 lg:row-span-2"
             >
-              <div className="flex items-center gap-2 text-[#52525B]">
-                <MapPin className="h-4 w-4" strokeWidth={1.75} />
+              <Image
+                src="/images/bhawarkua.jpg"
+                alt="Bhawarkua, Indore"
+                fill
+                className="rotate-180 object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+              />
+
+              <div className="relative z-10 inline-flex w-fit items-center gap-2 rounded-lg border border-white/25 bg-black/30 px-3 py-1.5 text-white backdrop-blur-md">
+                <MapPin className="h-3.5 w-3.5" strokeWidth={1.75} />
                 <span className="text-xs font-semibold uppercase tracking-wider">
                   Indore
                 </span>
               </div>
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-zinc-700 group-hover:text-[#52525B]">
+              <div className="relative z-10 mt-8">
+                <h3 className="text-2xl font-bold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
                   {POPULAR_AREAS[0].name}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-zinc-500 sm:text-base">
+                <p className="mt-2 text-sm leading-relaxed text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] sm:text-base">
                   {POPULAR_AREAS[0].description}
                 </p>
               </div>
@@ -368,19 +376,26 @@ export default function HomePage() {
             {/* Wide Top-Right Card: Vijay Nagar */}
             <Link
               href={POPULAR_AREAS[1].href}
-              className="group flex min-h-[170px] flex-col justify-between rounded-2xl bg-[#F5F9FF] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-7"
+              className="group relative flex min-h-[200px] flex-col items-end justify-between overflow-hidden rounded-2xl border border-stone-200/70 bg-[#FAF8F5] p-7 text-right shadow-[0_12px_36px_rgb(0,0,0,0.10)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_44px_rgb(0,0,0,0.16)] lg:col-span-7"
             >
-              <div className="flex items-center gap-2 text-[#52525B]">
-                <MapPin className="h-4 w-4" strokeWidth={1.75} />
+              <Image
+                src="/images/vijay-nagar-hub.jpg"
+                alt="The Hub, Vijay Nagar, Indore"
+                fill
+                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+              />
+
+              <div className="relative z-10 inline-flex w-fit items-center gap-2 rounded-lg border border-white/25 bg-black/30 px-3 py-1.5 text-white backdrop-blur-md">
+                <MapPin className="h-3.5 w-3.5" strokeWidth={1.75} />
                 <span className="text-xs font-semibold uppercase tracking-wider">
                   Indore
                 </span>
               </div>
-              <div className="mt-4">
-                <h3 className="text-xl font-semibold text-zinc-700 group-hover:text-[#52525B]">
+              <div className="relative z-10 mt-6 max-w-md">
+                <h3 className="text-xl font-semibold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
                   {POPULAR_AREAS[1].name}
                 </h3>
-                <p className="mt-1.5 text-sm text-zinc-500">
+                <p className="mt-1.5 text-sm text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
                   {POPULAR_AREAS[1].description}
                 </p>
               </div>
@@ -388,36 +403,61 @@ export default function HomePage() {
 
             {/* Bottom-Right Split: Rau + Palasia */}
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-7">
-              {POPULAR_AREAS.slice(2, 4).map((area, idx) => (
-                <Link
-                  key={area.name}
-                  href={area.href}
-                  className={`group flex min-h-[170px] flex-col justify-between rounded-2xl p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
-                    idx === 0 ? "bg-[#F5F9FF]" : "bg-[#EFF6FF]"
-                  }`}
-                >
-                  <div className="flex items-center gap-2 text-[#52525B]">
-                    <MapPin className="h-4 w-4" strokeWidth={1.75} />
-                    <span className="text-xs font-semibold uppercase tracking-wider">
-                      Indore
-                    </span>
-                  </div>
-                  <div className="mt-4">
-                    <h3 className="text-lg font-semibold text-zinc-700 group-hover:text-[#52525B]">
-                      {area.name}
-                    </h3>
-                    <p className="mt-1.5 text-sm text-zinc-500">
-                      {area.description}
-                    </p>
-                  </div>
-                </Link>
-              ))}
+              {POPULAR_AREAS.slice(2, 4).map((area, idx) => {
+                const isPalasia = idx === 1;
+                return (
+                  <Link
+                    key={area.name}
+                    href={area.href}
+                    className={`group relative flex min-h-[170px] flex-col overflow-hidden rounded-2xl border border-stone-200/70 p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
+                      isPalasia ? "justify-end" : "justify-between"
+                    } ${idx === 0 ? "bg-[#FAF8F5]" : "bg-[#FCFBF9]"}`}
+                  >
+                    {isPalasia && (
+                      <Image
+                        src="/images/palasia.jpg"
+                        alt="Palasia, Indore"
+                        fill
+                        className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                      />
+                    )}
+                    {!isPalasia && (
+                      <div className="relative z-10 inline-flex w-fit items-center gap-2 text-[#52525B]">
+                        <MapPin className="h-4 w-4" strokeWidth={1.75} />
+                        <span className="text-xs font-semibold uppercase tracking-wider">
+                          Indore
+                        </span>
+                      </div>
+                    )}
+                    <div className="relative z-10 mt-4">
+                      <h3
+                        className={`text-lg font-semibold ${
+                          isPalasia
+                            ? "text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
+                            : "text-zinc-700 group-hover:text-[#52525B]"
+                        }`}
+                      >
+                        {area.name}
+                      </h3>
+                      <p
+                        className={`mt-1.5 text-sm ${
+                          isPalasia
+                            ? "text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
+                            : "text-zinc-500"
+                        }`}
+                      >
+                        {area.description}
+                      </p>
+                    </div>
+                  </Link>
+                );
+              })}
             </div>
 
             {/* Bottom Asymmetric Strip: Geeta Bhawan (4) + Explore by locality (8) */}
             <Link
               href={POPULAR_AREAS[4].href}
-              className="group flex min-h-[160px] flex-col justify-between rounded-2xl bg-[#EFF6FF] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-4"
+              className="group flex min-h-[160px] flex-col justify-between rounded-2xl bg-[#FCFBF9] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-4"
             >
               <div className="flex items-center gap-2 text-[#52525B]">
                 <MapPin className="h-4 w-4" strokeWidth={1.75} />
@@ -437,7 +477,7 @@ export default function HomePage() {
 
             <Link
               href="/hostels-in-indore"
-              className="group flex min-h-[160px] flex-col justify-between rounded-2xl bg-[#F5F9FF] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-8"
+              className="group flex min-h-[160px] flex-col justify-between rounded-2xl bg-[#FAF8F5] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-8"
             >
               <div className="flex items-center gap-2 text-slate-500">
                 <Compass className="h-4 w-4" strokeWidth={1.75} />

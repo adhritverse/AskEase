@@ -20,7 +20,7 @@ export function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-[#DCE8FA]/70 bg-[#F5F9FF]/75 backdrop-blur-xl supports-[backdrop-filter]:bg-[#F5F9FF]/55 transition-colors duration-200">
+    <header className="sticky top-0 z-40 w-full border-b border-stone-200/70/70 bg-[#FAF8F5]/75 backdrop-blur-xl supports-[backdrop-filter]:bg-[#FAF8F5]/55 transition-colors duration-200">
       <nav
         aria-label="Primary navigation"
         className="mx-auto flex max-w-[1240px] items-center justify-between px-4 py-3 sm:px-6 lg:px-8"
@@ -90,7 +90,7 @@ export function Navbar() {
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="border-t border-[#DCE8FA]/70 bg-[#F5F9FF]/90 px-4 py-4 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-xl lg:hidden"
+            className="border-t border-stone-200/70/70 bg-[#FAF8F5]/90 px-4 py-4 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-xl lg:hidden"
           >
             <ul className="space-y-1.5">
               {NAV_LINKS.map((item) => {

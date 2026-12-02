@@ -4,8 +4,8 @@ export type BadgeTone = "blue" | "cream" | "neutral" | "navy";
 
 const BADGE_STYLES: Record<BadgeTone, string> = {
   blue: "bg-[#E0F2FE] text-[#52525B] border-[#BAE6FD]",
-  cream: "bg-[#EFF6FF] text-[#1E293B] border-[#E5E7EB]",
-  neutral: "bg-[#EFF6FF] text-[#64748B] border-[#E5E7EB]",
+  cream: "bg-[#FCFBF9] text-[#1E293B] border-[#E5E7EB]",
+  neutral: "bg-[#FCFBF9] text-[#64748B] border-[#E5E7EB]",
   navy: "bg-[#3F3F46] text-white border-[#3F3F46]",
 };
 
@@ -40,9 +40,9 @@ export function DashboardShell({
 }) {
   return (
     <div
-      className={`overflow-hidden rounded-2xl border border-[#DCE8FA] bg-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-300/80 hover:shadow-[0_14px_40px_rgb(16,38,74,0.08)] ${className}`}
+      className={`overflow-hidden rounded-2xl border border-stone-200/70 bg-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-300/80 hover:shadow-[0_14px_40px_rgb(16,38,74,0.08)] ${className}`}
     >
-      <div className="flex items-center justify-between border-b border-[#DCE8FA] bg-white px-4 py-3">
+      <div className="flex items-center justify-between border-b border-stone-200/70 bg-white px-4 py-3">
         <div className="flex items-center gap-2">
           <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F56]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#FFBD2E]" />
@@ -121,7 +121,7 @@ export function OccupancyMatrix({
           className={`flex flex-col items-center justify-center rounded-lg border py-2 text-[11px] font-semibold transition-colors ${
             room.occupied
               ? "border-[#BAE6FD] bg-[#E0F2FE] text-[#52525B]"
-              : "border-[#E5E7EB] bg-[#EFF6FF] text-[#64748B]"
+              : "border-[#E5E7EB] bg-[#FCFBF9] text-[#64748B]"
           }`}
         >
           <span>{room.id}</span>

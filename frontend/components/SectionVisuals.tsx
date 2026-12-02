@@ -55,8 +55,8 @@ export function ProblemChaosVisual() {
               </span>
             </div>
             <div className="mt-3 space-y-1.5 text-[11px] text-[#64748B]">
-              <p className="truncate rounded bg-[#F5F9FF] px-2 py-1">&ldquo;Room 204 AC leak — sent 3 days ago&rdquo;</p>
-              <p className="truncate rounded bg-[#F5F9FF] px-2 py-1">&ldquo;Payment screenshot lost in chat&rdquo;</p>
+              <p className="truncate rounded bg-[#FAF8F5] px-2 py-1">&ldquo;Room 204 AC leak — sent 3 days ago&rdquo;</p>
+              <p className="truncate rounded bg-[#FAF8F5] px-2 py-1">&ldquo;Payment screenshot lost in chat&rdquo;</p>
             </div>
           </div>
 
@@ -101,7 +101,7 @@ export function HowItWorksJourneyVisual() {
 
   return (
     <RiseIn className="mt-10">
-      <div className="rounded-2xl border border-[#E5E7EB] bg-[#EFF6FF]/70 p-5 sm:p-6">
+      <div className="rounded-2xl border border-[#E5E7EB] bg-[#FCFBF9]/70 p-5 sm:p-6">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-4">
           {stages.map((s, idx) => (
             <div key={s.step} className="relative flex items-center gap-3 rounded-xl border border-[#E5E7EB] bg-white p-3.5">
@@ -132,7 +132,7 @@ export function HowItWorksJourneyVisual() {
 export function ComparisonBeforeAfterVisual() {
   return (
     <RiseIn className="mt-10">
-      <div className="grid grid-cols-1 gap-4 rounded-2xl border border-[#E5E7EB] bg-[#F5F9FF] p-5 sm:grid-cols-2 sm:p-6">
+      <div className="grid grid-cols-1 gap-4 rounded-2xl border border-[#E5E7EB] bg-[#FAF8F5] p-5 sm:grid-cols-2 sm:p-6">
         {/* Before */}
         <div className="rounded-xl border border-[#E5E7EB] bg-white p-4">
           <div className="flex items-center justify-between">
@@ -147,7 +147,7 @@ export function ComparisonBeforeAfterVisual() {
             {["Spreadsheets", "Paper Files", "Chat Threads"].map((item) => (
               <div
                 key={item}
-                className="rounded-lg border border-dashed border-[#CBD5E1] bg-[#F5F9FF] px-2 py-2.5 text-center text-[11px] font-medium text-[#64748B]"
+                className="rounded-lg border border-dashed border-[#CBD5E1] bg-[#FAF8F5] px-2 py-2.5 text-center text-[11px] font-medium text-[#64748B]"
               >
                 {item}
               </div>

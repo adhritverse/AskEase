@@ -85,7 +85,7 @@ export default function AboutUsPage() {
       />
 
       {/* Hero */}
-      <section className="border-b border-[#DCE8FA] bg-white py-14 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-white py-14 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <RiseIn className="max-w-3xl">
             <h1 className="text-3xl font-bold tracking-tight text-zinc-700 sm:text-4xl lg:text-5xl">
@@ -100,10 +100,10 @@ export default function AboutUsPage() {
       </section>
 
       {/* Our Story, Mission & Vision */}
-      <section className="border-b border-[#DCE8FA] bg-[#F5F9FF] py-16 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-[#FAF8F5] py-16 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            <RiseIn className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] lg:col-span-3">
+            <RiseIn className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] lg:col-span-3">
               <h2 className="text-xl font-bold text-zinc-700 sm:text-2xl">
                 Our story
               </h2>
@@ -116,7 +116,7 @@ export default function AboutUsPage() {
               </p>
             </RiseIn>
 
-            <RiseIn className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] lg:col-span-1">
+            <RiseIn className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] lg:col-span-1">
               <h2 className="text-xl font-bold text-zinc-700">Our mission</h2>
               <p className="mt-3 text-sm leading-relaxed text-zinc-500">
                 Make student accommodation more affordable, accessible and
@@ -124,7 +124,7 @@ export default function AboutUsPage() {
               </p>
             </RiseIn>
 
-            <RiseIn className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] lg:col-span-2">
+            <RiseIn className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] lg:col-span-2">
               <h2 className="text-xl font-bold text-zinc-700">Our vision</h2>
               <p className="mt-3 text-sm leading-relaxed text-zinc-500">
                 Build a connected student accommodation ecosystem across India,
@@ -136,7 +136,7 @@ export default function AboutUsPage() {
       </section>
 
       {/* What we believe in */}
-      <section className="border-b border-[#DCE8FA] bg-white py-16 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <RiseIn className="max-w-2xl">
             <h2 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl">
@@ -150,7 +150,7 @@ export default function AboutUsPage() {
               return (
                 <div
                   key={item.title}
-                  className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]"
+                  className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]"
                 >
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#52525B]/10 text-[#52525B]">
                     <Icon className="h-5 w-5" strokeWidth={1.75} />
@@ -169,10 +169,10 @@ export default function AboutUsPage() {
       </section>
 
       {/* Technology meets real estate & Team */}
-      <section className="border-b border-[#DCE8FA] bg-[#F5F9FF] py-16 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-[#FAF8F5] py-16 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
-            <RiseIn className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+            <RiseIn className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#52525B]/10 text-[#52525B]">
                 <Building2 className="h-5 w-5" strokeWidth={1.75} />
               </div>
@@ -185,7 +185,7 @@ export default function AboutUsPage() {
               </p>
             </RiseIn>
 
-            <RiseIn className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+            <RiseIn className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
               <h2 className="text-xl font-bold text-zinc-700">
                 The people behind AskEase
               </h2>

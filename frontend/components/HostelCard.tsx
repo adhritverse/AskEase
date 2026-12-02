@@ -19,7 +19,7 @@ export function HostelCard({
   onViewDetails,
 }: HostelCardProps) {
   const cardContent = (
-    <figure className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#DCE8FA] bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_38px_rgb(0,0,0,0.09)]">
+    <figure className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-stone-200/70 bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_38px_rgb(0,0,0,0.09)]">
       <Image
         src={hostel.image}
         alt={hostel.imageAlt}

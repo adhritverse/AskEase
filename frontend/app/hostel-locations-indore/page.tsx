@@ -42,7 +42,7 @@ export default function HostelLocationsIndorePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <section className="border-b border-[#DCE8FA] bg-slate-50/60 py-12 sm:py-16">
+      <section className="border-b border-stone-200/70 bg-slate-50/60 py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav aria-label="Breadcrumb" className="mb-4 text-xs text-slate-500">
             <Link href="/" className="hover:text-[#3F3F46]">
@@ -80,7 +80,7 @@ export default function HostelLocationsIndorePage() {
             <article
               key={loc.slug}
               id={loc.slug}
-              className="scroll-mt-24 rounded-2xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.03)] sm:p-8"
+              className="scroll-mt-24 rounded-2xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.03)] sm:p-8"
             >
               <div className="flex flex-col justify-between gap-4 border-b border-slate-100 pb-5 sm:flex-row sm:items-center">
                 <div>
@@ -160,7 +160,7 @@ export default function HostelLocationsIndorePage() {
       </section>
 
       {/* Additional Indore Neighborhoods */}
-      <section className="border-t border-[#DCE8FA] bg-slate-50/50 py-12 sm:py-16">
+      <section className="border-t border-stone-200/70 bg-slate-50/50 py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-xl font-bold text-zinc-700 sm:text-2xl">
             More Indore Neighborhoods
@@ -170,7 +170,7 @@ export default function HostelLocationsIndorePage() {
               <Link
                 key={loc.slug}
                 href={`/contact-us`}
-                className="rounded-xl border border-[#DCE8FA] bg-white p-4 transition-colors hover:border-[#3F3F46]"
+                className="rounded-xl border border-stone-200/70 bg-white p-4 transition-colors hover:border-[#3F3F46]"
               >
                 <h3 className="text-sm font-semibold text-zinc-700">{loc.name}</h3>
                 <p className="mt-1 text-xs leading-relaxed text-zinc-500">

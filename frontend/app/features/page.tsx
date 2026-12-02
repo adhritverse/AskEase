@@ -136,7 +136,7 @@ export default function FeaturesPage() {
       />
 
       {/* Hero */}
-      <section className="border-b border-[#DCE8FA] bg-white py-14 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-white py-14 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <RiseIn className="max-w-3xl">
             <h1 className="text-3xl font-bold tracking-tight text-zinc-700 sm:text-4xl lg:text-5xl">
@@ -151,7 +151,7 @@ export default function FeaturesPage() {
       </section>
 
       {/* Find smarter and save more */}
-      <section className="border-b border-[#DCE8FA] bg-[#F5F9FF] py-16 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-[#FAF8F5] py-16 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <RiseIn className="max-w-2xl">
             <h2 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl">
@@ -180,10 +180,10 @@ export default function FeaturesPage() {
                   key={item.title}
                   className={`${spans[idx % spans.length]} flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
                     isHighlighted
-                      ? "border-[#93C5FD]/80 bg-[#DBEAFE]/65"
+                      ? "border-stone-200/80 bg-[#FAF8F5]"
                       : idx % 2 === 0
-                        ? "border-[#DCE8FA] bg-[#F5F9FF]"
-                        : "border-[#DCE8FA] bg-[#EFF6FF]"
+                        ? "border-stone-200/70 bg-[#FAF8F5]"
+                        : "border-stone-200/70 bg-[#FCFBF9]"
                   }`}
                 >
                   <div className="flex items-center gap-3">
@@ -209,8 +209,8 @@ export default function FeaturesPage() {
       </section>
 
       {/* Manage your hostel life (Planned features) */}
-      <section className="border-b border-[#DCE8FA] bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+      <section className="border-b border-stone-200/70 bg-white py-16 sm:py-20">
+        <div className="mx-auto w-[90%] max-w-[1440px] px-2 sm:px-4">
           <RiseIn className="max-w-2xl">
             <span className="inline-block rounded-lg border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-zinc-500">
               Planned features
@@ -228,12 +228,12 @@ export default function FeaturesPage() {
             {PLANNED_FEATURES.map((item, idx) => {
               const Icon = item.icon;
               const spans = [
+                "lg:col-span-3",
                 "lg:col-span-5",
-                "lg:col-span-7",
+                "lg:col-span-4",
                 "lg:col-span-8",
                 "lg:col-span-4",
-                "lg:col-span-6",
-                "lg:col-span-6",
+                "lg:col-span-12",
               ];
               const isHighlighted = idx === 1 || idx === 2;
               return (
@@ -241,14 +241,14 @@ export default function FeaturesPage() {
                   key={item.title}
                   className={`${spans[idx % spans.length]} flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
                     isHighlighted
-                      ? "border-[#93C5FD]/80 bg-[#DBEAFE]/55"
+                      ? "border-stone-200/80 bg-[#FAF8F5]"
                       : idx % 2 === 0
-                        ? "border-[#DCE8FA] bg-[#EFF6FF]"
-                        : "border-[#DCE8FA] bg-[#F5F9FF]"
+                        ? "border-stone-200/70 bg-[#FCFBF9]"
+                        : "border-stone-200/70 bg-[#FAF8F5]"
                   }`}
                 >
                   <div className="flex items-center gap-3">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#DCE8FA] bg-white text-zinc-600">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-stone-200/70 bg-white text-zinc-600">
                       <Icon className="h-5 w-5" strokeWidth={1.75} />
                     </div>
                     <h3

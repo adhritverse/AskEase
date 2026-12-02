@@ -100,7 +100,7 @@ export function _ArchivedHostelsInIndorePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <section className="border-b border-[#DCE8FA] bg-slate-50/60 py-10 sm:py-14">
+      <section className="border-b border-stone-200/70 bg-slate-50/60 py-10 sm:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h1 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl lg:text-4xl">
             Find a Hostel That Fits Your Budget in Indore
@@ -121,7 +121,7 @@ export function _ArchivedHostelsInIndorePage() {
                 <Link
                   key={item.title}
                   href={item.href}
-                  className="rounded-xl border border-[#DCE8FA] bg-white p-4 transition-colors hover:border-[#52525B]/40"
+                  className="rounded-xl border border-stone-200/70 bg-white p-4 transition-colors hover:border-[#52525B]/40"
                 >
                   <p className="text-sm font-semibold text-zinc-700">
                     {item.title}
@@ -143,10 +143,10 @@ export function _ArchivedHostelsInIndorePage() {
       </div>
 
       {/* Real experiences. Better decisions. */}
-      <section className="border-t border-[#DCE8FA] bg-[#F5F9FF] py-12 sm:py-16">
+      <section className="border-t border-stone-200/70 bg-[#FAF8F5] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-            <div className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+            <div className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
               <h2 className="text-xl font-bold text-zinc-700">
                 Real experiences. Better decisions.
               </h2>
@@ -157,7 +157,7 @@ export function _ArchivedHostelsInIndorePage() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+            <div className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
               <h2 className="text-xl font-bold text-zinc-700">
                 Compare more. Spend less.
               </h2>

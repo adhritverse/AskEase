@@ -88,7 +88,7 @@ export default function ContactUsPage() {
       />
 
       {/* Hero */}
-      <section className="border-b border-[#DCE8FA] bg-white py-14 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-white py-14 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <RiseIn className="max-w-3xl">
             <h1 className="text-3xl font-bold tracking-tight text-zinc-700 sm:text-4xl lg:text-5xl">
@@ -107,7 +107,7 @@ export default function ContactUsPage() {
       </section>
 
       {/* Form & Connect with us */}
-      <section className="border-b border-[#DCE8FA] bg-[#F5F9FF] py-16 sm:py-20">
+      <section className="border-b border-stone-200/70 bg-[#FAF8F5] py-16 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-3">
             <div className="lg:col-span-2">
@@ -121,7 +121,7 @@ export default function ContactUsPage() {
             </div>
 
             <div className="space-y-6">
-              <div className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+              <div className="rounded-xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
                 <h2 className="text-lg font-bold text-zinc-700">
                   Connect with us
                 </h2>

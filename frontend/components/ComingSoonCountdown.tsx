@@ -51,8 +51,8 @@ export function ComingSoonCountdown() {
 
   return (
     <main className="flex min-h-[calc(100vh-140px)] items-center justify-center bg-white px-4 py-16 sm:px-6 lg:px-8">
-      <div className="w-full max-w-3xl rounded-2xl border border-[#DCE8FA] bg-[#EFF6FF] p-8 text-center shadow-[0_8px_30px_rgb(0,0,0,0.04)] sm:p-12">
-        <div className="mx-auto inline-flex items-center gap-2 rounded-lg border border-[#DCE8FA] bg-white px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#52525B]">
+      <div className="w-full max-w-3xl rounded-2xl border border-stone-200/70 bg-[#FCFBF9] p-8 text-center shadow-[0_8px_30px_rgb(0,0,0,0.04)] sm:p-12">
+        <div className="mx-auto inline-flex items-center gap-2 rounded-lg border border-stone-200/70 bg-white px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#52525B]">
           <Calendar className="h-3.5 w-3.5" strokeWidth={2} />
           <span>Launching 15 December 2026</span>
         </div>
@@ -71,7 +71,7 @@ export function ComingSoonCountdown() {
           {units.map((unit) => (
             <div
               key={unit.label}
-              className="flex flex-col items-center justify-center rounded-2xl border border-[#DCE8FA] bg-[#F5F9FF] px-4 py-6"
+              className="flex flex-col items-center justify-center rounded-2xl border border-stone-200/70 bg-[#FAF8F5] px-4 py-6"
             >
               <span className="font-mono text-3xl font-bold tracking-tight text-[#3F3F46] tabular-nums sm:text-4xl">
                 {String(unit.value).padStart(2, "0")}

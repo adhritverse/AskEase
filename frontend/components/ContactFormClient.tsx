@@ -89,7 +89,7 @@ export function ContactFormClient() {
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="space-y-4 rounded-2xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.03)] sm:p-8"
+      className="space-y-4 rounded-2xl border border-stone-200/70 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.03)] sm:p-8"
     >
       {/* Honeypot field for spam protection */}
       <input

@@ -26,7 +26,7 @@ const FEATURES = [
           ].map((b) => (
             <div
               key={b.name}
-              className="rounded-xl border border-[#E5E7EB] bg-[#EFF6FF]/60 p-3"
+              className="rounded-xl border border-[#E5E7EB] bg-[#FCFBF9]/60 p-3"
             >
               <p className="text-xs font-bold text-[#3F3F46]">{b.name}</p>
               <p className="mt-1 text-[11px] font-semibold text-[#52525B]">
@@ -91,7 +91,7 @@ const FEATURES = [
                       className={`rounded px-2 py-0.5 text-[10px] font-semibold ${
                         r.doc === "Verified"
                           ? "bg-[#E0F2FE] text-[#52525B]"
-                          : "bg-[#EFF6FF] text-[#1E293B]"
+                          : "bg-[#FCFBF9] text-[#1E293B]"
                       }`}
                     >
                       {r.doc}
@@ -124,7 +124,7 @@ const FEATURES = [
             <p className="text-[11px] text-[#64748B]">Collected This Cycle</p>
             <p className="mt-1 text-base font-bold text-[#3F3F46]">88% On-Time</p>
           </div>
-          <div className="rounded-xl border border-[#E5E7EB] bg-[#EFF6FF]/70 p-3">
+          <div className="rounded-xl border border-[#E5E7EB] bg-[#FCFBF9]/70 p-3">
             <p className="text-[11px] text-[#64748B]">Pending Follow-ups</p>
             <p className="mt-1 text-base font-bold text-[#3F3F46]">6 Accounts</p>
           </div>
@@ -166,11 +166,11 @@ const FEATURES = [
         <div className="grid grid-cols-3 gap-2.5 text-xs">
           {[
             { room: "201", status: "Full", color: "bg-[#E0F2FE] text-[#52525B] border-[#52525B]/20" },
-            { room: "202", status: "1 Bed Open", color: "bg-[#EFF6FF] text-[#1E293B] border-[#E5E7EB]" },
+            { room: "202", status: "1 Bed Open", color: "bg-[#FCFBF9] text-[#1E293B] border-[#E5E7EB]" },
             { room: "203", status: "Full", color: "bg-[#E0F2FE] text-[#52525B] border-[#52525B]/20" },
             { room: "204", status: "Full", color: "bg-[#E0F2FE] text-[#52525B] border-[#52525B]/20" },
             { room: "205", status: "Available", color: "bg-white text-[#3F3F46] border-[#E5E7EB]" },
-            { room: "206", status: "1 Bed Open", color: "bg-[#EFF6FF] text-[#1E293B] border-[#E5E7EB]" },
+            { room: "206", status: "1 Bed Open", color: "bg-[#FCFBF9] text-[#1E293B] border-[#E5E7EB]" },
           ].map((cell) => (
             <div
               key={cell.room}
@@ -240,7 +240,7 @@ const FEATURES = [
     visual: (
       <DashboardShell title="Operational Analytics" tag="Monthly Trend">
         <div className="space-y-3">
-          <div className="flex items-end justify-between gap-2 rounded-xl border border-[#E5E7EB] bg-[#EFF6FF]/50 p-4 h-36">
+          <div className="flex items-end justify-between gap-2 rounded-xl border border-[#E5E7EB] bg-[#FCFBF9]/50 p-4 h-36">
             {[58, 66, 72, 78, 85, 92].map((val, idx) => (
               <div key={idx} className="flex flex-1 flex-col items-center gap-1.5 h-full justify-end">
                 <div

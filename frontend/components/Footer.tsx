@@ -10,7 +10,7 @@ const FOOTER_LINKS = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-[#DCE8FA]/70 bg-[#F5F9FF]/80 text-zinc-500 backdrop-blur-xl">
+    <footer className="border-t border-stone-200/70/70 bg-[#FAF8F5]/80 text-zinc-500 backdrop-blur-xl">
       <div className="mx-auto max-w-[1240px] px-4 py-8 sm:px-6 lg:px-8">
         <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
           <div className="flex flex-col gap-2">
@@ -48,7 +48,7 @@ export function Footer() {
           </nav>
         </div>
 
-        <div className="mt-6 flex flex-col items-start justify-between gap-2 border-t border-[#DCE8FA]/70 pt-5 text-xs text-zinc-400 sm:flex-row sm:items-center">
+        <div className="mt-6 flex flex-col items-start justify-between gap-2 border-t border-stone-200/70/70 pt-5 text-xs text-zinc-400 sm:flex-row sm:items-center">
           <p>&copy; 2026 AskEase. All rights reserved.</p>
           <p>
             An initiative by Adhritverse Technologies and VyorAI, in

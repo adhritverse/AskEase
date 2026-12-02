@@ -18,7 +18,7 @@ export function LocationCard({ locality }: { locality: LocalityInfo }) {
           aria-label={`View hostels and details for ${locality.name}, Indore`}
           className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3F3F46] rounded-xl"
         >
-          <figure className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#DCE8FA] bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_38px_rgb(0,0,0,0.09)]">
+          <figure className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-stone-200/70 bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_38px_rgb(0,0,0,0.09)]">
             <Image
               src={locality.image}
               alt={locality.imageAlt}

@@ -410,7 +410,7 @@ export function ExploreHostelsClient() {
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
         {/* Desktop Sidebar Filters */}
         <aside className="hidden lg:col-span-3 lg:block">
-          <div className="sticky top-24 rounded-xl border border-[#DCE8FA] bg-white p-5 shadow-[0_8px_30px_rgb(0,0,0,0.03)]">
+          <div className="sticky top-24 rounded-xl border border-stone-200/70 bg-white p-5 shadow-[0_8px_30px_rgb(0,0,0,0.03)]">
             <h2 className="mb-4 text-sm font-semibold text-zinc-700">
               Filter Results
             </h2>
@@ -430,7 +430,7 @@ export function ExploreHostelsClient() {
               Indore
             </p>
             {shortlistedIds.length > 0 && (
-              <span className="inline-flex items-center gap-1.5 rounded-md bg-[#EFF6FF] px-2.5 py-1 text-xs font-semibold text-[#3F3F46]">
+              <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FCFBF9] px-2.5 py-1 text-xs font-semibold text-[#3F3F46]">
                 <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
                 {shortlistedIds.length} Shortlisted
               </span>
