@@ -128,7 +128,7 @@ export default function ContactUsPage() {
                 <div className="mt-4 space-y-4 text-sm text-slate-600">
                   <div className="flex items-start gap-3">
                     <MapPin
-                      className="mt-0.5 h-4 w-4 shrink-0 text-[#2563EB]"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-[#27272A]"
                       strokeWidth={1.75}
                     />
                     <span>Indore, Madhya Pradesh, India</span>
@@ -136,12 +136,12 @@ export default function ContactUsPage() {
                   {SITE_CONFIG.contact.email && (
                     <div className="flex items-start gap-3">
                       <Mail
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#2563EB]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#27272A]"
                         strokeWidth={1.75}
                       />
                       <a
                         href={`mailto:${SITE_CONFIG.contact.email}`}
-                        className="font-medium text-slate-800 hover:text-[#2563EB]"
+                        className="font-medium text-slate-800 hover:text-[#27272A]"
                       >
                         {SITE_CONFIG.contact.email}
                       </a>
@@ -150,12 +150,12 @@ export default function ContactUsPage() {
                   {hasConfirmedPhone && (
                     <div className="flex items-start gap-3">
                       <Phone
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#2563EB]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#27272A]"
                         strokeWidth={1.75}
                       />
                       <a
                         href={`tel:${SITE_CONFIG.contact.phone.replace(/\s+/g, "")}`}
-                        className="font-medium text-slate-800 hover:text-[#2563EB]"
+                        className="font-medium text-slate-800 hover:text-[#27272A]"
                       >
                         {SITE_CONFIG.contact.phone}
                       </a>

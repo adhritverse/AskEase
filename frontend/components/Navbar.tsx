@@ -20,14 +20,14 @@ export function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-[#E5E7EB] bg-white/95 backdrop-blur-md transition-colors duration-200">
+    <header className="sticky top-0 z-40 w-full border-b border-slate-200/60 bg-white/75 backdrop-blur-xl supports-[backdrop-filter]:bg-white/55 transition-colors duration-200">
       <nav
         aria-label="Primary navigation"
         className="mx-auto flex max-w-[1240px] items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8"
       >
         <Link
           href="/"
-          className="flex items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
+          className="flex items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#27272A]"
           aria-label="AskEase Home"
         >
           <Image
@@ -51,7 +51,7 @@ export function Navbar() {
                   href={item.href}
                   className={`relative text-sm transition-colors duration-200 ${
                     isActive
-                      ? "font-semibold text-[#2563EB]"
+                      ? "font-semibold text-[#27272A]"
                       : "font-medium text-[#64748B] hover:text-[#1E293B]"
                   }`}
                 >
@@ -61,7 +61,7 @@ export function Navbar() {
                   <motion.span
                     layoutId="navbar-active-indicator"
                     transition={{ duration: 0.35, ease: EASE_PREMIUM }}
-                    className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-[#2563EB]"
+                    className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-[#27272A]"
                   />
                 )}
               </li>
@@ -76,7 +76,7 @@ export function Navbar() {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={mobileOpen}
-          className="inline-flex items-center justify-center rounded-lg p-2 text-[#64748B] transition-colors duration-200 hover:bg-[#F6FAFD] hover:text-[#1E293B] lg:hidden"
+          className="inline-flex items-center justify-center rounded-lg p-2 text-[#64748B] transition-colors duration-200 hover:bg-[#FAF8F5] hover:text-[#1E293B] lg:hidden"
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -90,7 +90,7 @@ export function Navbar() {
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="border-t border-[#E5E7EB] bg-white px-4 py-4 shadow-sm lg:hidden"
+            className="border-t border-slate-200/60 bg-white/80 px-4 py-4 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-xl lg:hidden"
           >
             <ul className="space-y-1.5">
               {NAV_LINKS.map((item) => {
@@ -104,8 +104,8 @@ export function Navbar() {
                       onClick={() => setMobileOpen(false)}
                       className={`block rounded-lg px-3 py-2 text-sm transition-colors duration-150 ${
                         isActive
-                          ? "bg-[#2563EB]/8 font-semibold text-[#2563EB]"
-                          : "font-medium text-[#1E293B] hover:bg-[#F6FAFD]"
+                          ? "bg-[#27272A]/8 font-semibold text-[#27272A]"
+                          : "font-medium text-[#1E293B] hover:bg-[#FAF8F5]"
                       }`}
                     >
                       {item.label}

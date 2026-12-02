@@ -71,7 +71,7 @@ export function HostelCard({
           aria-pressed={isShortlisted}
           className={`absolute right-3 top-3 z-10 rounded-lg p-2 shadow-sm transition-colors ${
             isShortlisted
-              ? "bg-[#1D4ED8] text-white"
+              ? "bg-[#18181B] text-white"
               : "bg-white/90 text-slate-700 hover:bg-white"
           }`}
         >
@@ -84,7 +84,7 @@ export function HostelCard({
           type="button"
           onClick={() => onViewDetails(hostel)}
           aria-label={`View details for ${hostel.name} in ${hostel.locality}`}
-          className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] rounded-xl"
+          className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18181B] rounded-xl"
         >
           {cardContent}
         </button>
@@ -92,7 +92,7 @@ export function HostelCard({
         <Link
           href={`/hostels-in-indore?location=${hostel.localitySlug}`}
           aria-label={`View details for ${hostel.name} in ${hostel.locality}`}
-          className="block w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] rounded-xl"
+          className="block w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18181B] rounded-xl"
         >
           {cardContent}
         </Link>

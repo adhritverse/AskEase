@@ -20,7 +20,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
                 type="button"
                 aria-expanded={isOpen}
                 onClick={() => setOpenIndex(isOpen ? null : idx)}
-                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-[#0A192F] transition-colors duration-200 hover:bg-[#F6FAFD]/70 sm:px-6 sm:text-base"
+                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-[#18181B] transition-colors duration-200 hover:bg-[#FAF8F5]/70 sm:px-6 sm:text-base"
               >
                 <span>{item.question}</span>
                 <motion.span
@@ -30,7 +30,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
                 >
                   <ChevronDown
                     className={`h-4 w-4 transition-colors duration-200 ${
-                      isOpen ? "text-[#2563EB]" : "text-[#64748B]"
+                      isOpen ? "text-[#27272A]" : "text-[#64748B]"
                     }`}
                     aria-hidden="true"
                   />

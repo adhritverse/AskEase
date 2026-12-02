@@ -223,7 +223,7 @@ export function ExploreHostelsClient() {
             setLocation(e.target.value);
             trackEvent("filter_applied", { filter: "location", value: e.target.value });
           }}
-          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
         >
           <option value="">All Indore Locations</option>
           {INDORE_LOCALITIES.map((loc) => (
@@ -246,7 +246,7 @@ export function ExploreHostelsClient() {
             placeholder="e.g. 4000"
             value={minBudget}
             onChange={(e) => setMinBudget(e.target.value)}
-            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           />
         </div>
         <div>
@@ -260,7 +260,7 @@ export function ExploreHostelsClient() {
             placeholder="e.g. 10000"
             value={maxBudget}
             onChange={(e) => setMaxBudget(e.target.value)}
-            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           />
         </div>
       </div>
@@ -275,7 +275,7 @@ export function ExploreHostelsClient() {
             setGender(e.target.value);
             trackEvent("filter_applied", { filter: "gender", value: e.target.value });
           }}
-          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
         >
           <option value="">Any</option>
           <option value="Boys">Boys</option>
@@ -294,7 +294,7 @@ export function ExploreHostelsClient() {
             setRoomType(e.target.value);
             trackEvent("filter_applied", { filter: "roomType", value: e.target.value });
           }}
-          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
         >
           <option value="">Any Room Type</option>
           <option value="Single">Single Occupancy</option>
@@ -326,7 +326,7 @@ export function ExploreHostelsClient() {
                 type="checkbox"
                 checked={item.checked}
                 onChange={(e) => item.set(e.target.checked)}
-                className="h-4 w-4 rounded border-slate-300 text-[#1D4ED8] focus:ring-[#1D4ED8]"
+                className="h-4 w-4 rounded border-slate-300 text-[#18181B] focus:ring-[#18181B]"
               />
               {item.label}
             </label>
@@ -361,7 +361,7 @@ export function ExploreHostelsClient() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by locality, hostel name, or landmark..."
             aria-label="Search hostels in Indore"
-            className="w-full rounded-lg border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="w-full rounded-lg border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           />
         </div>
 
@@ -379,7 +379,7 @@ export function ExploreHostelsClient() {
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as SortOption)}
             aria-label="Sort hostels"
-            className="rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-700 focus:border-[#1D4ED8] focus:outline-none"
+            className="rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-700 focus:border-[#18181B] focus:outline-none"
           >
             <option value="relevance">Sort: Relevance</option>
             <option value="price-asc">Price: Low to High</option>
@@ -430,7 +430,7 @@ export function ExploreHostelsClient() {
               Indore
             </p>
             {shortlistedIds.length > 0 && (
-              <span className="inline-flex items-center gap-1.5 rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-[#1D4ED8]">
+              <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FAF8F5] px-2.5 py-1 text-xs font-semibold text-[#18181B]">
                 <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
                 {shortlistedIds.length} Shortlisted
               </span>
@@ -448,7 +448,7 @@ export function ExploreHostelsClient() {
               <button
                 type="button"
                 onClick={clearAllFilters}
-                className="mt-4 rounded-lg bg-[#1D4ED8] px-4 py-2 text-sm font-semibold text-white hover:bg-[#1E40AF]"
+                className="mt-4 rounded-lg bg-[#18181B] px-4 py-2 text-sm font-semibold text-white hover:bg-[#1E40AF]"
               >
                 Clear Filters
               </button>
@@ -506,7 +506,7 @@ export function ExploreHostelsClient() {
                   {selectedHostel.name}
                 </h2>
                 <p className="mt-1 flex items-center gap-1.5 text-sm text-slate-600">
-                  <MapPin className="h-4 w-4 text-[#1D4ED8]" aria-hidden="true" />
+                  <MapPin className="h-4 w-4 text-[#18181B]" aria-hidden="true" />
                   {selectedHostel.locality}, Indore • Near {selectedHostel.nearbyLandmark}
                 </p>
               </div>
@@ -559,7 +559,7 @@ export function ExploreHostelsClient() {
                     key={amenity}
                     className="inline-flex items-center gap-1 rounded-md border border-slate-200 px-2.5 py-1 text-xs font-medium text-slate-700"
                   >
-                    <CheckCircle2 className="h-3.5 w-3.5 text-[#1D4ED8]" aria-hidden="true" />
+                    <CheckCircle2 className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
                     {amenity}
                   </span>
                 ))}
@@ -583,7 +583,7 @@ export function ExploreHostelsClient() {
                     locality: selectedHostel.locality,
                   })
                 }
-                className="inline-flex items-center gap-2 rounded-lg bg-[#1D4ED8] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#18181B] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
               >
                 Enquire Now
               </Link>

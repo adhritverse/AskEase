@@ -116,7 +116,7 @@ export default function HostelsInIndorePage() {
                 <Link
                   key={item.title}
                   href={item.href}
-                  className="rounded-xl border border-slate-200/80 bg-white p-4 transition-colors hover:border-[#2563EB]/40"
+                  className="rounded-xl border border-slate-200/80 bg-white p-4 transition-colors hover:border-[#27272A]/40"
                 >
                   <p className="text-sm font-semibold text-slate-900">
                     {item.title}
@@ -163,7 +163,7 @@ export default function HostelsInIndorePage() {
               <div className="mt-4">
                 <a
                   href="#listings"
-                  className="inline-flex items-center rounded-lg bg-[#2563EB] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0A192F]"
+                  className="inline-flex items-center rounded-lg bg-[#27272A] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#18181B]"
                 >
                   Explore Available Rooms
                 </a>

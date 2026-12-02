@@ -26,7 +26,7 @@ const SUPPORT_LINKS = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-[#0A192F] text-slate-300">
+    <footer className="border-t border-white/10 bg-[#18181B] text-slate-300">
       <RiseIn className="mx-auto max-w-[1240px] px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}

@@ -110,7 +110,7 @@ export default function RoomFloorPlan3D() {
   return (
     <div
       ref={ref}
-      className="relative h-[360px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#F6FAFD] shadow-xs sm:h-[400px]"
+      className="relative h-[360px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#FAF8F5] shadow-xs sm:h-[400px]"
     >
       {isActive ? (
         <Canvas camera={{ position: [3.6, 3.2, 4.0], fov: 36 }} dpr={[1, 1.5]}>

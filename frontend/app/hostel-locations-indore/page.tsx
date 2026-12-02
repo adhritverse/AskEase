@@ -45,7 +45,7 @@ export default function HostelLocationsIndorePage() {
       <section className="border-b border-slate-200/80 bg-slate-50/60 py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav aria-label="Breadcrumb" className="mb-4 text-xs text-slate-500">
-            <Link href="/" className="hover:text-[#1D4ED8]">
+            <Link href="/" className="hover:text-[#18181B]">
               Home
             </Link>{" "}
             / <span className="font-medium text-slate-800">Indore Locations</span>
@@ -65,7 +65,7 @@ export default function HostelLocationsIndorePage() {
               <a
                 key={loc.slug}
                 href={`#${loc.slug}`}
-                className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 transition-colors hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+                className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 transition-colors hover:border-[#18181B] hover:text-[#18181B]"
               >
                 {loc.name}
               </a>
@@ -85,14 +85,14 @@ export default function HostelLocationsIndorePage() {
               <div className="flex flex-col justify-between gap-4 border-b border-slate-100 pb-5 sm:flex-row sm:items-center">
                 <div>
                   <h2 className="flex items-center gap-2 text-xl font-bold text-slate-900 sm:text-2xl">
-                    <MapPin className="h-5 w-5 text-[#1D4ED8]" aria-hidden="true" />
+                    <MapPin className="h-5 w-5 text-[#18181B]" aria-hidden="true" />
                     Hostels &amp; PGs in {loc.name}, Indore
                   </h2>
                   <p className="mt-1.5 text-sm text-slate-600">{loc.overview}</p>
                 </div>
                 <Link
                   href={`/hostels-in-indore?location=${loc.slug}`}
-                  className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#1D4ED8] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF]"
+                  className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#18181B] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF]"
                 >
                   Explore Hostels
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -111,7 +111,7 @@ export default function HostelLocationsIndorePage() {
 
                 <div>
                   <h3 className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
-                    <GraduationCap className="h-3.5 w-3.5 text-[#1D4ED8]" aria-hidden="true" />
+                    <GraduationCap className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
                     Nearby Institutions &amp; Landmarks
                   </h3>
                   <ul className="mt-2 space-y-1 text-sm text-slate-700">
@@ -123,7 +123,7 @@ export default function HostelLocationsIndorePage() {
 
                 <div>
                   <h3 className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
-                    <Bus className="h-3.5 w-3.5 text-[#1D4ED8]" aria-hidden="true" />
+                    <Bus className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
                     Transportation
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-700">
@@ -133,7 +133,7 @@ export default function HostelLocationsIndorePage() {
 
                 <div>
                   <h3 className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
-                    <ShoppingBag className="h-3.5 w-3.5 text-[#1D4ED8]" aria-hidden="true" />
+                    <ShoppingBag className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
                     Markets &amp; Facilities
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-700">
@@ -170,7 +170,7 @@ export default function HostelLocationsIndorePage() {
               <Link
                 key={loc.slug}
                 href={`/hostels-in-indore?location=${loc.slug}`}
-                className="rounded-xl border border-slate-200/80 bg-white p-4 transition-colors hover:border-[#1D4ED8]"
+                className="rounded-xl border border-slate-200/80 bg-white p-4 transition-colors hover:border-[#18181B]"
               >
                 <h3 className="text-sm font-semibold text-slate-900">{loc.name}</h3>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600">

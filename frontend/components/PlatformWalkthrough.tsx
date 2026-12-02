@@ -26,10 +26,10 @@ const FEATURES = [
           ].map((b) => (
             <div
               key={b.name}
-              className="rounded-xl border border-[#E5E7EB] bg-[#F6FAFD]/60 p-3"
+              className="rounded-xl border border-[#E5E7EB] bg-[#FAF8F5]/60 p-3"
             >
-              <p className="text-xs font-bold text-[#0A192F]">{b.name}</p>
-              <p className="mt-1 text-[11px] font-semibold text-[#2563EB]">
+              <p className="text-xs font-bold text-[#18181B]">{b.name}</p>
+              <p className="mt-1 text-[11px] font-semibold text-[#27272A]">
                 {b.occ}
               </p>
               <p className="mt-0.5 text-[10px] text-[#64748B]">{b.tasks}</p>
@@ -37,7 +37,7 @@ const FEATURES = [
           ))}
         </div>
         <div className="mt-3 rounded-xl border border-[#E5E7EB] bg-white p-3">
-          <p className="text-[11px] font-semibold text-[#0A192F]">
+          <p className="text-[11px] font-semibold text-[#18181B]">
             Daily Operations Summary
           </p>
           <div className="mt-2 space-y-2 text-xs text-[#64748B]">
@@ -90,8 +90,8 @@ const FEATURES = [
                     <span
                       className={`rounded px-2 py-0.5 text-[10px] font-semibold ${
                         r.doc === "Verified"
-                          ? "bg-[#E0F2FE] text-[#2563EB]"
-                          : "bg-[#F6FAFD] text-[#1E293B]"
+                          ? "bg-[#E0F2FE] text-[#27272A]"
+                          : "bg-[#FAF8F5] text-[#1E293B]"
                       }`}
                     >
                       {r.doc}
@@ -122,11 +122,11 @@ const FEATURES = [
         <div className="grid grid-cols-2 gap-3">
           <div className="rounded-xl border border-[#E5E7EB] bg-[#E0F2FE]/50 p-3">
             <p className="text-[11px] text-[#64748B]">Collected This Cycle</p>
-            <p className="mt-1 text-base font-bold text-[#0A192F]">88% On-Time</p>
+            <p className="mt-1 text-base font-bold text-[#18181B]">88% On-Time</p>
           </div>
-          <div className="rounded-xl border border-[#E5E7EB] bg-[#F6FAFD]/70 p-3">
+          <div className="rounded-xl border border-[#E5E7EB] bg-[#FAF8F5]/70 p-3">
             <p className="text-[11px] text-[#64748B]">Pending Follow-ups</p>
-            <p className="mt-1 text-base font-bold text-[#0A192F]">6 Accounts</p>
+            <p className="mt-1 text-base font-bold text-[#18181B]">6 Accounts</p>
           </div>
         </div>
         <div className="mt-3 space-y-2 text-xs">
@@ -140,7 +140,7 @@ const FEATURES = [
               className="flex items-center justify-between rounded-lg border border-[#E5E7EB] px-3 py-2"
             >
               <span className="font-medium text-[#1E293B]">{tx.label}</span>
-              <span className="text-[11px] font-semibold text-[#2563EB]">
+              <span className="text-[11px] font-semibold text-[#27272A]">
                 {tx.status}
               </span>
             </div>
@@ -165,12 +165,12 @@ const FEATURES = [
       <DashboardShell title="Room & Bed Matrix" tag="Floor 02 Preview">
         <div className="grid grid-cols-3 gap-2.5 text-xs">
           {[
-            { room: "201", status: "Full", color: "bg-[#E0F2FE] text-[#2563EB] border-[#2563EB]/20" },
-            { room: "202", status: "1 Bed Open", color: "bg-[#F6FAFD] text-[#1E293B] border-[#E5E7EB]" },
-            { room: "203", status: "Full", color: "bg-[#E0F2FE] text-[#2563EB] border-[#2563EB]/20" },
-            { room: "204", status: "Full", color: "bg-[#E0F2FE] text-[#2563EB] border-[#2563EB]/20" },
-            { room: "205", status: "Available", color: "bg-white text-[#0A192F] border-[#E5E7EB]" },
-            { room: "206", status: "1 Bed Open", color: "bg-[#F6FAFD] text-[#1E293B] border-[#E5E7EB]" },
+            { room: "201", status: "Full", color: "bg-[#E0F2FE] text-[#27272A] border-[#27272A]/20" },
+            { room: "202", status: "1 Bed Open", color: "bg-[#FAF8F5] text-[#1E293B] border-[#E5E7EB]" },
+            { room: "203", status: "Full", color: "bg-[#E0F2FE] text-[#27272A] border-[#27272A]/20" },
+            { room: "204", status: "Full", color: "bg-[#E0F2FE] text-[#27272A] border-[#27272A]/20" },
+            { room: "205", status: "Available", color: "bg-white text-[#18181B] border-[#E5E7EB]" },
+            { room: "206", status: "1 Bed Open", color: "bg-[#FAF8F5] text-[#1E293B] border-[#E5E7EB]" },
           ].map((cell) => (
             <div
               key={cell.room}
@@ -209,14 +209,14 @@ const FEATURES = [
               className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#E5E7EB] p-3"
             >
               <div>
-                <p className="font-semibold text-[#0A192F]">
+                <p className="font-semibold text-[#18181B]">
                   <span className="text-[#64748B]">{t.id}</span> {t.issue}
                 </p>
                 <p className="mt-0.5 text-[11px] text-[#64748B]">
                   Priority: {t.priority}
                 </p>
               </div>
-              <span className="rounded-md bg-[#E0F2FE] px-2.5 py-1 text-[11px] font-semibold text-[#2563EB]">
+              <span className="rounded-md bg-[#E0F2FE] px-2.5 py-1 text-[11px] font-semibold text-[#27272A]">
                 {t.state}
               </span>
             </div>
@@ -240,11 +240,11 @@ const FEATURES = [
     visual: (
       <DashboardShell title="Operational Analytics" tag="Monthly Trend">
         <div className="space-y-3">
-          <div className="flex items-end justify-between gap-2 rounded-xl border border-[#E5E7EB] bg-[#F6FAFD]/50 p-4 h-36">
+          <div className="flex items-end justify-between gap-2 rounded-xl border border-[#E5E7EB] bg-[#FAF8F5]/50 p-4 h-36">
             {[58, 66, 72, 78, 85, 92].map((val, idx) => (
               <div key={idx} className="flex flex-1 flex-col items-center gap-1.5 h-full justify-end">
                 <div
-                  className="w-full max-w-[28px] rounded-t-md bg-[#2563EB]"
+                  className="w-full max-w-[28px] rounded-t-md bg-[#27272A]"
                   style={{ height: `${val}%` }}
                 />
                 <span className="text-[10px] font-medium text-[#64748B]">
@@ -267,7 +267,7 @@ export function PlatformWalkthrough() {
     <section id="platform" className="border-b border-[#E5E7EB] bg-white py-16 sm:py-24">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-[#0A192F] sm:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight text-[#18181B] sm:text-4xl">
             Everything Works Better When It&apos;s Connected.
           </h2>
           <p className="mt-3 text-base text-[#64748B]">
@@ -287,14 +287,14 @@ export function PlatformWalkthrough() {
                   feature.reverse ? "lg:order-2" : "lg:order-1"
                 }`}
               >
-                <div className="inline-flex items-center gap-2.5 text-xs font-semibold tracking-wider text-[#2563EB] uppercase">
-                  <span className="rounded bg-[#E0F2FE] px-2 py-0.5 text-[#2563EB]">
+                <div className="inline-flex items-center gap-2.5 text-xs font-semibold tracking-wider text-[#27272A] uppercase">
+                  <span className="rounded bg-[#E0F2FE] px-2 py-0.5 text-[#27272A]">
                     {feature.number}
                   </span>
                   <span>{feature.category}</span>
                 </div>
 
-                <h3 className="mt-4 max-w-md text-2xl font-bold tracking-tight text-[#0A192F] sm:text-3xl">
+                <h3 className="mt-4 max-w-md text-2xl font-bold tracking-tight text-[#18181B] sm:text-3xl">
                   {feature.headline}
                 </h3>
 
@@ -307,7 +307,7 @@ export function PlatformWalkthrough() {
                     <StaggerItem key={benefit}>
                       <div className="flex items-center gap-2.5 text-sm font-medium text-[#1E293B]">
                         <CheckCircle2
-                          className="h-4 w-4 shrink-0 text-[#2563EB]"
+                          className="h-4 w-4 shrink-0 text-[#27272A]"
                           aria-hidden="true"
                         />
                         {benefit}
@@ -319,7 +319,7 @@ export function PlatformWalkthrough() {
                 <div className="mt-7">
                   <Link
                     href="/contact?intent=demo"
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#2563EB] transition-colors duration-200 hover:text-[#0A192F]"
+                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#27272A] transition-colors duration-200 hover:text-[#18181B]"
                   >
                     See {feature.category} in action
                     <ArrowRight

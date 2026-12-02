@@ -3,10 +3,10 @@ import type { ReactNode } from "react";
 export type BadgeTone = "blue" | "cream" | "neutral" | "navy";
 
 const BADGE_STYLES: Record<BadgeTone, string> = {
-  blue: "bg-[#E0F2FE] text-[#2563EB] border-[#BAE6FD]",
-  cream: "bg-[#F6FAFD] text-[#1E293B] border-[#E5E7EB]",
-  neutral: "bg-[#F6FAFD] text-[#64748B] border-[#E5E7EB]",
-  navy: "bg-[#0A192F] text-white border-[#0A192F]",
+  blue: "bg-[#E0F2FE] text-[#27272A] border-[#BAE6FD]",
+  cream: "bg-[#FAF8F5] text-[#1E293B] border-[#E5E7EB]",
+  neutral: "bg-[#FAF8F5] text-[#64748B] border-[#E5E7EB]",
+  navy: "bg-[#18181B] text-white border-[#18181B]",
 };
 
 export function StatusBadge({
@@ -47,7 +47,7 @@ export function DashboardShell({
           <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F56]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#FFBD2E]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#27C93F]" />
-          <span className="ml-1.5 text-xs font-semibold text-[#0A192F]">
+          <span className="ml-1.5 text-xs font-semibold text-[#18181B]">
             {title}
           </span>
         </div>
@@ -72,10 +72,10 @@ export function DashboardMetricCard({
   return (
     <div className="rounded-xl border border-[#E5E7EB] bg-white p-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#BAE6FD] hover:shadow-xs">
       <p className="text-[11px] font-medium text-[#64748B]">{label}</p>
-      <p className="mt-1 text-lg font-bold tracking-tight text-[#0A192F] sm:text-xl">
+      <p className="mt-1 text-lg font-bold tracking-tight text-[#18181B] sm:text-xl">
         {value}
       </p>
-      <p className="mt-0.5 text-[11px] font-medium text-[#2563EB]">{note}</p>
+      <p className="mt-0.5 text-[11px] font-medium text-[#27272A]">{note}</p>
     </div>
   );
 }
@@ -94,7 +94,7 @@ export function MiniBarChart({
           <div className="w-full flex-1 flex items-end">
             <div
               className={`w-full rounded-t-md transition-colors duration-200 ${
-                bar.active ? "bg-[#2563EB]" : "bg-[#BAE6FD] hover:bg-[#0EA5E9]"
+                bar.active ? "bg-[#27272A]" : "bg-[#BAE6FD] hover:bg-[#0EA5E9]"
               }`}
               style={{ height: `${Math.max(18, Math.min(100, bar.value))}%` }}
             />
@@ -120,8 +120,8 @@ export function OccupancyMatrix({
           key={room.id}
           className={`flex flex-col items-center justify-center rounded-lg border py-2 text-[11px] font-semibold transition-colors ${
             room.occupied
-              ? "border-[#BAE6FD] bg-[#E0F2FE] text-[#2563EB]"
-              : "border-[#E5E7EB] bg-[#F6FAFD] text-[#64748B]"
+              ? "border-[#BAE6FD] bg-[#E0F2FE] text-[#27272A]"
+              : "border-[#E5E7EB] bg-[#FAF8F5] text-[#64748B]"
           }`}
         >
           <span>{room.id}</span>

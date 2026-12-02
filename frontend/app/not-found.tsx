@@ -4,7 +4,7 @@ import { Home, Search } from "lucide-react";
 export default function NotFound() {
   return (
     <section className="mx-auto flex min-h-[60vh] max-w-2xl flex-col items-center justify-center px-4 py-16 text-center">
-      <p className="text-sm font-semibold uppercase tracking-wider text-[#1D4ED8]">
+      <p className="text-sm font-semibold uppercase tracking-wider text-[#18181B]">
         404 — Page Not Found
       </p>
       <h1 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
@@ -24,7 +24,7 @@ export default function NotFound() {
         </Link>
         <Link
           href="/hostels-in-indore"
-          className="inline-flex items-center gap-2 rounded-lg bg-[#1D4ED8] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
+          className="inline-flex items-center gap-2 rounded-lg bg-[#18181B] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
         >
           <Search className="h-4 w-4" aria-hidden="true" />
           Explore Hostels

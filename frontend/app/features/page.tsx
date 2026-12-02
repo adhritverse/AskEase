@@ -171,7 +171,7 @@ export default function FeaturesPage() {
                   key={item.title}
                   className="rounded-xl border border-slate-200/80 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]"
                 >
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#2563EB]/10 text-[#2563EB]">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#27272A]/10 text-[#27272A]">
                     <Icon className="h-5 w-5" strokeWidth={1.75} />
                   </div>
                   <h3 className="mt-4 text-base font-semibold text-slate-900">
@@ -228,7 +228,7 @@ export default function FeaturesPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#0A192F] py-16 text-white sm:py-20">
+      <section className="bg-[#18181B] py-16 text-white sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
           <RiseIn className="mx-auto max-w-2xl">
             <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
@@ -241,7 +241,7 @@ export default function FeaturesPage() {
             <div className="mt-8">
               <Link
                 href="/hostels-in-indore"
-                className="inline-flex items-center rounded-lg bg-[#2563EB] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
+                className="inline-flex items-center rounded-lg bg-[#27272A] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-600"
               >
                 Explore Hostels
               </Link>

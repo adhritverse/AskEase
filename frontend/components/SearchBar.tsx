@@ -40,9 +40,9 @@ export function SearchBar() {
     >
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
         {/* Preferred Location */}
-        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#1D4ED8] focus-within:bg-white">
+        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#18181B] focus-within:bg-white">
           <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-            <MapPin className="h-3.5 w-3.5 text-[#1D4ED8]" aria-hidden="true" />
+            <MapPin className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
             Location
           </span>
           <select
@@ -66,9 +66,9 @@ export function SearchBar() {
         </label>
 
         {/* Monthly Budget */}
-        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#1D4ED8] focus-within:bg-white">
+        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#18181B] focus-within:bg-white">
           <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-            <Wallet className="h-3.5 w-3.5 text-[#1D4ED8]" aria-hidden="true" />
+            <Wallet className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
             Monthly Budget
           </span>
           <select
@@ -86,9 +86,9 @@ export function SearchBar() {
         </label>
 
         {/* Gender / Category */}
-        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#1D4ED8] focus-within:bg-white">
+        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#18181B] focus-within:bg-white">
           <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-            <Users className="h-3.5 w-3.5 text-[#1D4ED8]" aria-hidden="true" />
+            <Users className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
             Stay For
           </span>
           <select
@@ -105,9 +105,9 @@ export function SearchBar() {
         </label>
 
         {/* Room Preference */}
-        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#1D4ED8] focus-within:bg-white">
+        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#18181B] focus-within:bg-white">
           <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-            <BedDouble className="h-3.5 w-3.5 text-[#1D4ED8]" aria-hidden="true" />
+            <BedDouble className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
             Room Type
           </span>
           <select
@@ -127,7 +127,7 @@ export function SearchBar() {
         {/* Search Button */}
         <button
           type="submit"
-          className="flex items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] focus-visible:ring-offset-2 sm:col-span-2 lg:col-span-1"
+          className="flex items-center justify-center gap-2 rounded-xl bg-[#18181B] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18181B] focus-visible:ring-offset-2 sm:col-span-2 lg:col-span-1"
         >
           <Search className="h-4 w-4" aria-hidden="true" />
           Search Hostels

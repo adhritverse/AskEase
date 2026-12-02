@@ -37,11 +37,11 @@ export default function HeroSection() {
               className="mb-5 inline-flex items-center gap-2 rounded-lg border border-slate-200/80 bg-white/95 px-3.5 py-1.5 shadow-[0_2px_10px_rgb(0,0,0,0.03)] backdrop-blur-md"
             >
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#2563EB] opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#2563EB]" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#27272A] opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#27272A]" />
               </span>
-              <MapPin className="h-3.5 w-3.5 text-[#2563EB]" strokeWidth={2} />
-              <span className="text-xs font-semibold tracking-wide text-[#2563EB]">
+              <MapPin className="h-3.5 w-3.5 text-[#27272A]" strokeWidth={2} />
+              <span className="text-xs font-semibold tracking-wide text-[#27272A]">
                 Indore &middot; Zero Brokerage
               </span>
             </motion.div>
@@ -51,16 +51,16 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
-              className="text-4xl font-bold tracking-[-0.025em] text-[#0A192F] sm:text-5xl lg:text-[56px] lg:leading-[1.08]"
+              className="text-4xl font-bold tracking-[-0.025em] text-[#18181B] sm:text-5xl lg:text-[56px] lg:leading-[1.08]"
             >
               Find Affordable{" "}
-              <span className="relative inline-block text-[#2563EB]">
+              <span className="relative inline-block text-[#27272A]">
                 Hostels &amp; PGs
                 <motion.span
                   initial={{ scaleX: 0 }}
                   animate={{ scaleX: 1 }}
                   transition={{ duration: 0.6, delay: 0.35, ease: "easeOut" }}
-                  className="absolute -bottom-1 left-0 h-1 w-full origin-left rounded-full bg-[#2563EB]/30"
+                  className="absolute -bottom-1 left-0 h-1 w-full origin-left rounded-full bg-[#27272A]/30"
                 />
               </span>{" "}
               <span className="block sm:inline">in Indore.</span>
@@ -90,7 +90,7 @@ export default function HeroSection() {
                     key={item}
                     className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/80 bg-white/95 px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-[0_2px_8px_rgb(0,0,0,0.03)] backdrop-blur-sm"
                   >
-                    <Check className="h-3.5 w-3.5 text-[#2563EB]" strokeWidth={2.5} />
+                    <Check className="h-3.5 w-3.5 text-[#27272A]" strokeWidth={2.5} />
                     {item}
                   </span>
                 )
@@ -106,7 +106,7 @@ export default function HeroSection() {
             >
               <Link
                 href="/hostels-in-indore"
-                className="group inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-5 py-3 text-sm font-semibold text-white shadow-[0_4px_14px_rgb(37,99,235,0.28)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#1D4ED8] hover:shadow-[0_6px_20px_rgb(37,99,235,0.34)] active:translate-y-0"
+                className="group inline-flex items-center gap-2 rounded-lg bg-[#27272A] px-5 py-3 text-sm font-semibold text-white shadow-[0_4px_14px_rgb(39,39,42,0.28)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#18181B] hover:shadow-[0_6px_20px_rgb(39,39,42,0.34)] active:translate-y-0"
               >
                 Explore Hostels &amp; PGs
                 <ArrowRight
@@ -134,7 +134,7 @@ export default function HeroSection() {
             target="_blank"
             rel="noreferrer"
             aria-label="Instagram"
-            className="text-slate-700 transition-colors hover:text-[#2563EB]"
+            className="text-slate-700 transition-colors hover:text-[#27272A]"
           >
             <svg
               className="h-6 w-6"
@@ -155,7 +155,7 @@ export default function HeroSection() {
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"
-            className="text-slate-700 transition-colors hover:text-[#2563EB]"
+            className="text-slate-700 transition-colors hover:text-[#27272A]"
           >
             <svg
               className="h-6 w-6"
@@ -175,7 +175,7 @@ export default function HeroSection() {
             href="/contact-us"
             aria-label="Email AskEase"
             title="Email AskEase"
-            className="text-slate-700 transition-colors hover:text-[#2563EB]"
+            className="text-slate-700 transition-colors hover:text-[#27272A]"
           >
             <Mail className="h-6 w-6" strokeWidth={1.75} />
           </Link>
@@ -183,7 +183,7 @@ export default function HeroSection() {
             href="/contact-us"
             aria-label="WhatsApp"
             title="Contact on WhatsApp"
-            className="text-slate-700 transition-colors hover:text-[#2563EB]"
+            className="text-slate-700 transition-colors hover:text-[#27272A]"
           >
             <MessageCircle className="h-6 w-6" strokeWidth={1.75} />
           </Link>

@@ -9,7 +9,7 @@ import { FileSpreadsheet, FileWarning, MessageSquareWarning, ArrowRight, CheckCi
 export function ProblemChaosVisual() {
   return (
     <RiseIn className="mt-10">
-      <div className="relative mx-auto max-w-4xl overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-br from-[#F8FAFC] via-white to-[#F6FAFD] p-6 sm:p-8">
+      <div className="relative mx-auto max-w-4xl overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-br from-[#F8FAFC] via-white to-[#FAF8F5] p-6 sm:p-8">
         {/* Subtle disconnected dashed SVG lines */}
         <svg
           aria-hidden="true"
@@ -28,7 +28,7 @@ export function ProblemChaosVisual() {
           {/* Card 1: Scattered Spreadsheets */}
           <div className="-rotate-1 rounded-xl border border-[#E5E7EB] bg-white p-4 shadow-xs">
             <div className="flex items-center justify-between">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0A192F]">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#18181B]">
                 <FileSpreadsheet className="h-4 w-4 text-[#64748B]" aria-hidden="true" />
                 Rent_Sheet_Final_v4.xlsx
               </span>
@@ -46,7 +46,7 @@ export function ProblemChaosVisual() {
           {/* Card 2: Disconnected Messages */}
           <div className="rotate-1 rounded-xl border border-[#E5E7EB] bg-white p-4 shadow-xs">
             <div className="flex items-center justify-between">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0A192F]">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#18181B]">
                 <MessageSquareWarning className="h-4 w-4 text-[#D97706]" aria-hidden="true" />
                 Unassigned Requests
               </span>
@@ -63,7 +63,7 @@ export function ProblemChaosVisual() {
           {/* Card 3: Paperwork & Missing Records */}
           <div className="-rotate-1 rounded-xl border border-[#E5E7EB] bg-white p-4 shadow-xs">
             <div className="flex items-center justify-between">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0A192F]">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#18181B]">
                 <FileWarning className="h-4 w-4 text-[#64748B]" aria-hidden="true" />
                 Physical Registers
               </span>
@@ -101,15 +101,15 @@ export function HowItWorksJourneyVisual() {
 
   return (
     <RiseIn className="mt-10">
-      <div className="rounded-2xl border border-[#E5E7EB] bg-[#F6FAFD]/70 p-5 sm:p-6">
+      <div className="rounded-2xl border border-[#E5E7EB] bg-[#FAF8F5]/70 p-5 sm:p-6">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-4">
           {stages.map((s, idx) => (
             <div key={s.step} className="relative flex items-center gap-3 rounded-xl border border-[#E5E7EB] bg-white p-3.5">
-              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#E0F2FE] text-xs font-bold text-[#2563EB]">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#E0F2FE] text-xs font-bold text-[#27272A]">
                 {s.step}
               </div>
               <div className="min-w-0">
-                <p className="truncate text-xs font-bold text-[#0A192F]">{s.label}</p>
+                <p className="truncate text-xs font-bold text-[#18181B]">{s.label}</p>
                 <p className="truncate text-[11px] text-[#64748B]">{s.sub}</p>
               </div>
               {idx < stages.length - 1 && (
@@ -156,9 +156,9 @@ export function ComparisonBeforeAfterVisual() {
         </div>
 
         {/* After */}
-        <div className="rounded-xl border border-[#2563EB]/25 bg-white p-4 shadow-xs">
+        <div className="rounded-xl border border-[#27272A]/25 bg-white p-4 shadow-xs">
           <div className="flex items-center justify-between">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2563EB] uppercase tracking-wider">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#27272A] uppercase tracking-wider">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               After: AskEase Unified
             </span>
@@ -170,9 +170,9 @@ export function ComparisonBeforeAfterVisual() {
             {["Live Occupancy", "Auto Ledger", "Ticket Flow"].map((item) => (
               <div
                 key={item}
-                className="flex items-center justify-center gap-1 rounded-lg bg-[#E0F2FE]/70 px-2 py-2.5 text-center text-[11px] font-semibold text-[#0A192F]"
+                className="flex items-center justify-center gap-1 rounded-lg bg-[#E0F2FE]/70 px-2 py-2.5 text-center text-[11px] font-semibold text-[#18181B]"
               >
-                <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#2563EB]" aria-hidden="true" />
+                <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#27272A]" aria-hidden="true" />
                 <span className="truncate">{item}</span>
               </div>
             ))}

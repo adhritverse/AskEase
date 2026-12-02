@@ -77,7 +77,7 @@ export function ContactFormClient() {
             setPhone("");
             setMessage("");
           }}
-          className="mt-5 rounded-lg bg-[#1D4ED8] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
+          className="mt-5 rounded-lg bg-[#18181B] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
         >
           Send Another Enquiry
         </button>
@@ -114,7 +114,7 @@ export function ContactFormClient() {
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
             placeholder="Your full name"
-            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           />
         </div>
         <div>
@@ -127,7 +127,7 @@ export function ContactFormClient() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@example.com"
-            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           />
         </div>
       </div>
@@ -143,7 +143,7 @@ export function ContactFormClient() {
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 98765 43210"
-            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           />
         </div>
         <div>
@@ -153,7 +153,7 @@ export function ContactFormClient() {
           <select
             value={locality}
             onChange={(e) => setLocality(e.target.value)}
-            className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           >
             <option value="">Select Locality</option>
             {INDORE_LOCALITIES.map((loc) => (
@@ -173,7 +173,7 @@ export function ContactFormClient() {
           <select
             value={requirement}
             onChange={(e) => setRequirement(e.target.value)}
-            className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           >
             <option value="Boys Hostel">Boys&apos; Hostel</option>
             <option value="Girls Hostel">Girls&apos; Hostel</option>
@@ -192,7 +192,7 @@ export function ContactFormClient() {
             value={budget}
             onChange={(e) => setBudget(e.target.value)}
             placeholder="e.g. ₹6,000 – ₹9,000"
-            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
           />
         </div>
       </div>
@@ -206,7 +206,7 @@ export function ContactFormClient() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Tell us about your preferred move-in date, room sharing, or food requirements..."
-          className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#1D4ED8] focus:outline-none"
+          className="mt-1.5 w-full rounded-lg border border-slate-200 px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
         />
       </div>
 
@@ -215,7 +215,7 @@ export function ContactFormClient() {
           type="checkbox"
           checked={consent}
           onChange={(e) => setConsent(e.target.checked)}
-          className="mt-0.5 h-4 w-4 rounded border-slate-300 text-[#1D4ED8] focus:ring-[#1D4ED8]"
+          className="mt-0.5 h-4 w-4 rounded border-slate-300 text-[#18181B] focus:ring-[#18181B]"
         />
         <span>
           I consent to AskEase using these details to respond to my accommodation
@@ -231,7 +231,7 @@ export function ContactFormClient() {
 
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#1D4ED8] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] sm:w-auto"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#18181B] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] sm:w-auto"
       >
         <Send className="h-4 w-4" aria-hidden="true" />
         Submit Enquiry
