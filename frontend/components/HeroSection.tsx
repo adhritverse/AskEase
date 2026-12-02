@@ -1,23 +1,37 @@
 "use client";
 
+import { useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, Check, Mail, MapPin, MessageCircle } from "lucide-react";
 
 export default function HeroSection() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start start", "end start"],
+  });
+  const imageY = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
+  const imageScale = useTransform(scrollYProgress, [0, 1], [1.06, 1.14]);
+
   return (
-    <section className="relative border-b border-slate-200/80 bg-white">
+    <section ref={sectionRef} className="relative border-b border-slate-200/80 bg-white">
       <div className="relative flex min-h-[580px] items-center overflow-hidden lg:min-h-[660px]">
-        {/* Hero Background Image */}
+        {/* Hero Background Image with Parallax */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <Image
-            src="/images/hero-hostel-room.jpg"
-            alt="AskEase Stay Discovery"
-            fill
-            priority
-            className="w-full object-cover object-center opacity-90"
-          />
+          <motion.div
+            style={{ y: imageY, scale: imageScale }}
+            className="absolute -inset-y-10 inset-x-0 will-change-transform"
+          >
+            <Image
+              src="/images/hero-hostel-room.jpg"
+              alt="AskEase Stay Discovery"
+              fill
+              priority
+              className="w-full object-cover object-center opacity-90"
+            />
+          </motion.div>
           {/* Directional Readability Scrim */}
           <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/45 to-transparent" />
           {/* Top Fade Blend */}

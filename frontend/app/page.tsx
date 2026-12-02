@@ -197,7 +197,10 @@ export default function HomePage() {
         <div className="mx-auto w-[90%] max-w-[1440px] px-2 sm:px-4">
           {/* Row 1: 5 / 7 Asymmetric Split */}
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
-            <RiseIn className="flex flex-col justify-center rounded-2xl border border-stone-200/70 bg-[#FAF8F5] p-8 sm:p-10 lg:col-span-5">
+            <RiseIn
+              viewport={{ once: false, amount: 0.25 }}
+              className="flex flex-col justify-center rounded-2xl border border-stone-200/70 bg-[#FAF8F5] p-8 sm:p-10 lg:col-span-5"
+            >
               <h2 className="text-3xl font-extrabold tracking-tight text-[#3F3F46] sm:text-4xl sm:leading-[1.15]">
                 Why pay more for the{" "}
                 <span className="rounded-md bg-[#DBEAFE] px-2 py-0.5 text-[#1E3A8A]">
@@ -255,22 +258,20 @@ export default function HomePage() {
               return (
                 <div
                   key={item.title}
-                  className={`flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
-                    idx === 1
-                      ? "border-stone-200/80 bg-[#FAF8F5]"
-                      : idx % 2 === 0
-                        ? "border-stone-200/70 bg-[#FAF8F5]"
-                        : "border-stone-200/70 bg-[#FCFBF9]"
-                  }`}
+                  className={`flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${idx === 1
+                    ? "border-stone-200/80 bg-[#FAF8F5]"
+                    : idx % 2 === 0
+                      ? "border-stone-200/70 bg-[#FAF8F5]"
+                      : "border-stone-200/70 bg-[#FCFBF9]"
+                    }`}
                 >
                   <div className="flex items-center gap-3">
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#52525B]/10 text-[#52525B]">
                       <Icon className="h-5 w-5" strokeWidth={1.75} />
                     </div>
                     <h3
-                      className={`text-base font-bold ${
-                        idx === 1 ? "text-[#1E3A8A]" : "text-[#3F3F46]"
-                      }`}
+                      className={`text-base font-bold ${idx === 1 ? "text-[#1E3A8A]" : "text-[#3F3F46]"
+                        }`}
                     >
                       {item.title}
                     </h3>
@@ -290,20 +291,18 @@ export default function HomePage() {
               return (
                 <div
                   key={item.title}
-                  className={`flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
-                    idx === 1
-                      ? "border-stone-200/80 bg-[#FAF8F5]"
-                      : "border-stone-200/70 bg-[#FCFBF9]"
-                  }`}
+                  className={`flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${idx === 1
+                    ? "border-stone-200/80 bg-[#FAF8F5]"
+                    : "border-stone-200/70 bg-[#FCFBF9]"
+                    }`}
                 >
                   <div className="flex items-center gap-3">
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#52525B]/10 text-[#52525B]">
                       <Icon className="h-5 w-5" strokeWidth={1.75} />
                     </div>
                     <h3
-                      className={`text-base font-bold ${
-                        idx === 1 ? "text-[#1E3A8A]" : "text-[#3F3F46]"
-                      }`}
+                      className={`text-base font-bold ${idx === 1 ? "text-[#1E3A8A]" : "text-[#3F3F46]"
+                        }`}
                     >
                       {item.title}
                     </h3>
@@ -409,9 +408,8 @@ export default function HomePage() {
                   <Link
                     key={area.name}
                     href={area.href}
-                    className={`group relative flex min-h-[170px] flex-col overflow-hidden rounded-2xl border border-stone-200/70 p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
-                      isPalasia ? "justify-end" : "justify-between"
-                    } ${idx === 0 ? "bg-[#FAF8F5]" : "bg-[#FCFBF9]"}`}
+                    className={`group relative flex min-h-[170px] flex-col overflow-hidden rounded-2xl border border-stone-200/70 p-7 transition-transform duration-200 hover:-translate-y-0.5 ${isPalasia ? "justify-end" : "justify-between"
+                      } ${idx === 0 ? "bg-[#FAF8F5]" : "bg-[#FCFBF9]"}`}
                   >
                     {isPalasia && (
                       <Image
@@ -431,20 +429,18 @@ export default function HomePage() {
                     )}
                     <div className="relative z-10 mt-4">
                       <h3
-                        className={`text-lg font-semibold ${
-                          isPalasia
-                            ? "text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
-                            : "text-zinc-700 group-hover:text-[#52525B]"
-                        }`}
+                        className={`text-lg font-semibold ${isPalasia
+                          ? "text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
+                          : "text-zinc-700 group-hover:text-[#52525B]"
+                          }`}
                       >
                         {area.name}
                       </h3>
                       <p
-                        className={`mt-1.5 text-sm ${
-                          isPalasia
-                            ? "text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
-                            : "text-zinc-500"
-                        }`}
+                        className={`mt-1.5 text-sm ${isPalasia
+                          ? "text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
+                          : "text-zinc-500"
+                          }`}
                       >
                         {area.description}
                       </p>
