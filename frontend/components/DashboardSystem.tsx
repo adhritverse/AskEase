@@ -3,10 +3,10 @@ import type { ReactNode } from "react";
 export type BadgeTone = "blue" | "cream" | "neutral" | "navy";
 
 const BADGE_STYLES: Record<BadgeTone, string> = {
-  blue: "bg-[#E0F2FE] text-[#27272A] border-[#BAE6FD]",
-  cream: "bg-[#FAF8F5] text-[#1E293B] border-[#E5E7EB]",
-  neutral: "bg-[#FAF8F5] text-[#64748B] border-[#E5E7EB]",
-  navy: "bg-[#18181B] text-white border-[#18181B]",
+  blue: "bg-[#E0F2FE] text-[#52525B] border-[#BAE6FD]",
+  cream: "bg-[#EFF6FF] text-[#1E293B] border-[#E5E7EB]",
+  neutral: "bg-[#EFF6FF] text-[#64748B] border-[#E5E7EB]",
+  navy: "bg-[#3F3F46] text-white border-[#3F3F46]",
 };
 
 export function StatusBadge({
@@ -40,14 +40,14 @@ export function DashboardShell({
 }) {
   return (
     <div
-      className={`overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-300/80 hover:shadow-[0_14px_40px_rgb(16,38,74,0.08)] ${className}`}
+      className={`overflow-hidden rounded-2xl border border-[#DCE8FA] bg-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-300/80 hover:shadow-[0_14px_40px_rgb(16,38,74,0.08)] ${className}`}
     >
-      <div className="flex items-center justify-between border-b border-slate-200/80 bg-white px-4 py-3">
+      <div className="flex items-center justify-between border-b border-[#DCE8FA] bg-white px-4 py-3">
         <div className="flex items-center gap-2">
           <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F56]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#FFBD2E]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#27C93F]" />
-          <span className="ml-1.5 text-xs font-semibold text-[#18181B]">
+          <span className="ml-1.5 text-xs font-semibold text-[#3F3F46]">
             {title}
           </span>
         </div>
@@ -72,10 +72,10 @@ export function DashboardMetricCard({
   return (
     <div className="rounded-xl border border-[#E5E7EB] bg-white p-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#BAE6FD] hover:shadow-xs">
       <p className="text-[11px] font-medium text-[#64748B]">{label}</p>
-      <p className="mt-1 text-lg font-bold tracking-tight text-[#18181B] sm:text-xl">
+      <p className="mt-1 text-lg font-bold tracking-tight text-[#3F3F46] sm:text-xl">
         {value}
       </p>
-      <p className="mt-0.5 text-[11px] font-medium text-[#27272A]">{note}</p>
+      <p className="mt-0.5 text-[11px] font-medium text-[#52525B]">{note}</p>
     </div>
   );
 }
@@ -94,7 +94,7 @@ export function MiniBarChart({
           <div className="w-full flex-1 flex items-end">
             <div
               className={`w-full rounded-t-md transition-colors duration-200 ${
-                bar.active ? "bg-[#27272A]" : "bg-[#BAE6FD] hover:bg-[#0EA5E9]"
+                bar.active ? "bg-[#52525B]" : "bg-[#BAE6FD] hover:bg-[#0EA5E9]"
               }`}
               style={{ height: `${Math.max(18, Math.min(100, bar.value))}%` }}
             />
@@ -120,8 +120,8 @@ export function OccupancyMatrix({
           key={room.id}
           className={`flex flex-col items-center justify-center rounded-lg border py-2 text-[11px] font-semibold transition-colors ${
             room.occupied
-              ? "border-[#BAE6FD] bg-[#E0F2FE] text-[#27272A]"
-              : "border-[#E5E7EB] bg-[#FAF8F5] text-[#64748B]"
+              ? "border-[#BAE6FD] bg-[#E0F2FE] text-[#52525B]"
+              : "border-[#E5E7EB] bg-[#EFF6FF] text-[#64748B]"
           }`}
         >
           <span>{room.id}</span>

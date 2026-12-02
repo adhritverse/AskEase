@@ -42,18 +42,18 @@ export default function HostelLocationsIndorePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <section className="border-b border-slate-200/80 bg-slate-50/60 py-12 sm:py-16">
+      <section className="border-b border-[#DCE8FA] bg-slate-50/60 py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav aria-label="Breadcrumb" className="mb-4 text-xs text-slate-500">
-            <Link href="/" className="hover:text-[#18181B]">
+            <Link href="/" className="hover:text-[#3F3F46]">
               Home
             </Link>{" "}
-            / <span className="font-medium text-slate-800">Indore Locations</span>
+            / <span className="font-medium text-zinc-700">Indore Locations</span>
           </nav>
-          <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+          <h1 className="text-3xl font-bold tracking-tight text-zinc-700 sm:text-4xl">
             Best Areas to Find Hostels in Indore
           </h1>
-          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-zinc-500 sm:text-base">
             Explore Indore&apos;s top student and working-professional neighborhoods,
             nearby educational institutions, public transit corridors, and
             available accommodation types.
@@ -65,7 +65,7 @@ export default function HostelLocationsIndorePage() {
               <a
                 key={loc.slug}
                 href={`#${loc.slug}`}
-                className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 transition-colors hover:border-[#18181B] hover:text-[#18181B]"
+                className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-600 transition-colors hover:border-[#3F3F46] hover:text-[#3F3F46]"
               >
                 {loc.name}
               </a>
@@ -80,19 +80,19 @@ export default function HostelLocationsIndorePage() {
             <article
               key={loc.slug}
               id={loc.slug}
-              className="scroll-mt-24 rounded-2xl border border-slate-200/80 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.03)] sm:p-8"
+              className="scroll-mt-24 rounded-2xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.03)] sm:p-8"
             >
               <div className="flex flex-col justify-between gap-4 border-b border-slate-100 pb-5 sm:flex-row sm:items-center">
                 <div>
-                  <h2 className="flex items-center gap-2 text-xl font-bold text-slate-900 sm:text-2xl">
-                    <MapPin className="h-5 w-5 text-[#18181B]" aria-hidden="true" />
+                  <h2 className="flex items-center gap-2 text-xl font-bold text-zinc-700 sm:text-2xl">
+                    <MapPin className="h-5 w-5 text-[#3F3F46]" aria-hidden="true" />
                     Hostels &amp; PGs in {loc.name}, Indore
                   </h2>
-                  <p className="mt-1.5 text-sm text-slate-600">{loc.overview}</p>
+                  <p className="mt-1.5 text-sm text-zinc-500">{loc.overview}</p>
                 </div>
                 <Link
                   href={`/contact-us`}
-                  className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#18181B] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF]"
+                  className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#3F3F46] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF]"
                 >
                   Explore Hostels
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -104,17 +104,17 @@ export default function HostelLocationsIndorePage() {
                   <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                     Who It Suits
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-700">
+                  <p className="mt-2 text-sm leading-relaxed text-zinc-600">
                     {loc.suitability}
                   </p>
                 </div>
 
                 <div>
                   <h3 className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
-                    <GraduationCap className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
+                    <GraduationCap className="h-3.5 w-3.5 text-[#3F3F46]" aria-hidden="true" />
                     Nearby Institutions &amp; Landmarks
                   </h3>
-                  <ul className="mt-2 space-y-1 text-sm text-slate-700">
+                  <ul className="mt-2 space-y-1 text-sm text-zinc-600">
                     {loc.institutions?.map((inst) => (
                       <li key={inst}>• {inst}</li>
                     ))}
@@ -123,20 +123,20 @@ export default function HostelLocationsIndorePage() {
 
                 <div>
                   <h3 className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
-                    <Bus className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
+                    <Bus className="h-3.5 w-3.5 text-[#3F3F46]" aria-hidden="true" />
                     Transportation
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-700">
+                  <p className="mt-2 text-sm leading-relaxed text-zinc-600">
                     {loc.transport}
                   </p>
                 </div>
 
                 <div>
                   <h3 className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
-                    <ShoppingBag className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
+                    <ShoppingBag className="h-3.5 w-3.5 text-[#3F3F46]" aria-hidden="true" />
                     Markets &amp; Facilities
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-700">
+                  <p className="mt-2 text-sm leading-relaxed text-zinc-600">
                     {loc.facilities}
                   </p>
                 </div>
@@ -147,7 +147,7 @@ export default function HostelLocationsIndorePage() {
                   {loc.categories.map((cat) => (
                     <span
                       key={cat}
-                      className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700"
+                      className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-zinc-600"
                     >
                       {cat}
                     </span>
@@ -160,9 +160,9 @@ export default function HostelLocationsIndorePage() {
       </section>
 
       {/* Additional Indore Neighborhoods */}
-      <section className="border-t border-slate-200/80 bg-slate-50/50 py-12 sm:py-16">
+      <section className="border-t border-[#DCE8FA] bg-slate-50/50 py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
+          <h2 className="text-xl font-bold text-zinc-700 sm:text-2xl">
             More Indore Neighborhoods
           </h2>
           <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -170,10 +170,10 @@ export default function HostelLocationsIndorePage() {
               <Link
                 key={loc.slug}
                 href={`/contact-us`}
-                className="rounded-xl border border-slate-200/80 bg-white p-4 transition-colors hover:border-[#18181B]"
+                className="rounded-xl border border-[#DCE8FA] bg-white p-4 transition-colors hover:border-[#3F3F46]"
               >
-                <h3 className="text-sm font-semibold text-slate-900">{loc.name}</h3>
-                <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                <h3 className="text-sm font-semibold text-zinc-700">{loc.name}</h3>
+                <p className="mt-1 text-xs leading-relaxed text-zinc-500">
                   {loc.shortDescription}
                 </p>
               </Link>

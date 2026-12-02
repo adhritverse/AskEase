@@ -298,7 +298,7 @@ export default function HeroDashboard3D() {
   return (
     <div
       ref={ref}
-      className="relative h-[360px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] via-[#FAF8F5] to-[#EAF1FC]/50 shadow-sm sm:h-[440px]"
+      className="relative h-[360px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] via-[#EFF6FF] to-[#EAF1FC]/50 shadow-sm sm:h-[440px]"
     >
       {isActive ? (
         <Canvas

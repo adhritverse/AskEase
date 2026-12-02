@@ -43,7 +43,7 @@ export default function AnalyticsScene3D() {
   return (
     <div
       ref={ref}
-      className="relative h-[320px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#FAF8F5] shadow-xs sm:h-[360px]"
+      className="relative h-[320px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#EFF6FF] shadow-xs sm:h-[360px]"
     >
       {isActive ? (
         <Canvas camera={{ position: [0.4, 0.8, 4.6], fov: 36 }} dpr={[1, 1.5]}>

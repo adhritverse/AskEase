@@ -9,7 +9,7 @@ export function SceneLoader({
 }) {
   return (
     <div
-      className={`flex w-full items-center justify-center rounded-2xl border border-[#E5E7EB] bg-gradient-to-br from-[#FFFFFF] via-[#FAF8F5] to-[#EAF1FC]/60 ${heightClass}`}
+      className={`flex w-full items-center justify-center rounded-2xl border border-[#E5E7EB] bg-gradient-to-br from-[#FFFFFF] via-[#EFF6FF] to-[#EAF1FC]/60 ${heightClass}`}
       role="status"
       aria-label={label}
     >

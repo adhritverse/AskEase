@@ -223,7 +223,7 @@ export function ExploreHostelsClient() {
             setLocation(e.target.value);
             trackEvent("filter_applied", { filter: "location", value: e.target.value });
           }}
-          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
+          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-zinc-700 focus:border-[#3F3F46] focus:outline-none"
         >
           <option value="">All Indore Locations</option>
           {INDORE_LOCALITIES.map((loc) => (
@@ -246,7 +246,7 @@ export function ExploreHostelsClient() {
             placeholder="e.g. 4000"
             value={minBudget}
             onChange={(e) => setMinBudget(e.target.value)}
-            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm text-zinc-700 focus:border-[#3F3F46] focus:outline-none"
           />
         </div>
         <div>
@@ -260,7 +260,7 @@ export function ExploreHostelsClient() {
             placeholder="e.g. 10000"
             value={maxBudget}
             onChange={(e) => setMaxBudget(e.target.value)}
-            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm text-zinc-700 focus:border-[#3F3F46] focus:outline-none"
           />
         </div>
       </div>
@@ -275,7 +275,7 @@ export function ExploreHostelsClient() {
             setGender(e.target.value);
             trackEvent("filter_applied", { filter: "gender", value: e.target.value });
           }}
-          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
+          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-zinc-700 focus:border-[#3F3F46] focus:outline-none"
         >
           <option value="">Any</option>
           <option value="Boys">Boys</option>
@@ -294,7 +294,7 @@ export function ExploreHostelsClient() {
             setRoomType(e.target.value);
             trackEvent("filter_applied", { filter: "roomType", value: e.target.value });
           }}
-          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
+          className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-zinc-700 focus:border-[#3F3F46] focus:outline-none"
         >
           <option value="">Any Room Type</option>
           <option value="Single">Single Occupancy</option>
@@ -320,13 +320,13 @@ export function ExploreHostelsClient() {
           ].map((item) => (
             <label
               key={item.label}
-              className="flex cursor-pointer items-center gap-2.5 text-sm text-slate-700"
+              className="flex cursor-pointer items-center gap-2.5 text-sm text-zinc-600"
             >
               <input
                 type="checkbox"
                 checked={item.checked}
                 onChange={(e) => item.set(e.target.checked)}
-                className="h-4 w-4 rounded border-slate-300 text-[#18181B] focus:ring-[#18181B]"
+                className="h-4 w-4 rounded border-slate-300 text-[#3F3F46] focus:ring-[#3F3F46]"
               />
               {item.label}
             </label>
@@ -338,7 +338,7 @@ export function ExploreHostelsClient() {
         <button
           type="button"
           onClick={clearAllFilters}
-          className="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+          className="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold text-zinc-600 hover:bg-slate-50"
         >
           Clear All Filters ({activeFiltersCount})
         </button>
@@ -361,7 +361,7 @@ export function ExploreHostelsClient() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by locality, hostel name, or landmark..."
             aria-label="Search hostels in Indore"
-            className="w-full rounded-lg border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm text-slate-900 focus:border-[#18181B] focus:outline-none"
+            className="w-full rounded-lg border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm text-zinc-700 focus:border-[#3F3F46] focus:outline-none"
           />
         </div>
 
@@ -369,7 +369,7 @@ export function ExploreHostelsClient() {
           <button
             type="button"
             onClick={() => setMobileFiltersOpen((prev) => !prev)}
-            className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-700 lg:hidden"
+            className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-600 lg:hidden"
           >
             <SlidersHorizontal className="h-4 w-4" aria-hidden="true" />
             Filters {activeFiltersCount > 0 ? `(${activeFiltersCount})` : ""}
@@ -379,7 +379,7 @@ export function ExploreHostelsClient() {
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as SortOption)}
             aria-label="Sort hostels"
-            className="rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-700 focus:border-[#18181B] focus:outline-none"
+            className="rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-600 focus:border-[#3F3F46] focus:outline-none"
           >
             <option value="relevance">Sort: Relevance</option>
             <option value="price-asc">Price: Low to High</option>
@@ -393,7 +393,7 @@ export function ExploreHostelsClient() {
       {mobileFiltersOpen && (
         <div className="mt-4 rounded-xl border border-slate-200 bg-white p-5 lg:hidden">
           <div className="mb-4 flex items-center justify-between">
-            <h2 className="text-sm font-semibold text-slate-900">Filter Hostels</h2>
+            <h2 className="text-sm font-semibold text-zinc-700">Filter Hostels</h2>
             <button
               type="button"
               onClick={() => setMobileFiltersOpen(false)}
@@ -410,8 +410,8 @@ export function ExploreHostelsClient() {
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
         {/* Desktop Sidebar Filters */}
         <aside className="hidden lg:col-span-3 lg:block">
-          <div className="sticky top-24 rounded-xl border border-slate-200/80 bg-white p-5 shadow-[0_8px_30px_rgb(0,0,0,0.03)]">
-            <h2 className="mb-4 text-sm font-semibold text-slate-900">
+          <div className="sticky top-24 rounded-xl border border-[#DCE8FA] bg-white p-5 shadow-[0_8px_30px_rgb(0,0,0,0.03)]">
+            <h2 className="mb-4 text-sm font-semibold text-zinc-700">
               Filter Results
             </h2>
             {filterControls}
@@ -421,16 +421,16 @@ export function ExploreHostelsClient() {
         {/* Results Grid */}
         <div className="lg:col-span-9">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-            <p className="text-sm text-slate-600">
+            <p className="text-sm text-zinc-500">
               Showing{" "}
-              <span className="font-semibold text-slate-900">
+              <span className="font-semibold text-zinc-700">
                 {filteredHostels.length}
               </span>{" "}
               demonstration {filteredHostels.length === 1 ? "listing" : "listings"} in
               Indore
             </p>
             {shortlistedIds.length > 0 && (
-              <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FAF8F5] px-2.5 py-1 text-xs font-semibold text-[#18181B]">
+              <span className="inline-flex items-center gap-1.5 rounded-md bg-[#EFF6FF] px-2.5 py-1 text-xs font-semibold text-[#3F3F46]">
                 <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
                 {shortlistedIds.length} Shortlisted
               </span>
@@ -439,16 +439,16 @@ export function ExploreHostelsClient() {
 
           {filteredHostels.length === 0 ? (
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-10 text-center">
-              <h3 className="text-base font-semibold text-slate-900">
+              <h3 className="text-base font-semibold text-zinc-700">
                 No matching hostels found
               </h3>
-              <p className="mt-2 text-sm text-slate-600">
+              <p className="mt-2 text-sm text-zinc-500">
                 Try adjusting your budget range, locality, or amenity filters.
               </p>
               <button
                 type="button"
                 onClick={clearAllFilters}
-                className="mt-4 rounded-lg bg-[#18181B] px-4 py-2 text-sm font-semibold text-white hover:bg-[#1E40AF]"
+                className="mt-4 rounded-lg bg-[#3F3F46] px-4 py-2 text-sm font-semibold text-white hover:bg-[#1E40AF]"
               >
                 Clear Filters
               </button>
@@ -472,7 +472,7 @@ export function ExploreHostelsClient() {
                   <button
                     type="button"
                     onClick={() => setVisibleCount((prev) => prev + 6)}
-                    className="rounded-lg border border-slate-300 bg-white px-6 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+                    className="rounded-lg border border-slate-300 bg-white px-6 py-2.5 text-sm font-semibold text-zinc-600 hover:bg-slate-50"
                   >
                     Load More Listings
                   </button>
@@ -501,12 +501,12 @@ export function ExploreHostelsClient() {
                 )}
                 <h2
                   id="hostel-modal-title"
-                  className="mt-1.5 text-xl font-bold text-slate-900"
+                  className="mt-1.5 text-xl font-bold text-zinc-700"
                 >
                   {selectedHostel.name}
                 </h2>
-                <p className="mt-1 flex items-center gap-1.5 text-sm text-slate-600">
-                  <MapPin className="h-4 w-4 text-[#18181B]" aria-hidden="true" />
+                <p className="mt-1 flex items-center gap-1.5 text-sm text-zinc-500">
+                  <MapPin className="h-4 w-4 text-[#3F3F46]" aria-hidden="true" />
                   {selectedHostel.locality}, Indore • Near {selectedHostel.nearbyLandmark}
                 </p>
               </div>
@@ -530,20 +530,20 @@ export function ExploreHostelsClient() {
               />
             </div>
 
-            <p className="mt-4 text-sm leading-relaxed text-slate-600">
+            <p className="mt-4 text-sm leading-relaxed text-zinc-500">
               {selectedHostel.description}
             </p>
 
             <div className="mt-4 grid grid-cols-2 gap-3 rounded-xl bg-slate-50 p-4 text-sm">
               <div>
                 <span className="text-xs text-slate-500">Monthly Rent</span>
-                <p className="font-bold text-slate-900">
+                <p className="font-bold text-zinc-700">
                   ₹{selectedHostel.monthlyRent.toLocaleString("en-IN")} / month
                 </p>
               </div>
               <div>
                 <span className="text-xs text-slate-500">Room Options</span>
-                <p className="font-semibold text-slate-900">
+                <p className="font-semibold text-zinc-700">
                   {selectedHostel.roomTypes.join(", ")}
                 </p>
               </div>
@@ -557,9 +557,9 @@ export function ExploreHostelsClient() {
                 {selectedHostel.amenities.map((amenity) => (
                   <span
                     key={amenity}
-                    className="inline-flex items-center gap-1 rounded-md border border-slate-200 px-2.5 py-1 text-xs font-medium text-slate-700"
+                    className="inline-flex items-center gap-1 rounded-md border border-slate-200 px-2.5 py-1 text-xs font-medium text-zinc-600"
                   >
-                    <CheckCircle2 className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
+                    <CheckCircle2 className="h-3.5 w-3.5 text-[#3F3F46]" aria-hidden="true" />
                     {amenity}
                   </span>
                 ))}
@@ -570,7 +570,7 @@ export function ExploreHostelsClient() {
               <button
                 type="button"
                 onClick={() => handleShare(selectedHostel)}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium text-zinc-600 hover:bg-slate-50"
               >
                 <Share2 className="h-4 w-4" aria-hidden="true" />
                 Share
@@ -583,7 +583,7 @@ export function ExploreHostelsClient() {
                     locality: selectedHostel.locality,
                   })
                 }
-                className="inline-flex items-center gap-2 rounded-lg bg-[#18181B] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#3F3F46] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
               >
                 Enquire Now
               </Link>

@@ -174,7 +174,7 @@ export default function PropertyBuilding3D() {
   return (
     <div
       ref={ref}
-      className="relative h-[360px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#FAF8F5] shadow-xs sm:h-[400px]"
+      className="relative h-[360px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#EFF6FF] shadow-xs sm:h-[400px]"
     >
       {isActive ? (
         <Canvas camera={{ position: [4.2, 2.6, 4.8], fov: 36 }} dpr={[1, 1.5]}>

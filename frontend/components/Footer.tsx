@@ -1,119 +1,61 @@
 import Link from "next/link";
 import Image from "next/image";
-import { RiseIn } from "@/components/MotionPrimitives";
 
-const NAVIGATION_LINKS = [
+const FOOTER_LINKS = [
   { label: "Home", href: "/" },
-  { label: "Explore Hostels", href: "/contact-us" },
   { label: "Features", href: "/features" },
   { label: "About Us", href: "/about-us" },
   { label: "Contact & Support", href: "/contact-us" },
 ];
 
-const INDORE_AREA_LINKS = [
-  { label: "Bhawarkua", href: "/contact-us" },
-  { label: "Vijay Nagar", href: "/contact-us" },
-  { label: "Rau", href: "/contact-us" },
-  { label: "Palasia", href: "/contact-us" },
-  { label: "Geeta Bhawan", href: "/contact-us" },
-];
-
-const SUPPORT_LINKS = [
-  { label: "Accommodation Enquiries", href: "/contact-us" },
-  { label: "Frequently Asked Questions", href: "/contact-us#faq" },
-  { label: "Property Partnerships", href: "/contact-us?intent=partner" },
-];
-
 export function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-[#18181B] text-slate-300">
-      <RiseIn className="mx-auto max-w-[1240px] px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
-          {/* Brand */}
-          <div className="space-y-4">
+    <footer className="border-t border-[#DCE8FA]/70 bg-[#F5F9FF]/80 text-zinc-500 backdrop-blur-xl">
+      <div className="mx-auto max-w-[1240px] px-4 py-8 sm:px-6 lg:px-8">
+        <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+          <div className="flex flex-col gap-2">
             <Link
               href="/"
-              className="inline-block rounded-lg bg-white/95 px-2.5 py-1.5"
+              className="inline-block w-fit rounded-lg"
               aria-label="AskEase Home"
             >
               <Image
                 src="/askease-logo-full.jpg"
                 alt="AskEase"
-                width={136}
-                height={38}
-                className="h-8 w-auto object-contain"
+                width={120}
+                height={34}
+                className="h-7 w-auto object-contain"
               />
             </Link>
-            <p className="text-sm font-semibold text-white">
-              AskEase — Find Your Space. Live Your Way.
-            </p>
-            <p className="text-sm leading-relaxed text-slate-300">
-              Discover student accommodation in Indore with zero brokerage,
-              competitive rental deals and transparent property information.
-            </p>
-            <p className="text-xs leading-relaxed text-slate-400">
-              An initiative by Adhritverse Technologies and VyorAI, in
-              collaboration with Realty Dreams.
+            <p className="text-xs text-zinc-500">
+              Find Your Space. Live Your Way.
             </p>
           </div>
 
-          {/* Navigation */}
-          <div>
-            <h2 className="text-sm font-semibold text-white">Navigation</h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
-              {NAVIGATION_LINKS.map((item) => (
+          <nav aria-label="Footer navigation">
+            <ul className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+              {FOOTER_LINKS.map((item) => (
                 <li key={`${item.href}-${item.label}`}>
                   <Link
                     href={item.href}
-                    className="text-slate-300 transition-colors hover:text-white"
+                    className="text-zinc-500 transition-colors hover:text-[#1E3A8A]"
                   >
                     {item.label}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
-
-          {/* Popular Areas */}
-          <div>
-            <h2 className="text-sm font-semibold text-white">Indore Localities</h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
-              {INDORE_AREA_LINKS.map((item) => (
-                <li key={`${item.href}-${item.label}`}>
-                  <Link
-                    href={item.href}
-                    className="text-slate-300 transition-colors hover:text-white"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Support */}
-          <div>
-            <h2 className="text-sm font-semibold text-white">Support</h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
-              {SUPPORT_LINKS.map((item) => (
-                <li key={item.label}>
-                  <Link
-                    href={item.href}
-                    className="text-slate-300 transition-colors hover:text-white"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+          </nav>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row">
+        <div className="mt-6 flex flex-col items-start justify-between gap-2 border-t border-[#DCE8FA]/70 pt-5 text-xs text-zinc-400 sm:flex-row sm:items-center">
           <p>&copy; 2026 AskEase. All rights reserved.</p>
-          <p>Indore, Madhya Pradesh, India</p>
+          <p>
+            An initiative by Adhritverse Technologies and VyorAI, in
+            collaboration with Realty Dreams.
+          </p>
         </div>
-      </RiseIn>
+      </div>
     </footer>
   );
 }

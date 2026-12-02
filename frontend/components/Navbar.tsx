@@ -20,10 +20,10 @@ export function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-slate-200/60 bg-white/75 backdrop-blur-xl supports-[backdrop-filter]:bg-white/55 transition-colors duration-200">
+    <header className="sticky top-0 z-40 w-full border-b border-[#DCE8FA]/70 bg-[#F5F9FF]/75 backdrop-blur-xl supports-[backdrop-filter]:bg-[#F5F9FF]/55 transition-colors duration-200">
       <nav
         aria-label="Primary navigation"
-        className="mx-auto flex max-w-[1240px] items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8"
+        className="mx-auto flex max-w-[1240px] items-center justify-between px-4 py-3 sm:px-6 lg:px-8"
       >
         <Link
           href="/"
@@ -51,8 +51,8 @@ export function Navbar() {
                   href={item.href}
                   className={`relative text-sm transition-colors duration-200 ${
                     isActive
-                      ? "font-semibold text-[#27272A]"
-                      : "font-medium text-[#64748B] hover:text-[#1E293B]"
+                      ? "font-semibold text-[#1E3A8A]"
+                      : "font-medium text-zinc-500 hover:text-[#1E3A8A]"
                   }`}
                 >
                   {item.label}
@@ -61,7 +61,7 @@ export function Navbar() {
                   <motion.span
                     layoutId="navbar-active-indicator"
                     transition={{ duration: 0.35, ease: EASE_PREMIUM }}
-                    className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-[#27272A]"
+                    className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-[#1E3A8A]"
                   />
                 )}
               </li>
@@ -90,7 +90,7 @@ export function Navbar() {
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="border-t border-slate-200/60 bg-white/80 px-4 py-4 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-xl lg:hidden"
+            className="border-t border-[#DCE8FA]/70 bg-[#F5F9FF]/90 px-4 py-4 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-xl lg:hidden"
           >
             <ul className="space-y-1.5">
               {NAV_LINKS.map((item) => {

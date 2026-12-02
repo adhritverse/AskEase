@@ -107,7 +107,7 @@ export default function ResidentProfile3D() {
   return (
     <div
       ref={ref}
-      className="relative h-[340px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#FAF8F5] shadow-xs sm:h-[380px]"
+      className="relative h-[340px] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-gradient-to-b from-[#FFFFFF] to-[#EFF6FF] shadow-xs sm:h-[380px]"
     >
       {isActive ? (
         <Canvas camera={{ position: [0, 0, 5.2], fov: 38 }} dpr={[1, 1.5]}>

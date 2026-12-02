@@ -180,7 +180,7 @@ export default function HomePage() {
   };
 
   return (
-    <div className="bg-white text-slate-900">
+    <div className="bg-white text-zinc-700">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -192,68 +192,124 @@ export default function HomePage() {
       <HeroSection />
 
       {/* Why pay more for the same room? */}
-      <section className="border-b border-stone-200/80 bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+      <section className="border-b border-[#DCE8FA] bg-white py-16 sm:py-20">
+        <div className="mx-auto w-[90%] max-w-[1440px] px-2 sm:px-4">
           {/* Row 1: 5 / 7 Asymmetric Split */}
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
-            <RiseIn className="flex flex-col justify-center rounded-2xl bg-[#F4F3F0] p-8 sm:p-10 lg:col-span-5">
-              <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl sm:leading-[1.15]">
-                Why pay more for the same room?
+            <RiseIn className="flex flex-col justify-center rounded-2xl border border-[#DCE8FA] bg-[#F5F9FF] p-8 sm:p-10 lg:col-span-5">
+              <h2 className="text-3xl font-bold tracking-tight text-[#3F3F46] sm:text-4xl sm:leading-[1.15]">
+                Why pay more for the{" "}
+                <span className="rounded-md bg-[#DBEAFE] px-2 py-0.5 text-[#1E3A8A]">
+                  same room?
+                </span>
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
+              <p className="mt-4 text-sm leading-relaxed text-zinc-500 sm:text-base">
                 Finding a hostel should not mean endless calls, unnecessary visits
                 or broker commissions. AskEase brings accommodation discovery and
                 clear property information together in one place.
               </p>
             </RiseIn>
 
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-7">
-              {USPS.slice(0, 2).map((item, idx) => {
-                const Icon = item.icon;
-                return (
-                  <div
-                    key={item.title}
-                    className={`flex min-h-[220px] flex-col justify-between rounded-2xl p-8 transition-transform duration-200 hover:-translate-y-0.5 ${idx === 0 ? "bg-[#FAF8F5]" : "bg-[#F4F3F0]"
-                      }`}
-                  >
-                    <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#27272A]/10 text-[#27272A]">
-                      <Icon className="h-5 w-5" strokeWidth={1.75} />
-                    </div>
-                    <div className="mt-6">
-                      <h3 className="text-lg font-semibold text-slate-900">
-                        {item.title}
+            {/* Featured Zero Brokerage Card */}
+            {(() => {
+              const FeaturedIcon = USPS[0].icon;
+              return (
+                <div className="flex flex-col justify-between rounded-2xl border border-[#DCE8FA] bg-[#EFF6FF] p-8 transition-transform duration-200 hover:-translate-y-0.5 sm:p-10 lg:col-span-7">
+                  <div>
+                    <div className="flex items-center gap-3.5">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#52525B]/10 text-[#52525B]">
+                        <FeaturedIcon className="h-5 w-5" strokeWidth={1.75} />
+                      </div>
+                      <h3 className="text-xl font-bold text-[#1E3A8A] sm:text-2xl">
+                        {USPS[0].title}
                       </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                        {item.description}
-                      </p>
+                    </div>
+                    <p className="mt-3 max-w-md text-sm leading-relaxed text-zinc-500 sm:text-base">
+                      {USPS[0].description}
+                    </p>
+                  </div>
+
+                  {/* Clean Cost Comparison Visual */}
+                  <div className="mt-8 space-y-3 rounded-xl border border-[#DCE8FA] bg-white/80 p-4">
+                    <div className="flex items-center gap-3 text-xs font-medium text-zinc-500">
+                      <span className="w-28 shrink-0">AskEase Direct</span>
+                      <div className="h-2.5 w-16 rounded-full bg-[#52525B]" />
+                      <span className="font-semibold text-[#3F3F46]">₹0 Fee</span>
+                    </div>
+                    <div className="flex items-center gap-3 text-xs font-medium text-slate-500">
+                      <span className="w-28 shrink-0">Typical Broker</span>
+                      <div className="h-2.5 flex-1 rounded-full bg-stone-300" />
+                      <span>1 Month Rent</span>
                     </div>
                   </div>
-                );
-              })}
-            </div>
+                </div>
+              );
+            })()}
           </div>
 
-          {/* Row 2: 4 Equal Cards */}
-          <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {USPS.slice(2).map((item, idx) => {
+          {/* Row 2: 3 Equal Cards */}
+          <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {USPS.slice(1, 4).map((item, idx) => {
               const Icon = item.icon;
               return (
                 <div
                   key={item.title}
-                  className={`flex min-h-[210px] flex-col justify-between rounded-2xl p-7 transition-transform duration-200 hover:-translate-y-0.5 ${idx % 2 === 0 ? "bg-[#FAF8F5]" : "bg-[#F4F3F0]"
-                    }`}
+                  className={`flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
+                    idx === 1
+                      ? "border-[#93C5FD]/80 bg-[#DBEAFE]/65"
+                      : idx % 2 === 0
+                        ? "border-[#DCE8FA] bg-[#F5F9FF]"
+                        : "border-[#DCE8FA] bg-[#EFF6FF]"
+                  }`}
                 >
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#27272A]/10 text-[#27272A]">
-                    <Icon className="h-5 w-5" strokeWidth={1.75} />
-                  </div>
-                  <div className="mt-6">
-                    <h3 className="text-base font-semibold text-slate-900">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#52525B]/10 text-[#52525B]">
+                      <Icon className="h-5 w-5" strokeWidth={1.75} />
+                    </div>
+                    <h3
+                      className={`text-base font-semibold ${
+                        idx === 1 ? "text-[#1E3A8A]" : "text-[#3F3F46]"
+                      }`}
+                    >
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                      {item.description}
-                    </p>
                   </div>
+                  <p className="mt-4 text-sm leading-relaxed text-zinc-500">
+                    {item.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Row 3: 2 Balanced Cards */}
+          <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
+            {USPS.slice(4).map((item, idx) => {
+              const Icon = item.icon;
+              return (
+                <div
+                  key={item.title}
+                  className={`flex flex-col justify-between rounded-2xl border p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
+                    idx === 1
+                      ? "border-[#93C5FD]/80 bg-[#DBEAFE]/65"
+                      : "border-[#DCE8FA] bg-[#EFF6FF]"
+                  }`}
+                >
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#52525B]/10 text-[#52525B]">
+                      <Icon className="h-5 w-5" strokeWidth={1.75} />
+                    </div>
+                    <h3
+                      className={`text-base font-semibold ${
+                        idx === 1 ? "text-[#1E3A8A]" : "text-[#3F3F46]"
+                      }`}
+                    >
+                      {item.title}
+                    </h3>
+                  </div>
+                  <p className="mt-4 text-sm leading-relaxed text-zinc-500">
+                    {item.description}
+                  </p>
                 </div>
               );
             })}
@@ -262,21 +318,25 @@ export default function HomePage() {
       </section>
 
       {/* Explore popular student areas in Indore */}
-      <section className="border-b border-stone-200/80 bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+      <section className="border-b border-[#DCE8FA] bg-white py-16 sm:py-20">
+        <div className="mx-auto w-[90%] max-w-[1440px] px-2 sm:px-4">
           <RiseIn className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-                Explore popular student areas in Indore
+              <h2 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl">
+                Explore popular{" "}
+                <span className="rounded-md bg-[#DBEAFE] px-2 py-0.5 text-[#1E3A8A]">
+                  student areas
+                </span>{" "}
+                in Indore
               </h2>
-              <p className="mt-2 text-base text-slate-600">
+              <p className="mt-2 text-base text-zinc-500">
                 Browse hostels and PGs across key student hubs and residential
                 corridors.
               </p>
             </div>
             <Link
               href="/hostels-in-indore"
-              className="text-sm font-semibold text-[#27272A] hover:underline"
+              className="text-sm font-semibold text-[#52525B] hover:underline"
             >
               View all areas &rarr;
             </Link>
@@ -287,19 +347,19 @@ export default function HomePage() {
             {/* Tall Left Featured Card: Bhawarkua */}
             <Link
               href={POPULAR_AREAS[0].href}
-              className="group flex min-h-[260px] flex-col justify-between rounded-2xl bg-[#FAF8F5] p-8 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-5 lg:row-span-2"
+              className="group flex min-h-[260px] flex-col justify-between rounded-2xl bg-[#EFF6FF] p-8 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-5 lg:row-span-2"
             >
-              <div className="flex items-center gap-2 text-[#27272A]">
+              <div className="flex items-center gap-2 text-[#52525B]">
                 <MapPin className="h-4 w-4" strokeWidth={1.75} />
                 <span className="text-xs font-semibold uppercase tracking-wider">
                   Indore
                 </span>
               </div>
               <div className="mt-8">
-                <h3 className="text-2xl font-bold text-slate-900 group-hover:text-[#27272A]">
+                <h3 className="text-2xl font-bold text-zinc-700 group-hover:text-[#52525B]">
                   {POPULAR_AREAS[0].name}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
+                <p className="mt-2 text-sm leading-relaxed text-zinc-500 sm:text-base">
                   {POPULAR_AREAS[0].description}
                 </p>
               </div>
@@ -308,19 +368,19 @@ export default function HomePage() {
             {/* Wide Top-Right Card: Vijay Nagar */}
             <Link
               href={POPULAR_AREAS[1].href}
-              className="group flex min-h-[170px] flex-col justify-between rounded-2xl bg-[#F4F3F0] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-7"
+              className="group flex min-h-[170px] flex-col justify-between rounded-2xl bg-[#F5F9FF] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-7"
             >
-              <div className="flex items-center gap-2 text-[#27272A]">
+              <div className="flex items-center gap-2 text-[#52525B]">
                 <MapPin className="h-4 w-4" strokeWidth={1.75} />
                 <span className="text-xs font-semibold uppercase tracking-wider">
                   Indore
                 </span>
               </div>
               <div className="mt-4">
-                <h3 className="text-xl font-semibold text-slate-900 group-hover:text-[#27272A]">
+                <h3 className="text-xl font-semibold text-zinc-700 group-hover:text-[#52525B]">
                   {POPULAR_AREAS[1].name}
                 </h3>
-                <p className="mt-1.5 text-sm text-slate-600">
+                <p className="mt-1.5 text-sm text-zinc-500">
                   {POPULAR_AREAS[1].description}
                 </p>
               </div>
@@ -333,20 +393,20 @@ export default function HomePage() {
                   key={area.name}
                   href={area.href}
                   className={`group flex min-h-[170px] flex-col justify-between rounded-2xl p-7 transition-transform duration-200 hover:-translate-y-0.5 ${
-                    idx === 0 ? "bg-[#F4F3F0]" : "bg-[#FAF8F5]"
+                    idx === 0 ? "bg-[#F5F9FF]" : "bg-[#EFF6FF]"
                   }`}
                 >
-                  <div className="flex items-center gap-2 text-[#27272A]">
+                  <div className="flex items-center gap-2 text-[#52525B]">
                     <MapPin className="h-4 w-4" strokeWidth={1.75} />
                     <span className="text-xs font-semibold uppercase tracking-wider">
                       Indore
                     </span>
                   </div>
                   <div className="mt-4">
-                    <h3 className="text-lg font-semibold text-slate-900 group-hover:text-[#27272A]">
+                    <h3 className="text-lg font-semibold text-zinc-700 group-hover:text-[#52525B]">
                       {area.name}
                     </h3>
-                    <p className="mt-1.5 text-sm text-slate-600">
+                    <p className="mt-1.5 text-sm text-zinc-500">
                       {area.description}
                     </p>
                   </div>
@@ -357,19 +417,19 @@ export default function HomePage() {
             {/* Bottom Asymmetric Strip: Geeta Bhawan (4) + Explore by locality (8) */}
             <Link
               href={POPULAR_AREAS[4].href}
-              className="group flex min-h-[160px] flex-col justify-between rounded-2xl bg-[#FAF8F5] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-4"
+              className="group flex min-h-[160px] flex-col justify-between rounded-2xl bg-[#EFF6FF] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-4"
             >
-              <div className="flex items-center gap-2 text-[#27272A]">
+              <div className="flex items-center gap-2 text-[#52525B]">
                 <MapPin className="h-4 w-4" strokeWidth={1.75} />
                 <span className="text-xs font-semibold uppercase tracking-wider">
                   Indore
                 </span>
               </div>
               <div className="mt-4">
-                <h3 className="text-lg font-semibold text-slate-900 group-hover:text-[#27272A]">
+                <h3 className="text-lg font-semibold text-zinc-700 group-hover:text-[#52525B]">
                   {POPULAR_AREAS[4].name}
                 </h3>
-                <p className="mt-1.5 text-sm text-slate-600">
+                <p className="mt-1.5 text-sm text-zinc-500">
                   {POPULAR_AREAS[4].description}
                 </p>
               </div>
@@ -377,7 +437,7 @@ export default function HomePage() {
 
             <Link
               href="/hostels-in-indore"
-              className="group flex min-h-[160px] flex-col justify-between rounded-2xl bg-[#F4F3F0] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-8"
+              className="group flex min-h-[160px] flex-col justify-between rounded-2xl bg-[#F5F9FF] p-7 transition-transform duration-200 hover:-translate-y-0.5 lg:col-span-8"
             >
               <div className="flex items-center gap-2 text-slate-500">
                 <Compass className="h-4 w-4" strokeWidth={1.75} />
@@ -386,10 +446,10 @@ export default function HomePage() {
                 </span>
               </div>
               <div className="mt-4">
-                <h3 className="text-lg font-semibold text-slate-900 group-hover:text-[#27272A]">
+                <h3 className="text-lg font-semibold text-zinc-700 group-hover:text-[#52525B]">
                   Explore by locality
                 </h3>
-                <p className="mt-1.5 text-sm text-slate-600">
+                <p className="mt-1.5 text-sm text-zinc-500">
                   {MORE_LOCALITIES.join(", ")}.
                 </p>
               </div>
@@ -404,10 +464,10 @@ export default function HomePage() {
           <section className="border-b border-slate-200/80 bg-[#F8FAFC] py-16 sm:py-20">
             <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
               <RiseIn className="max-w-2xl">
-                <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                <h2 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl">
                   Find a hostel near your college
                 </h2>
-                <p className="mt-3 text-base leading-relaxed text-slate-600">
+                <p className="mt-3 text-base leading-relaxed text-zinc-500">
                   Explore options near major universities and institutes in Indore.
                   Select your actual campus when searching and verify distances using
                   property data.
@@ -419,9 +479,9 @@ export default function HomePage() {
                   <Link
                     key={college}
                     href={`/hostels-in-indore?q=${encodeURIComponent(college)}`}
-                    className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-800 transition-colors hover:border-[#27272A] hover:text-[#27272A]"
+                    className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-zinc-700 transition-colors hover:border-[#52525B] hover:text-[#52525B]"
                   >
-                    <GraduationCap className="h-4 w-4 text-[#27272A]" strokeWidth={1.75} />
+                    <GraduationCap className="h-4 w-4 text-[#52525B]" strokeWidth={1.75} />
                     {college}
                   </Link>
                 ))}
@@ -436,10 +496,10 @@ export default function HomePage() {
           >
             <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
               <RiseIn className="max-w-2xl">
-                <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                <h2 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl">
                   How it works
                 </h2>
-                <p className="mt-2 text-base text-slate-600">
+                <p className="mt-2 text-base text-zinc-500">
                   Four simple steps from searching to moving in.
                 </p>
               </RiseIn>
@@ -453,15 +513,15 @@ export default function HomePage() {
                       className="rounded-xl border border-slate-200/80 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]"
                     >
                       <div className="flex items-center justify-between">
-                        <span className="text-xs font-bold tracking-wider text-[#27272A]">
+                        <span className="text-xs font-bold tracking-wider text-[#52525B]">
                           STEP {item.step}
                         </span>
                         <Icon className="h-5 w-5 text-slate-400" strokeWidth={1.75} />
                       </div>
-                      <h3 className="mt-4 text-lg font-semibold text-slate-900">
+                      <h3 className="mt-4 text-lg font-semibold text-zinc-700">
                         {item.title}
                       </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                      <p className="mt-2 text-sm leading-relaxed text-zinc-500">
                         {item.description}
                       </p>
                     </div>
@@ -476,10 +536,10 @@ export default function HomePage() {
             <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
               <RiseIn className="rounded-2xl border border-slate-200/80 bg-white p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] sm:p-10">
                 <div className="max-w-2xl">
-                  <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                  <h2 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl">
                     Your hostel life, connected
                   </h2>
-                  <p className="mt-3 text-base leading-relaxed text-slate-600">
+                  <p className="mt-3 text-base leading-relaxed text-zinc-500">
                     Finding a room is just the beginning. At participating
                     properties, discover digital services for rent records, hostel
                     notices, maintenance requests and mess information as they become
@@ -488,7 +548,7 @@ export default function HomePage() {
                   <div className="mt-6">
                     <Link
                       href="/features"
-                      className="inline-flex items-center text-sm font-semibold text-[#27272A] hover:underline"
+                      className="inline-flex items-center text-sm font-semibold text-[#52525B] hover:underline"
                     >
                       Explore AskEase Features &rarr;
                     </Link>
@@ -499,7 +559,7 @@ export default function HomePage() {
           </section>
 
           {/* Final CTA */}
-          <section className="bg-[#18181B] py-16 text-white sm:py-20">
+          <section className="bg-[#3F3F46] py-16 text-white sm:py-20">
             <div className="mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
               <RiseIn className="mx-auto max-w-2xl">
                 <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
@@ -511,7 +571,7 @@ export default function HomePage() {
                 <div className="mt-8">
                   <Link
                     href="/hostels-in-indore"
-                    className="inline-flex items-center rounded-lg bg-[#27272A] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-600"
+                    className="inline-flex items-center rounded-lg bg-[#52525B] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-600"
                   >
                     Find My Hostel
                   </Link>

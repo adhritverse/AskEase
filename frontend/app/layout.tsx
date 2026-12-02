@@ -61,7 +61,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${plusJakarta.variable} ${playfair.variable} h-full antialiased scroll-smooth`}
     >
-      <body className="flex min-h-full flex-col bg-white text-slate-900 font-sans">
+      <body className="flex min-h-full flex-col bg-white text-zinc-700 font-sans">
         <MotionProvider>
           <Navbar />
           <main className="flex-1">{children}</main>

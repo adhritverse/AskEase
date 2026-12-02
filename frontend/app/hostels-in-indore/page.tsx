@@ -100,12 +100,12 @@ export function _ArchivedHostelsInIndorePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <section className="border-b border-slate-200/80 bg-slate-50/60 py-10 sm:py-14">
+      <section className="border-b border-[#DCE8FA] bg-slate-50/60 py-10 sm:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-4xl">
+          <h1 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl lg:text-4xl">
             Find a Hostel That Fits Your Budget in Indore
           </h1>
-          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-zinc-500 sm:text-base">
             Discover accommodation near your college, coaching centre or
             preferred locality. Compare room options and connect directly with
             properties without paying brokerage.
@@ -121,12 +121,12 @@ export function _ArchivedHostelsInIndorePage() {
                 <Link
                   key={item.title}
                   href={item.href}
-                  className="rounded-xl border border-slate-200/80 bg-white p-4 transition-colors hover:border-[#27272A]/40"
+                  className="rounded-xl border border-[#DCE8FA] bg-white p-4 transition-colors hover:border-[#52525B]/40"
                 >
-                  <p className="text-sm font-semibold text-slate-900">
+                  <p className="text-sm font-semibold text-zinc-700">
                     {item.title}
                   </p>
-                  <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                  <p className="mt-1 text-xs leading-relaxed text-zinc-500">
                     {item.description}
                   </p>
                 </Link>
@@ -143,32 +143,32 @@ export function _ArchivedHostelsInIndorePage() {
       </div>
 
       {/* Real experiences. Better decisions. */}
-      <section className="border-t border-slate-200/80 bg-[#F8FAFC] py-12 sm:py-16">
+      <section className="border-t border-[#DCE8FA] bg-[#F5F9FF] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-            <div className="rounded-xl border border-slate-200/80 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
-              <h2 className="text-xl font-bold text-slate-900">
+            <div className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+              <h2 className="text-xl font-bold text-zinc-700">
                 Real experiences. Better decisions.
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              <p className="mt-2 text-sm leading-relaxed text-zinc-500">
                 Read resident feedback on food, cleanliness, Wi-Fi, maintenance
                 and management. Where reviews are not yet available, listings
                 clearly show “No reviews yet.”
               </p>
             </div>
 
-            <div className="rounded-xl border border-slate-200/80 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
-              <h2 className="text-xl font-bold text-slate-900">
+            <div className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+              <h2 className="text-xl font-bold text-zinc-700">
                 Compare more. Spend less.
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              <p className="mt-2 text-sm leading-relaxed text-zinc-500">
                 Find the right balance between comfort and affordability.
                 Explore eligible special rates and avoid unnecessary brokerage.
               </p>
               <div className="mt-4">
                 <a
                   href="#listings"
-                  className="inline-flex items-center rounded-lg bg-[#27272A] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#18181B]"
+                  className="inline-flex items-center rounded-lg bg-[#52525B] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#3F3F46]"
                 >
                   Explore Available Rooms
                 </a>

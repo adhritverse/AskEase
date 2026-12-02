@@ -51,19 +51,19 @@ export function ComingSoonCountdown() {
 
   return (
     <main className="flex min-h-[calc(100vh-140px)] items-center justify-center bg-white px-4 py-16 sm:px-6 lg:px-8">
-      <div className="w-full max-w-3xl rounded-2xl border border-stone-200/80 bg-[#FAF8F5] p-8 text-center shadow-[0_8px_30px_rgb(0,0,0,0.04)] sm:p-12">
-        <div className="mx-auto inline-flex items-center gap-2 rounded-lg border border-stone-200/80 bg-white px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#27272A]">
+      <div className="w-full max-w-3xl rounded-2xl border border-[#DCE8FA] bg-[#EFF6FF] p-8 text-center shadow-[0_8px_30px_rgb(0,0,0,0.04)] sm:p-12">
+        <div className="mx-auto inline-flex items-center gap-2 rounded-lg border border-[#DCE8FA] bg-white px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#52525B]">
           <Calendar className="h-3.5 w-3.5" strokeWidth={2} />
           <span>Launching 15 December 2026</span>
         </div>
 
-        <h1 className="mt-6 text-3xl font-bold tracking-tight text-[#18181B] sm:text-5xl">
+        <h1 className="mt-6 text-3xl font-bold tracking-tight text-[#3F3F46] sm:text-5xl">
           Hostels &amp; PGs in Indore
         </h1>
-        <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
+        <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-zinc-500 sm:text-base">
           We are onboarding verified hostels and PGs across Indore with zero
           brokerage and transparent rent. Listings go live on{" "}
-          <span className="font-semibold text-[#18181B]">15 December</span>.
+          <span className="font-semibold text-[#3F3F46]">15 December</span>.
         </p>
 
         {/* Live Countdown Grid */}
@@ -71,9 +71,9 @@ export function ComingSoonCountdown() {
           {units.map((unit) => (
             <div
               key={unit.label}
-              className="flex flex-col items-center justify-center rounded-2xl border border-stone-200/80 bg-[#F4F3F0] px-4 py-6"
+              className="flex flex-col items-center justify-center rounded-2xl border border-[#DCE8FA] bg-[#F5F9FF] px-4 py-6"
             >
-              <span className="font-mono text-3xl font-bold tracking-tight text-[#18181B] tabular-nums sm:text-4xl">
+              <span className="font-mono text-3xl font-bold tracking-tight text-[#3F3F46] tabular-nums sm:text-4xl">
                 {String(unit.value).padStart(2, "0")}
               </span>
               <span className="mt-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
@@ -91,14 +91,14 @@ export function ComingSoonCountdown() {
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 rounded-lg bg-[#27272A] px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#18181B]"
+            className="inline-flex items-center gap-2 rounded-lg bg-[#52525B] px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#3F3F46]"
           >
             <ArrowLeft className="h-4 w-4" strokeWidth={2} />
             Back to Home
           </Link>
           <Link
             href="/contact-us"
-            className="inline-flex items-center rounded-lg border border-stone-200/90 bg-white px-5 py-3 text-sm font-semibold text-[#18181B] transition-all duration-200 hover:-translate-y-0.5 hover:border-stone-300"
+            className="inline-flex items-center rounded-lg border border-stone-200/90 bg-white px-5 py-3 text-sm font-semibold text-[#3F3F46] transition-all duration-200 hover:-translate-y-0.5 hover:border-stone-300"
           >
             Get Notified
           </Link>

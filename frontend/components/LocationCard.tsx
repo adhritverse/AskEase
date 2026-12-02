@@ -16,9 +16,9 @@ export function LocationCard({ locality }: { locality: LocalityInfo }) {
           type="button"
           onClick={() => setOpen(true)}
           aria-label={`View hostels and details for ${locality.name}, Indore`}
-          className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18181B] rounded-xl"
+          className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3F3F46] rounded-xl"
         >
-          <figure className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-slate-200/80 bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_38px_rgb(0,0,0,0.09)]">
+          <figure className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#DCE8FA] bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_38px_rgb(0,0,0,0.09)]">
             <Image
               src={locality.image}
               alt={locality.imageAlt}
@@ -67,24 +67,24 @@ export function LocationCard({ locality }: { locality: LocalityInfo }) {
                 type="button"
                 onClick={() => setOpen(false)}
                 aria-label="Close locality details"
-                className="absolute right-3 top-3 rounded-lg bg-white/95 p-1.5 text-slate-700 shadow-sm hover:bg-white"
+                className="absolute right-3 top-3 rounded-lg bg-white/95 p-1.5 text-zinc-600 shadow-sm hover:bg-white"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
 
             <div className="p-6">
-              <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#18181B]">
+              <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#3F3F46]">
                 <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                 Indore, Madhya Pradesh
               </p>
               <h3
                 id={`loc-title-${locality.slug}`}
-                className="mt-1.5 text-xl font-bold text-slate-900"
+                className="mt-1.5 text-xl font-bold text-zinc-700"
               >
                 Hostels &amp; PGs in {locality.name}
               </h3>
-              <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+              <p className="mt-2.5 text-sm leading-relaxed text-zinc-500">
                 {locality.overview || locality.shortDescription}
               </p>
               {locality.suitability && (
@@ -97,14 +97,14 @@ export function LocationCard({ locality }: { locality: LocalityInfo }) {
                 <Link
                   href={`/hostel-locations-indore#${locality.slug}`}
                   onClick={() => setOpen(false)}
-                  className="text-xs font-semibold text-slate-600 hover:text-[#18181B]"
+                  className="text-xs font-semibold text-zinc-500 hover:text-[#3F3F46]"
                 >
                   Read Locality Guide
                 </Link>
                 <Link
                   href={`/contact-us`}
                   onClick={() => setOpen(false)}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#18181B] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#3F3F46] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#1E40AF]"
                 >
                   Explore Hostels
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

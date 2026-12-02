@@ -15,7 +15,7 @@ export function SceneFallback({
 }) {
   return (
     <div
-      className={`flex w-full flex-col justify-between rounded-2xl border border-[#E5E7EB] bg-gradient-to-br from-[#FFFFFF] to-[#FAF8F5] p-5 shadow-xs ${heightClass}`}
+      className={`flex w-full flex-col justify-between rounded-2xl border border-[#E5E7EB] bg-gradient-to-br from-[#FFFFFF] to-[#EFF6FF] p-5 shadow-xs ${heightClass}`}
     >
       <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
         <div>

@@ -36,13 +36,13 @@ export function SearchBar() {
     <form
       onSubmit={handleSubmit}
       aria-label="Search hostels and PGs in Indore"
-      className="w-full rounded-2xl border border-slate-200/80 bg-white p-3 shadow-[0_8px_30px_rgb(0,0,0,0.06)] sm:p-4"
+      className="w-full rounded-2xl border border-[#DCE8FA] bg-white p-3 shadow-[0_8px_30px_rgb(0,0,0,0.06)] sm:p-4"
     >
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
         {/* Preferred Location */}
-        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#18181B] focus-within:bg-white">
+        <label className="flex flex-col gap-1 rounded-xl border border-[#DCE8FA] bg-slate-50/60 px-3 py-2.5 focus-within:border-[#3F3F46] focus-within:bg-white">
           <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-            <MapPin className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
+            <MapPin className="h-3.5 w-3.5 text-[#3F3F46]" aria-hidden="true" />
             Location
           </span>
           <select
@@ -54,7 +54,7 @@ export function SearchBar() {
               }
             }}
             aria-label="Preferred location in Indore"
-            className="w-full bg-transparent text-sm font-medium text-slate-900 focus:outline-none"
+            className="w-full bg-transparent text-sm font-medium text-zinc-700 focus:outline-none"
           >
             <option value="">All Indore Locations</option>
             {INDORE_LOCALITIES.map((loc) => (
@@ -66,16 +66,16 @@ export function SearchBar() {
         </label>
 
         {/* Monthly Budget */}
-        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#18181B] focus-within:bg-white">
+        <label className="flex flex-col gap-1 rounded-xl border border-[#DCE8FA] bg-slate-50/60 px-3 py-2.5 focus-within:border-[#3F3F46] focus-within:bg-white">
           <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-            <Wallet className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
+            <Wallet className="h-3.5 w-3.5 text-[#3F3F46]" aria-hidden="true" />
             Monthly Budget
           </span>
           <select
             value={maxBudget}
             onChange={(e) => setMaxBudget(e.target.value)}
             aria-label="Monthly budget"
-            className="w-full bg-transparent text-sm font-medium text-slate-900 focus:outline-none"
+            className="w-full bg-transparent text-sm font-medium text-zinc-700 focus:outline-none"
           >
             <option value="">Any Budget</option>
             <option value="6000">Up to ₹6,000</option>
@@ -86,16 +86,16 @@ export function SearchBar() {
         </label>
 
         {/* Gender / Category */}
-        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#18181B] focus-within:bg-white">
+        <label className="flex flex-col gap-1 rounded-xl border border-[#DCE8FA] bg-slate-50/60 px-3 py-2.5 focus-within:border-[#3F3F46] focus-within:bg-white">
           <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-            <Users className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
+            <Users className="h-3.5 w-3.5 text-[#3F3F46]" aria-hidden="true" />
             Stay For
           </span>
           <select
             value={gender}
             onChange={(e) => setGender(e.target.value)}
             aria-label="Boys, girls or co-living accommodation"
-            className="w-full bg-transparent text-sm font-medium text-slate-900 focus:outline-none"
+            className="w-full bg-transparent text-sm font-medium text-zinc-700 focus:outline-none"
           >
             <option value="">Boys / Girls / Co-living</option>
             <option value="Boys">Boys</option>
@@ -105,16 +105,16 @@ export function SearchBar() {
         </label>
 
         {/* Room Preference */}
-        <label className="flex flex-col gap-1 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 focus-within:border-[#18181B] focus-within:bg-white">
+        <label className="flex flex-col gap-1 rounded-xl border border-[#DCE8FA] bg-slate-50/60 px-3 py-2.5 focus-within:border-[#3F3F46] focus-within:bg-white">
           <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-            <BedDouble className="h-3.5 w-3.5 text-[#18181B]" aria-hidden="true" />
+            <BedDouble className="h-3.5 w-3.5 text-[#3F3F46]" aria-hidden="true" />
             Room Type
           </span>
           <select
             value={roomType}
             onChange={(e) => setRoomType(e.target.value)}
             aria-label="Room preference"
-            className="w-full bg-transparent text-sm font-medium text-slate-900 focus:outline-none"
+            className="w-full bg-transparent text-sm font-medium text-zinc-700 focus:outline-none"
           >
             <option value="">Any Room Type</option>
             <option value="Single">Single Occupancy</option>
@@ -127,7 +127,7 @@ export function SearchBar() {
         {/* Search Button */}
         <button
           type="submit"
-          className="flex items-center justify-center gap-2 rounded-xl bg-[#18181B] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18181B] focus-visible:ring-offset-2 sm:col-span-2 lg:col-span-1"
+          className="flex items-center justify-center gap-2 rounded-xl bg-[#3F3F46] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3F3F46] focus-visible:ring-offset-2 sm:col-span-2 lg:col-span-1"
         >
           <Search className="h-4 w-4" aria-hidden="true" />
           Search Hostels

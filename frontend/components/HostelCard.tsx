@@ -19,7 +19,7 @@ export function HostelCard({
   onViewDetails,
 }: HostelCardProps) {
   const cardContent = (
-    <figure className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-slate-200/80 bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_38px_rgb(0,0,0,0.09)]">
+    <figure className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#DCE8FA] bg-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_38px_rgb(0,0,0,0.09)]">
       <Image
         src={hostel.image}
         alt={hostel.imageAlt}
@@ -71,8 +71,8 @@ export function HostelCard({
           aria-pressed={isShortlisted}
           className={`absolute right-3 top-3 z-10 rounded-lg p-2 shadow-sm transition-colors ${
             isShortlisted
-              ? "bg-[#18181B] text-white"
-              : "bg-white/90 text-slate-700 hover:bg-white"
+              ? "bg-[#3F3F46] text-white"
+              : "bg-white/90 text-zinc-600 hover:bg-white"
           }`}
         >
           <Bookmark className="h-4 w-4" aria-hidden="true" />
@@ -84,7 +84,7 @@ export function HostelCard({
           type="button"
           onClick={() => onViewDetails(hostel)}
           aria-label={`View details for ${hostel.name} in ${hostel.locality}`}
-          className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18181B] rounded-xl"
+          className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3F3F46] rounded-xl"
         >
           {cardContent}
         </button>
@@ -92,7 +92,7 @@ export function HostelCard({
         <Link
           href={`/contact-us`}
           aria-label={`View details for ${hostel.name} in ${hostel.locality}`}
-          className="block w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18181B] rounded-xl"
+          className="block w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3F3F46] rounded-xl"
         >
           {cardContent}
         </Link>

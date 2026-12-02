@@ -81,20 +81,20 @@ export default function ContactUsPage() {
     SITE_CONFIG.contact.phone && !SITE_CONFIG.contact.phone.includes("00000");
 
   return (
-    <div className="bg-white text-slate-900">
+    <div className="bg-white text-zinc-700">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       {/* Hero */}
-      <section className="border-b border-slate-200/80 bg-white py-14 sm:py-20">
+      <section className="border-b border-[#DCE8FA] bg-white py-14 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <RiseIn className="max-w-3xl">
-            <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+            <h1 className="text-3xl font-bold tracking-tight text-zinc-700 sm:text-4xl lg:text-5xl">
               Need Help Finding a Hostel in Indore?
             </h1>
-            <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+            <p className="mt-4 text-base leading-relaxed text-zinc-500 sm:text-lg">
               Whether you are looking near Bhawarkua, Vijay Nagar or your
               college, we are here to help you explore your options.
             </p>
@@ -107,7 +107,7 @@ export default function ContactUsPage() {
       </section>
 
       {/* Form & Connect with us */}
-      <section className="border-b border-slate-200/80 bg-[#F8FAFC] py-16 sm:py-20">
+      <section className="border-b border-[#DCE8FA] bg-[#F5F9FF] py-16 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-3">
             <div className="lg:col-span-2">
@@ -121,14 +121,14 @@ export default function ContactUsPage() {
             </div>
 
             <div className="space-y-6">
-              <div className="rounded-xl border border-slate-200/80 bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
-                <h2 className="text-lg font-bold text-slate-900">
+              <div className="rounded-xl border border-[#DCE8FA] bg-white p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+                <h2 className="text-lg font-bold text-zinc-700">
                   Connect with us
                 </h2>
-                <div className="mt-4 space-y-4 text-sm text-slate-600">
+                <div className="mt-4 space-y-4 text-sm text-zinc-500">
                   <div className="flex items-start gap-3">
                     <MapPin
-                      className="mt-0.5 h-4 w-4 shrink-0 text-[#27272A]"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-[#52525B]"
                       strokeWidth={1.75}
                     />
                     <span>Indore, Madhya Pradesh, India</span>
@@ -136,12 +136,12 @@ export default function ContactUsPage() {
                   {SITE_CONFIG.contact.email && (
                     <div className="flex items-start gap-3">
                       <Mail
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#27272A]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#52525B]"
                         strokeWidth={1.75}
                       />
                       <a
                         href={`mailto:${SITE_CONFIG.contact.email}`}
-                        className="font-medium text-slate-800 hover:text-[#27272A]"
+                        className="font-medium text-zinc-700 hover:text-[#52525B]"
                       >
                         {SITE_CONFIG.contact.email}
                       </a>
@@ -150,12 +150,12 @@ export default function ContactUsPage() {
                   {hasConfirmedPhone && (
                     <div className="flex items-start gap-3">
                       <Phone
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#27272A]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#52525B]"
                         strokeWidth={1.75}
                       />
                       <a
                         href={`tel:${SITE_CONFIG.contact.phone.replace(/\s+/g, "")}`}
-                        className="font-medium text-slate-800 hover:text-[#27272A]"
+                        className="font-medium text-zinc-700 hover:text-[#52525B]"
                       >
                         {SITE_CONFIG.contact.phone}
                       </a>
@@ -172,7 +172,7 @@ export default function ContactUsPage() {
       <section id="faq" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <RiseIn className="max-w-2xl">
-            <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            <h2 className="text-2xl font-bold tracking-tight text-zinc-700 sm:text-3xl">
               Frequently asked questions
             </h2>
           </RiseIn>
