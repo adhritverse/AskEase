@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Mail, MapPin, MessageCircle } from "lucide-react";
+import { Check, Mail, MapPin, MessageCircle } from "lucide-react";
 
 export default function HeroSection() {
   return (
@@ -51,7 +51,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
-              className="text-4xl font-extrabold tracking-[-0.03em] text-[#0A192F] sm:text-5xl lg:text-[60px] lg:leading-[1.08]"
+              className="text-4xl font-bold tracking-[-0.025em] text-[#0A192F] sm:text-5xl lg:text-[56px] lg:leading-[1.08]"
             >
               Find Affordable{" "}
               <span className="relative inline-block text-[#2563EB]">
@@ -76,6 +76,26 @@ export default function HeroSection() {
               Compare rent, check room availability, and read genuine student
               reviews—without paying brokerage.
             </motion.p>
+
+            {/* Compact Highlights */}
+            <motion.div
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.24, ease: "easeOut" }}
+              className="mt-7 flex flex-wrap items-center gap-3"
+            >
+              {["Zero Brokerage", "Transparent Rent", "Genuine Reviews"].map(
+                (item) => (
+                  <span
+                    key={item}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/80 bg-white/90 px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-xs backdrop-blur-sm"
+                  >
+                    <Check className="h-3.5 w-3.5 text-[#2563EB]" strokeWidth={2.5} />
+                    {item}
+                  </span>
+                )
+              )}
+            </motion.div>
           </div>
         </div>
 
