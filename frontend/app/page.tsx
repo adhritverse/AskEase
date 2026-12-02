@@ -353,7 +353,7 @@ export default function HomePage() {
                 src="/images/bhawarkua.jpg"
                 alt="Bhawarkua, Indore"
                 fill
-                className="rotate-180 object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                className="-rotate-90 object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
               />
 
               <div className="relative z-10 inline-flex w-fit items-center gap-2 rounded-lg border border-white/25 bg-black/30 px-3 py-1.5 text-white backdrop-blur-md">
