@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import {
   Bell,
   CheckCircle2,
@@ -270,20 +271,26 @@ export default function FeaturesPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#3F3F46] py-16 text-white sm:py-20">
-        <div className="mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden py-20 text-white sm:py-24">
+        <Image
+          src="/images/student-living-room.jpg"
+          alt="A simpler student living experience"
+          fill
+          className="object-cover object-center"
+        />
+        <div className="relative z-10 mx-auto max-w-[1240px] px-4 text-center sm:px-6 lg:px-8">
           <RiseIn className="mx-auto max-w-2xl">
-            <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+            <h2 className="text-2xl font-bold tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)] sm:text-3xl">
               A simpler student living experience
             </h2>
-            <p className="mt-3 text-base text-slate-300">
+            <p className="mt-3 text-base text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
               Spend less time on accommodation tasks and more time on what
               matters.
             </p>
             <div className="mt-8">
               <Link
                 href="/contact-us"
-                className="inline-flex items-center rounded-lg bg-[#52525B] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-600"
+                className="inline-flex items-center rounded-lg bg-white/90 px-6 py-3 text-sm font-semibold text-[#3F3F46] shadow-md backdrop-blur-md transition-all hover:bg-white"
               >
                 Explore Hostels
               </Link>
