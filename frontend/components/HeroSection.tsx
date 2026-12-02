@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Check, Mail, MapPin, MessageCircle } from "lucide-react";
+import { ArrowRight, Check, Mail, MapPin, MessageCircle } from "lucide-react";
 
 export default function HeroSection() {
   return (
@@ -82,19 +82,44 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.24, ease: "easeOut" }}
-              className="mt-7 flex flex-wrap items-center gap-3"
+              className="mt-7 flex flex-wrap items-center gap-2.5"
             >
               {["Zero Brokerage", "Transparent Rent", "Genuine Reviews"].map(
                 (item) => (
                   <span
                     key={item}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/80 bg-white/90 px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-xs backdrop-blur-sm"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/80 bg-white/95 px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-[0_2px_8px_rgb(0,0,0,0.03)] backdrop-blur-sm"
                   >
                     <Check className="h-3.5 w-3.5 text-[#2563EB]" strokeWidth={2.5} />
                     {item}
                   </span>
                 )
               )}
+            </motion.div>
+
+            {/* Primary & Secondary CTAs */}
+            <motion.div
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.32, ease: "easeOut" }}
+              className="mt-8 flex flex-wrap items-center gap-3.5"
+            >
+              <Link
+                href="/hostels-in-indore"
+                className="group inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-5 py-3 text-sm font-semibold text-white shadow-[0_4px_14px_rgb(37,99,235,0.28)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#1D4ED8] hover:shadow-[0_6px_20px_rgb(37,99,235,0.34)] active:translate-y-0"
+              >
+                Explore Hostels &amp; PGs
+                <ArrowRight
+                  className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"
+                  strokeWidth={2}
+                />
+              </Link>
+              <Link
+                href="/features"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-200/90 bg-white/95 px-5 py-3 text-sm font-semibold text-slate-800 shadow-[0_2px_10px_rgb(0,0,0,0.03)] backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-white active:translate-y-0"
+              >
+                How It Works
+              </Link>
             </motion.div>
           </div>
         </div>
@@ -147,15 +172,17 @@ export default function HeroSection() {
             </svg>
           </a>
           <Link
-            href="/contact"
+            href="/contact-us"
             aria-label="Email AskEase"
+            title="Email AskEase"
             className="text-slate-700 transition-colors hover:text-[#2563EB]"
           >
             <Mail className="h-6 w-6" strokeWidth={1.75} />
           </Link>
           <Link
-            href="/contact"
+            href="/contact-us"
             aria-label="WhatsApp"
+            title="Contact on WhatsApp"
             className="text-slate-700 transition-colors hover:text-[#2563EB]"
           >
             <MessageCircle className="h-6 w-6" strokeWidth={1.75} />
