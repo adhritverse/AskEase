@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
 
-const TARGET_DATE = new Date("2026-12-15T00:00:00+05:30").getTime();
+const TARGET_DATE = new Date("2026-12-15T20:00:00+05:30").getTime();
 
 interface TimeLeft {
   days: number;
@@ -85,7 +85,7 @@ export function ComingSoonCountdown() {
 
         <div className="mt-8 flex items-center justify-center gap-2 text-xs font-medium text-slate-500">
           <Clock className="h-3.5 w-3.5" strokeWidth={1.75} />
-          <span>15 December 2026 &middot; 12:00 AM IST</span>
+          <span>15 December 2026 &middot; 8:00 PM IST</span>
         </div>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
